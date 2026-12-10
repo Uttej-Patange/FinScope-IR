@@ -1,0 +1,58 @@
+--- SHEET: APTIV.1 ---
+ | Appendix Table IV.1: Indian Banking Sector at a Glance |  |  |  |  | 
+ | (Amount in ₹ crore) |  |  |  |  | 
+ | Sr. No | Items | Amount Outstanding (At end-March) |  | Percentage Variation | 
+ |  |  | 2024 | 2025P | 2024 | 2025P
+ | 1 | 2 | 3 | 4 | 5 | 6
+ | 1 | Balance Sheet Operations# |  |  |  | 
+ |  | 1.1 Total Liabilities/assets | 28080520 | 31218250 | 15.5 | 11.2
+ |  | 1.2 Deposits | 21741578 | 24147183 | 14 | 11.1
+ |  | 1.3 Borrowings | 2540474 | 2717607 | 29.8 | 7
+ |  | 1.4 Loans and advances | 17142309 | 19119608 | 19.7 | 11.5
+ |  | 1.5 Investments | 7270409 | 7942827 | 13 | 9.2
+ |  | 1.6 Off-balance sheet exposure (as percentage of on-balance sheet liabilities) | 138.6 | 161.9 |  | 
+ |  | 1.7 Total consolidated international claims | 632852 | 998116 | -5 | 57.7
+ | 2 | Profitability# |  |  |  | 
+ |  | 2.1 Net profit | 349603 | 401180 |  | 
+ |  | 2.2 Return on Asset (RoA) (Per cent) * | 1.3 | 1.4 |  | 
+ |  | 2.3 Return on Equity (RoE) (Per cent) * | 13.6 | 13.5 |  | 
+ |  | 2.4 Net Interest Margin (NIM) (Per cent) | 3.3 | 3.1 |  | 
+ | 3 | Capital Adequacy # |  |  |  | 
+ |  | 3.1 Capital to risk weighted assets ratio (CRAR) @ | 16.9 | 17.4 |  | 
+ |  | 3.2 Tier I capital (as percentage of total capital) @ | 87.8 | 89.1 |  | 
+ |  | 3.3 CRAR (tier I) (Per cent) @ | 14.8 | 15.5 |  | 
+ | 4 | Asset Quality # |  |  |  | 
+ |  | 4.1 Gross NPAs | 480818 | 431634 | -15.9 | -10.2
+ |  | 4.2 Net NPAs | 106745 | 95388 | -21.1 | -10.6
+ |  | 4.3 Gross NPA ratio (Gross NPAs as percentage of gross advances)** | 2.7 | 2.2 |  | 
+ |  | 4.4 Net NPA ratio (Net NPAs as percentage of net advances) | 0.6 | 0.5 |  | 
+ |  | 4.5 Provision Coverage Ratio (Per cent) * | 76.2 | 76.3 |  | 
+ |  | 4.6 Slippage ratio (Per cent) * | 1.5 | 1.4 |  | 
+ | 5 | Sectoral Deployment of Bank Credit #^^ |  |  |  | 
+ |  | 5.1 Gross bank credit | 16432164 | 18243972 | 20.2 | 11
+ |  | 5.2 Agriculture | 2071251 | 2287060 | 20 | 10.4
+ |  | 5.3 Industry | 3682393 | 3985660 | 9.4 | 8.2
+ |  | 5.4 Services | 4547237 | 5093565 | 22.3 | 12
+ |  | 5.5 Personal loans | 5346691 | 5971696 | 27.8 | 11.7
+ | 6 | Technological Development |  |  |  | 
+ |  | 6.1 Total number of credit cards (in lakhs) | 1018 | 1099 | 19.3 | 7.9
+ |  | 6.2 Total number of debit cards (in lakhs) | 9649 | 9908 | 0.4 | 2.7
+ |  | 6.3 Number of ATMs and CRMs (in lakhs) | 2.58 | 2.56 | -0.3 | -0.7
+ | 7 | Customer Services |  |  |  | 
+ |  | 7.1 Total number of complaints received during the year^ | 293924 | 296321 | 25.2 | 0.8
+ |  | 7.2 Total number of complaints handled during the year ## | 299022 | 312204 | 21.9 | 4.4
+ |  | Of 7.2 Total number of complaints addressed/disposed during the year | 284355 | 290567 | 18.3 | 2.2
+ |  | Of 7.2 Percentage of complaints addressed/disposed during the year | 95.1 | 93.1 |  | 
+ | 8 | Financial Inclusion |  |  |  | 
+ |  | 8.1 Credit-deposit ratio (Per cent) # | 78.8 | 79.2 |  | 
+ |  | 8.2 Number of new bank branches opened during the year | 5379 | 4991 | 0.8 | -7.2
+ | # : Data pertain to SCBs excluding RRBs. |  |  |  |  | 
+ | P : Provisional. |  |  |  |  | 
+ | * : Based on off-site returns. |  |  |  |  | 
+ | ** : Calculated by taking gross NPAs from annual accounts of respective banks and gross advances from off-site returns (global operations), RBI. |  |  |  |  | 
+ | @ : Figures are as per the Basel III framework. |  |  |  |  | 
+ | ^ : Excludes complaints closed at CRPC and those auto closed at the CMS Portal. |  |  |  |  | 
+ | ## : Complaints handled also include complaints brought forward from previous year. |  |  |  |  | 
+ | ^^: Gross bank credit data is based on fortnightly Section-42 return while sectoral non-food credit data are based on sector-wise and industry-wise bank credit (SIBC) return, which covers select banks accounting for about 95 per cent of total non-food credit extended by all SCBs, pertaining to the last reporting Friday of the month. |  |  |  |  | 
+ | Notes: 1. Table includes the impact of the merger of a non-bank with a bank. |  |  |  |  | 
+ | 2. Percentage variation could be slightly different as figures have been rounded off to lakh/crore. |  |  |  |  |

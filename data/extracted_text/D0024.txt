@@ -1,0 +1,72 @@
+Please use BLOCK CAPITALS when completing this form See guidance notes on reverse
+
+
+Company details Please complete ALL three fields below if you are being paid under the Construction Industry Scheme
+
+
+Bank details: The County Council makes payments directly into your bank accounts by BACS.
+
+ Guidance notes for payment by BACS (Bank Automated Clearing System)
+         BACS payment - benefits to you:
+The payment goes directly into your bank account.
+You don’t have to pay cheques into the bank and wait for them to ‘clear’. This saves you time and means the money is available to you more quickly
+The money will be credited in your account within two working days from the date shown on the payment advice we will send you 
+There is no risk of the payment made to you being lost or stolen, as there could be with a cheque.
+Completing the BACS forms I would like to draw your attention to the following points:
+Ensure that the form has been signed by an authorised signatory
+Ensure that your vendor number is included at the top of the form
+(Please call your main contact at ESCC if you do not have your vendor number.)
+To support your company details, ensure that you include either; a company stamp (Just your company logo is not acceptable, your company details need to be present). If you do not have a company stamp you should attach a letterhead or compliment slip to the form. 
+**Payment will be delayed if the form is incomplete**
+If the account no. field or the Building Society reference no. field are too small, please seek advice from your Bank or Building Society on how to complete these fields. Under no circumstances should you extend the fields or write more than one character in each box.
+If you have a Lloyds or Girobank account with a non-standard account number (more or less than 8 digits) please seek advice from your bank when completing this form. Please note that Post Office accounts and certain bank and building society accounts cannot receive direct payments, if you are in any doubt as to whether you can accept direct payments, please consult you branch for advice on how to complete the form.   
+BACS payments
+When we make a payment to you by BACS we will send you a separate remittance advice. This will detail what the payment is for and when it will arrive in your bank account.  
+The remittance advice will be e-mailed.
+
+In the unlikely event your payment does not arrive in your account on the date stated please telephone the Purchase to Pay team on 01273 481108 or e-mail APqueries@eastsussex.gov.uk so that the matter can be investigated.
+If, in the future, there is any change to the bank or building society details you have provided please inform us, preferably in advance and we will send you a new form to complete. Otherwise your payment could be delayed.
+If you have any queries concerning this information or the BACS form, that have not been explained above please contact us on the details above.
+--- TABLE 1 ---
+COMMERCIAL BACS FORM | ORACLE_4
+--- TABLE 2 ---
+Company name: | Company name: | /  IMPORTANT: The BACS Form  / should be completed by the Supplier.  /  / The only exception to this is the grey  / cells below which the Business  / should complete (‘Your departmental  / contact at ESCC’) | /  IMPORTANT: The BACS Form  / should be completed by the Supplier.  /  / The only exception to this is the grey  / cells below which the Business  / should complete (‘Your departmental  / contact at ESCC’) | / | /
+Address: | Address: | /  IMPORTANT: The BACS Form  / should be completed by the Supplier.  /  / The only exception to this is the grey  / cells below which the Business  / should complete (‘Your departmental  / contact at ESCC’) | /  IMPORTANT: The BACS Form  / should be completed by the Supplier.  /  / The only exception to this is the grey  / cells below which the Business  / should complete (‘Your departmental  / contact at ESCC’) | / | /
+ |  | /  IMPORTANT: The BACS Form  / should be completed by the Supplier.  /  / The only exception to this is the grey  / cells below which the Business  / should complete (‘Your departmental  / contact at ESCC’) | /  IMPORTANT: The BACS Form  / should be completed by the Supplier.  /  / The only exception to this is the grey  / cells below which the Business  / should complete (‘Your departmental  / contact at ESCC’) | / | /
+Post code: | Post code: | /  IMPORTANT: The BACS Form  / should be completed by the Supplier.  /  / The only exception to this is the grey  / cells below which the Business  / should complete (‘Your departmental  / contact at ESCC’) | /  IMPORTANT: The BACS Form  / should be completed by the Supplier.  /  / The only exception to this is the grey  / cells below which the Business  / should complete (‘Your departmental  / contact at ESCC’) | / | /
+Tel: | Tel: | /  IMPORTANT: The BACS Form  / should be completed by the Supplier.  /  / The only exception to this is the grey  / cells below which the Business  / should complete (‘Your departmental  / contact at ESCC’) | /  IMPORTANT: The BACS Form  / should be completed by the Supplier.  /  / The only exception to this is the grey  / cells below which the Business  / should complete (‘Your departmental  / contact at ESCC’) | / | /
+Main contact (Name): | Main contact (Name): | Your departmental contact at ESCC: | Your departmental contact at ESCC: | Your departmental contact at ESCC: | Your departmental contact at ESCC:
+Email (Main contact): | Email (Main contact): | Name:        (@eastsussex.gov.uk) | Name:        (@eastsussex.gov.uk) | Name:        (@eastsussex.gov.uk) | Name:        (@eastsussex.gov.uk)
+Email (Purchase orders):   /  / | Email (Purchase orders):   /  / | Name:        (@eastsussex.gov.uk) | Name:        (@eastsussex.gov.uk) | Name:        (@eastsussex.gov.uk) | Name:        (@eastsussex.gov.uk)
+Email (Remittance advice): | Email (Remittance advice): | Tel: | Tel: | Tel: | Tel:
+Type of Business (select from the drop down on the right): | Type of Business (select from the drop down on the right):
+To be completed by ESCC (where applicable). BOTH SECTIONS TO BE SUPPLIED. | To be completed by ESCC (where applicable). BOTH SECTIONS TO BE SUPPLIED. | To be completed by ESCC (where applicable). BOTH SECTIONS TO BE SUPPLIED. | To be completed by ESCC (where applicable). BOTH SECTIONS TO BE SUPPLIED. | To be completed by ESCC (where applicable). BOTH SECTIONS TO BE SUPPLIED. | To be completed by ESCC (where applicable). BOTH SECTIONS TO BE SUPPLIED.
+SUPPLIER NUMBER: |  | SUPPLIER SITE: |  | 
+--- TABLE 3 ---
+VAT Registration No. | VAT Registration No. | VAT Registration No. | VAT Registration No. | VAT Registration No. | VAT Registration No. | VAT Registration No. | VAT Registration No. | VAT Registration No. | VAT Registration No. | VAT Registration No. | Company Registration No. | Company Registration No. | Company Registration No. | Company Registration No. | Company Registration No. | Company Registration No. | Company Registration No. | Company Registration No. | Unique Tax Reference | Unique Tax Reference | Unique Tax Reference | Unique Tax Reference | Unique Tax Reference | Unique Tax Reference | Unique Tax Reference | Unique Tax Reference | Unique Tax Reference | Unique Tax Reference
+ |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+--- TABLE 4 ---
+Payee name:  / (to whom money is paid) | 
+--- TABLE 5 ---
+Account name: / (if different from above) | 
+Telephone number of account holder (if different from above): | Telephone number of account holder (if different from above):
+Email address of account holder (if different from above): | Email address of account holder (if different from above):
+--- TABLE 6 ---
+Sort Code: |  |  |  |  |  |  |  | 
+--- TABLE 7 ---
+Account No. |  |  |  |  |  |  |  | 
+--- TABLE 8 ---
+Building Society |  |  |  |  |  |  |  |  |  |  | 
+reference no. (Required for Building Societies only) | reference no. (Required for Building Societies only) | reference no. (Required for Building Societies only) | reference no. (Required for Building Societies only) | reference no. (Required for Building Societies only) | reference no. (Required for Building Societies only) | reference no. (Required for Building Societies only) | reference no. (Required for Building Societies only) | reference no. (Required for Building Societies only) | reference no. (Required for Building Societies only) | reference no. (Required for Building Societies only) | reference no. (Required for Building Societies only)
+--- TABLE 9 ---
+Name:  / (Bank or Building Society) | 
+ | 
+Branch: / (Bank or Building Society) | If known…
+--- TABLE 10 ---
+This form must be hand signed by an authorised signatory. Payment will be delayed if omitted. | This form must be hand signed by an authorised signatory. Payment will be delayed if omitted.
+Signature: | Date: /
+Please write name in BLOCK CAPITALS:            Position in company: | Please write name in BLOCK CAPITALS:            Position in company:
+/ Supporting documentation: **Please attach letter headed paper with completed BACS form** / | / Supporting documentation: **Please attach letter headed paper with completed BACS form** /
+/ Please return to: East Sussex County Council /                               Business Administration – Procure to Pay Team /                               County Hall (WEST F) /                               St Anne’s Crescent /                               Lewes, BN7 1UE. Email: BACSforms@eastsussex.gov.uk / | / Please return to: East Sussex County Council /                               Business Administration – Procure to Pay Team /                               County Hall (WEST F) /                               St Anne’s Crescent /                               Lewes, BN7 1UE. Email: BACSforms@eastsussex.gov.uk /
+--- TABLE 11 ---
+/ Please return to: East Sussex County Council /                               Business Administration – Procure to Pay Team /                               County Hall (WEST F) /                               St Anne’s Crescent /                               Lewes, BN7 1UE /  /                               Email: BACSforms@eastsussex.gov.uk /

@@ -1,0 +1,16 @@
+query_id,query,query_type,relevant_doc_ids,notes
+Q01,loans,single term,D0056;D0054;D0055;D0008;D0051;D0050;D0048;D0005;D0061;D0007;D0049;D0004;D0052;D0067;D0065;D0003;D0063;D0010;D0002;D0058;D0040;D0038;D0053;D0062;D0060;D0064;D0066,loan/lending/advances mentioned 50+ times or document is about loans (D0060 Personal Loans MITC)
+Q02,deposit insurance,multi term,D0003;D0005;D0004;D0062,deposit insurance/DICGC discussed 10+ times or deposit policy document
+Q03,know your customer,phrase,D0041;D0008;D0003;D0062;D0050;D0061;D0048;D0005;D0010;D0051;D0004;D0063;D0052,KYC discussed 20+ times; D0041 is the RBI KYC Master Direction
+Q04,non performing assets,phrase,D0051;D0061;D0008;D0048;D0052;D0005;D0050;D0049;D0055;D0054;D0004;D0064;D0038;D0053;D0056,NPA discussed 20+ times
+Q05,digital payments,multi term,D0059;D0051;D0009;D0003;D0008;D0005;D0048;D0010;D0063;D0049;D0050;D0052;D0054;D0018,digital payments/UPI discussed 15+ times
+Q06,financial inclusion,phrase,D0059;D0003;D0005;D0008;D0051;D0010;D0055;D0061;D0050;D0052;D0056;D0048;D0047,discussed 10+ times; D0047 PMJDY financial literacy guidelines by topic
+Q07,capital adequacy ratio,phrase,D0004;D0005;D0064;D0054;D0050;D0051;D0008;D0061;D0055;D0049;D0048;D0065;D0058;D0045;D0052;D0056,capital adequacy/CRAR discussed 10+ times; D0045 IFSCA prudential directions by topic
+Q08,cyber security fraud,multi term,D0051;D0008;D0050;D0006;D0054;D0061;D0005;D0055;D0010;D0052;D0048;D0003;D0056;D0049;D0042,cyber security/fraud discussed 50+ times; D0006 fraud master direction
+Q09,monetary policy inflation,multi term,D0002;D0003;D0058;D0005;D0004;D0050;D0011;D0061;D0055;D0008;D0048;D0042,monetary policy/inflation discussed 15+ times; D0002 Monetary Policy Report
+Q10,cash handling,multi term,D0032,only D0032 (Victoria Cash Handling Controls) is about handling cash; cash-flow models excluded
+Q11,budget template,multi term,D0030;D0031;D0069;D0070;D0077;D0026;D0034,budget guides and budget/financial plan templates; annual reports mentioning budgets excluded
+Q12,msme lending,domain specific,D0046;D0053;D0055;D0051;D0061;D0050;D0008;D0052;D0054;D0005;D0049;D0004;D0010;D0003,MSME discussed 30+ times; D0046 MSME Ministry report and D0053 SIDBI by topic
+Q13,annual report,common terms,D0003;D0008;D0037;D0038;D0039;D0042;D0046;D0048;D0049;D0050;D0051;D0052;D0053;D0054;D0055;D0056;D0057;D0058;D0061,documents that are annual reports (or parts of one)
+Q14,climate risk,domain specific,D0050;D0008;D0010;D0051;D0057;D0058;D0061;D0005;D0048;D0055,climate discussed 20+ times
+Q15,cryptocurrency mining,no match expected,,no document discusses the topic (only 3 passing mentions in D0058)

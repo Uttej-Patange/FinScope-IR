@@ -1,0 +1,1970 @@
+--- SHEET: Coverindex ---
+SHIRE OF COUNTRY |  |  |  |  |  |  | 
+FINANCIAL REPORT |  |  |  |  |  |  | 
+FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  |  |  | 
+TABLE OF CONTENTS |  |  |  |  |  |  | 
+ |  | Statement by CEO |  |  |  | 2 | 
+ |  | Statement of comprehensive income |  |  |  | 3 | 
+ |  | Statement of financial position |  |  |  | 4 | 
+ |  | Statement of changes in equity |  |  |  | 5 | 
+ |  | Statement of cash flows |  |  |  | 6 | 
+ |  | Statement of financial activity |  |  |  | 7 | 
+ |  | Index of notes to the financial report |  |  |  | 8 | 
+ |  | Independent auditor's report |  |  |  | 47 | 
+AASB 101.138(b) |  | The Shire of Country conducts the operations of a local government with the following |  |  |  |  | 
+ |  | community vision: |  |  |  |  | 
+ |  | The Shire will endeavour to provide the community services and facilities to meet the needs of the |  |  |  |  | 
+ |  | members of the community and enable them to enjoy a pleasant and healthy way of life. |  |  |  |  | 
+AASB 101.138(a) |  | Principal place of business: |  |  |  |  | 
+ |  | 1 Main Street |  |  |  |  | 
+ |  | Country Shire |  |  |  |  | 
+FM Reg Schedule 2 Form 1 | SHIRE OF COUNTRY |  |  |  |  |  | 
+ | FINANCIAL REPORT |  |  |  |  |  | 
+ | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  |  | 
+ | Local Government Act 1995 |  |  |  |  |  | 
+ | Local Government (Financial Management) Regulations 1996 |  |  |  |  |  | 
+ | Statement by CEO |  |  |  |  |  | 
+ |  | The accompanying financial report of the Shire of Country has been prepared |  |  |  |  | 
+ |  | in compliance with the provisions of the Local Government Act 1995 from proper |  |  |  |  | 
+ |  | accounts and records to present fairly the financial transactions for the financial year |  |  |  |  | 
+ |  | ended 30 June 2026 and the financial position as at 30 June 2026. |  |  |  |  | 
+ |  | At the date of signing this statement the particulars included in the financial |  |  |  |  | 
+ |  | report are not misleading or inaccurate. |  |  |  |  | 
+ |  | Signed on the |  | day of |  | 2026 | 
+ |  |  |  | CEO |  |  | 
+ |  |  |  | Name of CEO |  |  | 
+--- SHEET: SOCI ---
+AASB 101.5 | SHIRE OF COUNTRY |  |  |  | 
+AASB 101.10(b),(ea),10A | STATEMENT OF COMPREHENSIVE INCOME |  |  |  | 
+AASB 101.38 | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  | 
+AASB 101.51 |  |  |  |  | 
+ |  |  | 2026 | 2026 | 2025
+FM Reg 36(2)(c) |  | Note | Actual | Budget | Actual
+ |  |  | $ | $ | $
+FM Reg 14
+AASB 101.82(a) | Revenue |  |  |  | 
+AASB 101.99 | Rates | 2(a),29 | 37662797 | 37578489 | 36868923
+FM Reg 36(2)(c) | Grants, subsidies and contributions | 2(a) | 7331075 | 4210770 | 8171126
+FM Reg Schedule 1 Part 2 | Fees and charges | 2(a) | 19216934 | 18689885 | 18336718
+AASB 101.113 | Service charges | 2(a) | 110365 | 110500 | 110500
+ | Interest revenue | 2(a) | 862293 | 749843 | 777577
+ | Other revenue | 2(a) | 523333 | 432352 | 1154367
+ |  |  | 65706797 | 61771839 | 65419211
+ | Expenses |  |  |  | 
+ | Employee costs | 2(b) | -25798619 | -26016189 | -25248758
+ | Materials and contracts |  | -22864204 | -19769832 | -19405109
+ | Utility charges |  | -1965880 | -1853085 | -1770653
+AASB 16.49 | Depreciation |  | -14757406 | -14330986 | -13920066
+AASB 101.82(b)
+AASB 16.49 | Finance costs | 2(b) | -547846 | -545230 | -578906
+ | Insurance |  | -685505 | -706845 | -765138
+ | Other expenditure | 2(b) | -1478516 | -687610 | -796759
+ |  |  | -68097976 | -63909777 | -62485389
+ |  |  | -2391179 | -2137938 | 2933822
+ | Capital grants, subsidies and contributions | 2(a) | 14742296 | 9782221 | 18810754
+ | Profit on asset disposals |  | 29653 | 13575 | 439462
+ | Loss on asset disposals |  | -298878 | -97420 | -41763
+AASB 7.20(a)(i) | Fair value adjustments to financial assets at fair value through profit or loss | 4(b) | 5643 | 5200 | 5108
+ | Fair value adjustments to investment property | 12 | 111274 | 0 | 0
+AASB 101.82(c) | Share of net profit of associates accounted for using the equity method | 26(e) | 9234 | 1000 | -7947
+ | Loss on revaluation of Infrastructure - drainage | 9(a) | 0 | 0 | -102356
+ |  |  | 14599222 | 9704576 | 19103258
+AASB 101.81A(a) | Net result for the period |  | 12208043 | 7566638 | 22037080
+AASB 101.85 | Other comprehensive income for the period |  |  |  | 
+AASB 101.82A(a)(i) | Items that will not be reclassified subsequently to profit or loss |  |  |  | 
+AASB 101.96 | Changes in asset revaluation surplus | 19 | 1517580 | 0 | -42118667
+AASB 101.92 
+AASB Interpretation 1.6(d) | Changes in asset revaluation surplus arising from a change in liabilities | 18 | 30500 | 0 | 0
+AASB 101.82A(b) | Share of other comprehensive income of associates accounted for using the equity method | 19, 26(b),(c) | 176 | 0 | -568
+AASB 101.81A(b) | Total other comprehensive income for the period | 19 | 1548256 | 0 | -42119235
+AASB 101.81A(c) | Total comprehensive income for the period |  | 13756299 | 7566638 | -20082155
+ | This statement is to be read in conjunction with the accompanying notes. |  |  |  | 
+--- SHEET: SoFP ---
+AASB 101.5 | SHIRE OF COUNTRY |  |  | 
+AASB 101.10(a)(ea) | STATEMENT OF FINANCIAL POSITION |  |  | 
+AASB 101.10A | AS AT 30 JUNE 2026 |  |  | 
+AASB 101.38 |  | Note | 2026 | 2025
+ |  |  | $ | $
+AASB 101.60 | CURRENT ASSETS |  |  | 
+AASB 101.54(i) | Cash and cash equivalents | 3 | 24562679 | 19641775
+AASB 101.54(h)
+AASB 7.8(c) | Trade and other receivables | 5 | 2538396 | 1932632
+AASB 101.54(d)
+AASB 7.8(f) | Other financial assets | 4(a) | 9332905 | 8372692
+AASB 101.54(i) | Inventories | 6 | 871954 | 2990822
+AASB 101.51 | Other assets | 7 | 910757 | 695592
+AASB 101.54(j)
+AASB 5.38 | Non-current assets classified as held for sale | 7 | 653000 | 0
+AASB 101.55 | TOTAL CURRENT ASSETS |  | 38869691 | 33633513
+AASB 101.60 | NON-CURRENT ASSETS |  |  | 
+AASB 101.54(h)
+AASB 7.8(c) | Trade and other receivables | 5 | 195448 | 164810
+AASB 101.54(d)
+AASB 7.8(f) | Other financial assets | 4(b) | 2381240 | 541440
+AASB 101.54(g) | Inventories | 6 | 3530361 | 1320960
+AASB 101.54(e) | Investment in associate | 26(a) | 210807 | 206897
+AASB 101.54(a) | Property, plant and equipment | 8 | 156988525 | 149023555
+AASB 101.54(a) | Infrastructure | 9 | 399393226 | 400520344
+AASB 16.47(a) | Right-of-use assets | 11(a) | 428998 | 318817
+AASB 101.54(b) | Investment property | 12 | 2346684 | 2235410
+AASB 101.54(c) | Intangible assets | 13 | 1331450 | 11450
+AASB 101.55 | TOTAL NON-CURRENT ASSETS |  | 566806739 | 554343683
+AASB 101.55 | TOTAL ASSETS |  | 605676430 | 587977196
+AASB 101.60 | CURRENT LIABILITIES |  |  | 
+AASB 101.54(k) | Trade and other payables | 14 | 4169296 | 3688810
+AASB 101.55 | Contract liabilities | 15 | 1718955 | 403499
+AASB 101.55 | Capital grant/contributions liabilities | 15 | 4169847 | 2538658
+AASB 16.47(b) | Lease liabilities | 11(b) | 205134 | 127670
+AASB 101.54(m) | Borrowings | 16 | 2788105 | 2780672
+AASB 101.54(l) | Employee related provisions | 17 | 5262089 | 4374895
+AASB 101.54(l) | Other provisions | 18 | 306484 | 265094
+AASB 101.55 | TOTAL CURRENT LIABILITIES |  | 18619910 | 14179298
+AASB 101.60 | NON-CURRENT LIABILITIES |  |  | 
+AASB 101.55 | Capital grant/contributions liabilities | 15 | 307010 | 481437
+AASB 16.47(b) | Lease liabilities | 11(b) | 302743 | 241166
+AASB 101.54(m) | Borrowings | 16 | 12534528 | 12958535
+AASB 101.54(l) | Employee related provisions | 17 | 735698 | 689941
+AASB 101.54(l) | Other provisions | 18 | 1364110 | 1370687
+AASB 101.55 | TOTAL NON-CURRENT LIABILITIES |  | 15244089 | 15741766
+AASB 101.55 | TOTAL LIABILITIES |  | 33863999 | 29921064
+AASB 101.55 | NET ASSETS |  | 571812431 | 558056132
+AASB 101.55 | EQUITY |  |  | 
+AASB 101.54(r) | Retained surplus |  | 432253662 | 422241633
+AASB 101.54(r) 
+AASB 1058.37(b) | Reserve accounts | 32 | 18120032 | 15924018
+AASB 101.54(r) | Revaluation surplus | 19 | 121438737 | 119890481
+AASB 101.55 | TOTAL EQUITY |  | 571812431 | 558056132
+ | This statement is to be read in conjunction with the accompanying notes. |  |  | 
+--- SHEET: SoCE ---
+AASB 101.5 | SHIRE OF COUNTRY |  |  |  |  | 
+AASB 101.10(c)(ea) | STATEMENT OF CHANGES IN EQUITY |  |  |  |  | 
+AASB 101.10A | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  | 
+AASB 101.38 |  |  |  |  |  | 
+AASB 101.51 |  |  | Retained | Reserve | Revaluation | Total
+AASB 101.106 |  | Note | surplus | accounts | surplus | equity
+ |  |  | $ | $ | $ | $
+AASB 101.106(d) | Balance as at 1 July 2024 |  | 400585766 | 15542805 | 162009716 | 578138287
+ | Comprehensive income for the period |  |  |  |  | 
+AASB 101.106(d)(i) | Net result for the period |  | 22037080 | 0 | 0 | 22037080
+AASB 101.106(d)(ii) | Other comprehensive income for the period | 19 | 0 | 0 | -42119235 | -42119235
+AASB 101.106(a) | Total comprehensive income for the period |  | 22037080 | 0 | -42119235 | -20082155
+AASB 1058.37(b) | Transfers from reserve accounts | 32 | 11955350 | -11955350 | 0 | 0
+AASB 1058.37(b) | Transfers to reserve accounts | 32 | -12336563 | 12336563 | 0 | 0
+ | Balance as at 30 June 2025 |  | 422241633 | 15924018 | 119890481 | 558056132
+ | Comprehensive income for the period |  |  |  |  | 
+AASB 101.106(d)(i) | Net result for the period |  | 12208043 | 0 | 0 | 12208043
+AASB 101.106(d)(ii) | Other comprehensive income for the period | 19 | 0 | 0 | 1548256 | 1548256
+AASB 101.106(a) | Total comprehensive income for the period |  | 12208043 | 0 | 1548256 | 13756299
+AASB 1058.37(b) | Transfers from reserve accounts | 32 | 7726291 | -7726291 | 0 | 0
+AASB 1058.37(b) | Transfers to reserve accounts | 32 | -9922305 | 9922305 | 0 | 0
+ | Balance as at 30 June 2026 |  | 432253662 | 18120032 | 121438737 | 571812431
+ | This statement is to be read in conjunction with the accompanying notes. |  |  |  |  | 
+--- SHEET: SoCF ---
+AASB 101.5 | SHIRE OF COUNTRY |  |  | 
+AASB 101.10(d)(ea) | STATEMENT OF CASH FLOWS |  |  | 
+AASB 101.38 | FOR THE YEAR ENDED 30 JUNE 2026 |  |  | 
+AASB 101.51 |  |  | 2026 | 2025
+AASB 101.113 |  | Note | Actual | Actual
+ |  |  | $ | $
+AASB 107.10
+AASB 107.18(a) | CASH FLOWS FROM OPERATING ACTIVITIES |  |  | 
+AASB 107.14(a) | Receipts |  |  | 
+FM Reg Schedule 1 Part 2 | Rates |  | 37385478 | 37102955
+ | Grants, subsidies and contributions |  | 8704591 | 7739997
+ | Fees and charges |  | 19208747 | 19456922
+ | Service charges |  | 110365 | 110500
+AASB 107.31 | Interest revenue |  | 862293 | 777577
+Interpretation 1031 | Goods and services tax received |  | 188655 | 632603
+ | Other revenue |  | 523333 | 1154367
+ |  |  | 66983462 | 66974921
+ | Payments |  |  | 
+ | Employee costs |  | -24976590 | -25525584
+ | Materials and contracts |  | -23736595 | -20580217
+ | Utility charges |  | -1965880 | -1770653
+AASB 107.32
+AASB 16.50 (b) | Finance costs |  | -545521 | -578906
+ | Insurance paid |  | -685505 | -765138
+Interpretation 1031 | Goods and services tax paid |  | -617736 | -269111
+ | Other expenditure |  | -205290 | -170283
+ |  |  | -52733117 | -49659892
+ | Net cash provided by operating activities |  | 14250345 | 17315029
+AASB 107.10
+AASB 107.21 | CASH FLOWS FROM INVESTING ACTIVITIES |  |  | 
+AASB 107.16(c) | Payments for financial assets at amortised cost - term deposits |  | -4460213 | -2000000
+AASB 107.16(c) | Payments for investments in associates |  | 0 | -10250
+AASB 107.16(a) | Payments for purchase of property, plant & equipment |  | -8625389 | -13014698
+AASB 107.16(a) | Payments for construction of infrastructure |  | -8604579 | -16792577
+AASB 107.16(a) | Payments for investment property | 12 | 0 | -560345
+AASB 107.16(a) | Payments for intangible assets | 13 | -1650000 | 0
+AASB 107.16 | Proceeds from capital grants, subsidies and contributions |  | 12327980 | 18158368
+AASB 107.16(d) | Distributions from investments in associates |  | 5500 | 500
+AASB 107.16 | Proceeds for financial assets at amortised cost - term deposits |  | 1500000 | 2000000
+AASB 107.16(e) | Proceeds from financial assets at amortised cost - self-supporting loans |  | 165843 | 161630
+AASB 107.16(b) | Proceeds from sale of property, plant & equipment |  | 591200 | 1374912
+ | Net cash (used in) investing activities |  | -8749658 | -10682460
+AASB 107.10
+AASB 107.21 | CASH FLOWS FROM FINANCING ACTIVITIES |  |  | 
+AASB 107.17(d) | Repayment of borrowings | 31(a) | -2466574 | -1930557
+AASB 16.50(a) | Payments for principal portion of lease liabilities | 31(d) | -163209 | -105249
+AASB 107.17(c) | Proceeds from new borrowings | 31(a) | 2050000 | 0
+ | Net cash (used in) financing activities |  | -579783 | -2035806
+ | Net increase in cash held |  | 4920904 | 4596763
+ | Cash at beginning of year |  | 19641775 | 15045012
+AASB 107.45 | Cash and cash equivalents at the end of the year |  | 24562679 | 19641775
+ | This statement is to be read in conjunction with the accompanying notes. |  |  | 
+--- SHEET: SFA ---
+AASB 101.5 | SHIRE OF COUNTRY |  |  |  |  | 
+AASB 101.10(ea) | STATEMENT OF FINANCIAL ACTIVITY |  |  |  |  | 
+AASB 101.38 | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  | 
+AASB 101.51 |  |  |  | 2026 | 2026 | 2025
+AASB 101.113 |  |  | Note | Actual | Budget | Actual
+FM Reg 36(2)(a),(b) |  |  |  | $ | $ | $
+ | OPERATING ACTIVITIES |  |  |  |  | 
+FM Reg 22(1)(d)(i) |  | Revenue from operating activities |  |  |  | 
+FM Reg 22(1)(d)(ii) |  | General rates | 29 | 37501028 | 37427038 | 36723909
+ |  | Rates excluding general rates | 29 | 161769 | 151451 | 145014
+ |  | Grants, subsidies and contributions |  | 7331075 | 4210770 | 8171126
+ |  | Fees and charges |  | 19216934 | 18689885 | 18336718
+ |  | Service charges |  | 110365 | 110500 | 110500
+ |  | Interest revenue |  | 862293 | 749843 | 777577
+ |  | Other revenue |  | 523333 | 432352 | 1154367
+ |  | Profit on asset disposals |  | 29653 | 13575 | 439462
+ |  | Fair value adjustments to financial assets at fair value through profit or loss | 4(b) | 5643 | 5200 | 5108
+ |  | Fair value adjustments to investment property | 12 | 111274 | 0 | 0
+ |  | Share of net profit of associates accounted for using the equity method | 26(e) | 9234 | 1000 | -7947
+ |  |  |  | 65862601 | 61791614 | 65855834
+ |  | Expenditure from operating activities |  |  |  | 
+ |  | Employee costs |  | -25798619 | -26016189 | -25248758
+ |  | Materials and contracts |  | -22864204 | -19769832 | -19405109
+ |  | Utility charges |  | -1965880 | -1853085 | -1770653
+ |  | Depreciation |  | -14757406 | -14330986 | -13920066
+ |  | Finance costs |  | -547846 | -545230 | -578906
+ |  | Insurance |  | -685505 | -706845 | -765138
+ |  | Other expenditure |  | -1478516 | -687610 | -796759
+ |  | Loss on asset disposals |  | -298878 | -97420 | -41763
+ |  | Loss on revaluation of non-current assets |  | 0 | 0 | -102356
+ |  |  |  | -68396854 | -64007197 | -62629508
+ |  | Non-cash amounts excluded from operating activities | 30(a) | 13365133 | 13718024 | 10649280
+ | Amount attributable to operating activities |  |  | 10830880 | 11502441 | 13875606
+ | INVESTING ACTIVITIES |  |  |  |  | 
+ |  | Inflows from investing activities |  |  |  | 
+ |  | Capital grants, subsidies and contributions |  | 14742296 | 9782221 | 18810754
+ |  | Proceeds from disposal of assets |  | 591200 | 1239561 | 1374912
+ |  | Proceeds from financial assets at amortised cost - self-supporting loans | 31(a) | 165843 | 165843 | 161630
+ |  | Proceeds from disposal of financial assets at amortised cost - term deposits |  | 1500000 | 1500000 | 2000000
+ |  | Distributions from investments in associates | 26(b),(c) | 5500 | 0 | 500
+ |  |  |  | 17004839 | 12687625 | 22347796
+ |  | Outflows from investing activities |  |  |  | 
+ |  | Payments for investments in associates | 26(b),(c) | 0 | 0 | -10250
+ |  | Right of use assets received - non-cash | 11(a) | -302250 | -300000 | -156400
+ |  | Acquisition of property, plant and equipment | 8(a) | -9281389 | -13840475 | -13314698
+ |  | Acquisition of infrastructure | 9(a) | -11769657 | -11604000 | -16792577
+ |  | Acquisition of infrastructure on recognition of related provision | 9(a) | -112988 | 0 | 0
+ |  | Payments for financial assets at amortised cost - term deposits |  | -4460213 | -1500000 | -2000000
+ |  | Payments for investment property | 12 | 0 | 0 | -560345
+ |  | Payments for intangible assets | 13 | -1650000 | -1000000 | 0
+ |  |  |  | -27576497 | -28244475 | -32834270
+ |  | Non-cash amounts excluded from investing activities | 30(b) | 1201024 | -350000 | -103900
+ | Amount attributable to investing activities |  |  | -9370634 | -15906850 | -10590374
+ | FINANCING ACTIVITIES |  |  |  |  | 
+ |  | Inflows from financing activities |  |  |  | 
+ |  | Proceeds from borrowings | 31(a) | 2050000 | 2200000 | 0
+ |  | Proceeds from new leases - non-cash | 31(d) | 302250 | 300000 | 156400
+ |  | Transfers from reserve accounts | 32 | 7726291 | 5415739 | 11955350
+ |  |  |  | 10078541 | 7915739 | 12111750
+ |  | Outflows from financing activities |  |  |  | 
+ |  | Repayment of borrowings | 31(a) | -2466574 | -2274123 | -1930557
+ |  | Payments for principal portion of lease liabilities | 31(d) | -163209 | -162670 | -105249
+ |  | Transfers to reserve accounts | 32 | -9922305 | -7047233 | -12336563
+ |  |  |  | -12552088 | -9484026 | -14372369
+ |  | Non-cash amounts excluded from financing activities |  | -302250 | -300000 | -156400
+ | Amount attributable to financing activities |  |  | -2775797 | -1868287 | -2417019
+ | MOVEMENT IN SURPLUS OR DEFICIT |  |  |  |  | 
+ |  | Surplus or deficit at the start of the financial year | 30(d) | 6272696 | 6272696 | 5404483
+ |  | Amount attributable to operating activities |  | 10830880 | 11502441 | 13875606
+ |  | Amount attributable to investing activities |  | -9370634 | -15906850 | -10590374
+ |  | Amount attributable to financing activities |  | -2775797 | -1868287 | -2417019
+FM Reg 22(1)(d)(iii) |  | Surplus or deficit after imposition of general rates | 30(d) | 4957145 | 0 | 6272696
+ |  | This statement is to be read in conjunction with the accompanying notes. |  |  |  | 
+--- SHEET: Index of Notes ---
+ | SHIRE OF COUNTRY |  |  | 
+ | FOR THE YEAR ENDED 30 JUNE 2026 |  |  | 
+ | INDEX OF NOTES TO THE FINANCIAL REPORT |  |  | 
+ | Note 1 | Basis of preparation |  | 9
+ | Note 2 | Revenue and expenses |  | 10
+ | Note 3 | Cash and cash equivalents |  | 12
+ | Note 4 | Other financial assets |  | 12
+ | Note 5 | Trade and other receivables |  | 13
+ | Note 6 | Inventories |  | 14
+ | Note 7 | Other assets |  | 15
+ | Note 8 | Property, plant and equipment |  | 16
+ | Note 9 | Infrastructure |  | 18
+ | Note 10 | Fixed assets |  | 20
+ | Note 11 | Leases |  | 22
+ | Note 12 | Investment property |  | 24
+ | Note 13 | Intangible assets |  | 25
+ | Note 14 | Trade and other payables |  | 26
+ | Note 15 | Other liabilities |  | 27
+ | Note 16 | Borrowings |  | 28
+ | Note 17 | Employee related provisions |  | 29
+ | Note 18 | Other provisions |  | 30
+ | Note 19 | Revaluation surplus |  | 31
+ | Note 20 | Restrictions over financial assets |  | 32
+ | Note 21 | Undrawn borrowing facilities and credit standby arrangements |  | 32
+ | Note 22 | Contingent liabilities |  | 33
+ | Note 23 | Capital commitments |  | 33
+ | Note 24 | Related party transactions |  | 34
+ | Note 25 | Joint arrangements |  | 36
+ | Note 26 | Investment in associates |  | 37
+ | Note 27 | Events occurring after the end of the reporting period |  | 39
+ | Note 28 | Other material accounting policies |  | 40
+ | Information required by legislation |  |  | 
+ | Note 29 | Rating information |  | 41
+ | Note 30 | Determination of surplus or deficit |  | 42
+ | Note 31 | Borrowing and lease liabilities |  | 43
+ | Note 32 | Reserve accounts |  | 45
+ | Note 33 | Trust funds |  | 46
+--- SHEET: Basis of Prep - 3 and 4 ---
+ |  | SHIRE OF COUNTRY |  |  | 
+AASB 101.51 |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  | 
+AASB 101.112 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  | 
+AASB 101.10(e) |  |  |  |  | 
+AASB 101.117 | 1. | BASIS OF PREPARATION |  |  | 
+AASB 1054.7 |  | The financial report of the Shire of Country which is a Class 3 local |  | Initial application of accounting standards | AASB 108.28
+ |  | government comprises general purpose financial statements which have |  | During the current year, no new or revised Australian Accounting | 
+ |  | been prepared in accordance with the Local Government Act 1995 |  | Standards and Interpretations were applied for the first time. | 
+ |  | and accompanying regulations. |  |  | 
+ |  |  |  | New accounting standards for application in future years | AASB 108.30
+ |  | Local Government Act 1995 requirements |  | The following new accounting standards will have application to local | 
+ |  | Section 6.4(2) of the Local Government Act 1995 read with the Local |  | government in future years: | 
+ |  | Government (Financial Management) Regulations 1996 prescribe that |  | • AASB 2014-10 Amendments to Australian Accounting Standards | 
+ |  | the financial report be prepared in accordance with the Local |  | - Sale or Contribution of Assets between an Investor and its | 
+ |  | Government Act 1995 and, to the extent that they are not inconsistent |  | Associate or Joint Venture | 
+ |  | with the Local Government Act 1995, the Australian Accounting Standards. |  | • AASB 2024-4b Amendments to Australian Accounting Standards | 
+ |  | The Australian Accounting Standards (as they apply to local governments |  | - Effective Date of Amendments to AASB 10 and AASB 128 | 
+AASB 101.20(b) |  | and not-for-profit entities) and Interpretations of the Australian Accounting |  | [deferred AASB 10 and AASB 128 amendments in AASB 2014-10 apply] | 
+ |  | Standards Board except for disclosure requirements of: |  | • AASB 2022-9 Amendments to Australian Accounting Standards | 
+ |  | • AASB 7 Financial Instruments Disclosures |  | - Insurance Contracts in the Public Sector | 
+ |  | • AASB 16 Leases paragraph 58 |  | • AASB 2024-2 Amendments to Australian Accounting Standards | 
+ |  | • AASB 101 Presentation of Financial Statements paragraph 61 |  | - Classification and Measurement of Financial Instruments | 
+ |  | • AASB 107 Statement of Cash Flows paragraphs 43 and 45 |  | • AASB 2024-3 Amendments to Australian Accounting Standards | 
+ |  | • AASB 116 Property, Plant and Equipment paragraph 79 |  | – Annual Improvements Volume 11 | 
+ |  | • AASB 137 Provisions, Contingent Liabilities and Contingent |  | These amendments are not expected to have any material impact | 
+ |  | Assets paragraph 85 |  | on the financial report on initial application. | 
+ |  | • AASB 140 Investment Property paragraph 75(f) |  | • AASB 18 (NFP/super) Presentation and Disclosure in Financial Statements | 
+ |  | • AASB 1052 Disaggregated Disclosures paragraph 11 |  | - (Appendix D) [for not-for-profit and superannuation entities] | 
+ |  | • AASB 1054 Australian Additional Disclosures paragraph 16 |  |  | 
+ |  |  |  | This standard is expected to have a material impact on the disclosures | 
+ |  | The Local Government (Financial Management) Regulations 1996 |  | required to be made in the annual financial report for the year | 
+ |  | specify that vested land is a right-of-use asset to be measured at cost, |  | ended 30 June 2029 onwards. | 
+ |  | and is considered a zero cost concessionary lease. All right-of-use |  |  | 
+ |  | assets under zero cost concessionary leases are measured at zero |  | Critical accounting estimates and judgements | 
+ |  | cost rather than at fair value, except for vested improvements on |  | The preparation of a financial report in conformity with Australian Accounting | AASB 101.122
+ |  | concessionary land leases such as roads, buildings or other |  | Standards requires management to make judgements, estimates and | AASB 101.125
+ |  | infrastructure which continue to be reported at fair value, as opposed |  | assumptions that effect the application of policies and reported amounts of | 
+ |  | to the vested land which is measured at zero cost. The measurement |  | assets and liabilities, income and expenses. | 
+AASB 101.20(c) |  | of vested improvements at fair value is a departure from AASB 16 Leases |  |  | 
+ |  | which would have required the Shire to measure any vested |  | The estimates and associated assumptions are based on historical | 
+ |  | improvements at zero cost. |  | experience and various other factors that are believed to be reasonable | 
+ |  |  |  | under the circumstances; the results of which form the basis of making the | 
+Exclude paragraph |  | The Local Government (Financial Management) Regulations 1996 |  | judgements about carrying amounts of assets and liabilities that are not | 
+where not applicable |  | provide that: |  | readily apparent from other sources. Actual results may differ from these | 
+ |  | - land and buildings classified as property, plant and equipment; or |  | estimates. | 
+ |  | - infrastructure; or |  |  | 
+ |  | - vested improvements that the local government controls; |  | As with all estimates, the use of different assumptions could lead to | 
+ |  | are measured at reportable value, and are only required to be revalued every |  | material changes in the amounts reported in the financial report. | 
+ |  | five years. Revaluing these non-financial assets every five years is a |  |  | 
+AASB 101.20(c) |  | departure from AASB 116 Property, Plant and Equipment, which would have |  | The following are estimates and assumptions that have a significant | 
+ |  | required the Shire to assess at each reporting date whether the carrying |  | risk of causing a material adjustment to the carrying amounts of assets | 
+ |  | amount of the above mentioned non-financial assets materially differs from |  | and liabilities within the next financial year and further information on their | 
+ |  | their fair value and, if so, revalue the class of non-financial assets. |  | nature and impact can be found in the relevant note: | 
+ |  |  |  | • Fair value measurement of assets carried at reportable | 
+AASB 108.13 |  | Accounting policies which have been adopted in the preparation of this |  | value including: | 
+ |  | financial report have been consistently applied unless stated otherwise. |  | • Property, plant and equipment - Note 8 | 
+ |  | Except for cash flow and rate setting information, the financial report has |  | • Infrastructure - Note 9 | 
+ |  | been prepared on the accrual basis and is based on historical costs, |  | • Expected credit losses on financial assets - Note 5 | 
+ |  | modified, where applicable, by the measurement at fair value of selected |  | • Assets held for sale - Note 7 | 
+ |  | non-current assets, financial assets and liabilities. |  | • Impairment losses of non-financial assets - Note 10 | 
+ |  |  |  | • Investment property - Note 12 | 
+ |  | The local government reporting entity |  | • Estimated useful life of intangible assets - Note 13 | 
+ |  | All funds through which the Shire controls resources to carry on its |  | • Measurement of employee benefits - Note 17 | 
+ |  | functions have been included in the financial statements forming part |  | • Measurement of provisions - Note 18 | 
+ |  | of this financial report. |  |  | 
+ |  |  |  | Fair value heirarchy information can be found in Note 28 | 
+ |  | All monies held in the Trust Fund are excluded from the financial |  |  | 
+ |  | statements. A separate statement of those monies appears at |  |  | 
+ |  | Note 33 of the financial report. |  |  | 
+--- SHEET: Rev & Exp ---
+ |  | SHIRE OF COUNTRY |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  | 
+ | 2. | REVENUE AND EXPENSES |  |  |  |  | 
+ | (a) | Revenue |  |  |  |  | 
+ |  | Contracts with customers |  |  |  |  | 
+AASB15.110 |  | Recognition of revenue is dependant on the source of revenue and the associated terms and conditions associated with each source |  |  |  |  | 
+ |  | of revenue and recognised as follows: |  |  |  |  | 
+AASB15.119
+AASB15.124
+AASB15.125
+AASB15.126 |  | Revenue category | Nature of goods and services | When obligations typically satisfied | Payment terms | Returns/refunds/ warranties | Timing of revenue recognition
+ |  | Grants, subsidies and contributions | Provision of community events | Over time | Fixed terms transfer of funds based on agreed milestones and reporting | Contract obligation if project not complete | Output method based on project milestones and/or completion date matched to performance obligations
+ |  | Fees and charges - licences, registrations, approvals | Building, planning, development and animal management | Single point in time | Full payment prior to issue | None | On payment of the licence, registration or approval
+ |  | Fees and charges - waste management entry fees | Waste treatment, recycling and disposal service at disposal sites | Single point in time | Payment in advance at gate or on normal trading terms if credit provided | None | On entry to facility
+ |  | Fees and charges - airport landing charges | Permission to use facilities and runway | Single point in time | Monthly in arrears | None | On landing/departure event
+ |  | Fees and charges - sale of stock | Aviation fuel, kiosk and visitor centre stock | Single point in time | In full in advance, on 15 day credit | Refund for faulty goods | At point of sale
+ |  | Other revenue - private works | Contracted private works | Single point in time | Monthly in arrears | None | At point of service
+AASB 15.122, 126 (a) |  | Consideration from contracts with customers is included in the transaction price. |  |  |  |  | 
+ |  | Revenue recognition |  |  |  |  | 
+AASB 1058.36 |  | Rate revenue was recognised from the rate record as soon as practicable after the Shire resolved to impose rates in the financial year as well as when |  |  |  |  | 
+ |  | the rate record was amended to ensure the information in the record was current and correct. |  |  |  |  | 
+AASB 15.113 (a) |  | Revenue recognised during the year under each basis of recognition by nature of goods or services is provided in the table below: |  |  |  |  | 
+ |  | For the year ended 30 June 2026 |  |  |  |  | 
+ |  | Nature | Contracts with customers | Capital grant/contributions | Statutory requirements | Other | Total
+ |  |  | $ | $ | $ | $ | $
+AASB 1058.28 |  | Rates | 0 | 0 | 37662797 | 0 | 37662797
+AASB 15.114 |  | Grants, subsidies and contributions | 560000 | 0 | 126368 | 6644707 | 7331075
+AASB 1058.28 |  | Fees and charges | 4344761 | 0 | 11674113 | 3198060 | 19216934
+ |  | Service charges | 0 | 0 | 110365 | 0 | 110365
+AASB 1058.29(a)(i) |  | Interest revenue | 0 | 0 | 37985 | 824308 | 862293
+ |  | Other revenue | 161134 | 0 | 0 | 362199 | 523333
+ |  | Capital grants, subsidies and contributions | 0 | 11280954 | 2648711 | 812631 | 14742296
+ |  | Total | 5065895 | 11280954 | 52260339 | 11841905 | 80449093
+ |  | For the year ended 30 June 2025 |  |  |  |  | 
+ |  | Nature | Contracts with customers | Capital grant/contributions | Statutory requirements | Other | Total
+ |  |  | $ | $ | $ | $ | $
+AASB 1058.28 |  | Rates | 0 | 0 | 36868923 | 0 | 36868923
+AASB 15.114 |  | Grants, subsidies and contributions | 106549 | 0 | 0 | 8064577 | 8171126
+AASB 1058.28 |  | Fees and charges | 4136571 | 0 | 10264787 | 3935360 | 18336718
+ |  | Service charges | 0 | 0 | 110500 | 0 | 110500
+AASB 1058.29(a)(i) |  | Interest revenue | 0 | 0 | 35687 | 741890 | 777577
+ |  | Other revenue | 346540 | 0 | 0 | 807827 | 1154367
+ |  | Capital grants, subsidies and contributions | 0 | 16487941 | 1567410 | 755403 | 18810754
+ |  | Total | 4589660 | 16487941 | 48847307 | 14305057 | 84229965
+ |  | SHIRE OF COUNTRY |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  | 
+ | 2. | REVENUE AND EXPENSES (Continued) |  |  |  |  | 
+ | (a) | Revenue (Continued) |  |  | 2026 | 2025 | 
+ |  |  |  | Note | Actual | Actual | 
+ |  |  |  |  | $ | $ | 
+AASB 1058.23 |  | Assets and services acquired below fair value |  |  |  |  | 
+AASB 1058.26 (a) |  | Contributed assets |  |  | 3821078 | 300000 | 
+AASB 1058.26 (b) |  | Recognised volunteer services |  |  | 255350 | 0 | 
+ |  |  |  |  | 4076428 | 300000 | 
+AASB 1058.27 |  | The Shire utilises volunteer services at the fire station, library and |  |  |  |  | 
+ |  | beach lifeguards. When beach lifeguard volunteers are |  |  |  |  | 
+ |  | not available, the Shire employs paid beach lifeguards, and therefore |  |  |  |  | 
+ |  | the fair value of beach lifeguard volunteers can be reliably measured. |  |  |  |  | 
+ |  | All other volunteer services are not recognised as revenue as |  |  |  |  | 
+ |  | the fair value of the services cannot be reliably estimated. |  |  |  |  | 
+ |  | Interest revenue |  |  |  |  | 
+ |  | Financial assets at amortised cost - self-supporting loans |  |  | 16798 | 21011 | 
+ |  | Interest on reserve account |  |  | 382176 | 334404 | 
+FM Reg 43 (b) |  | Trade and other receivables overdue interest |  |  | 2534 | 2368 | 
+ |  | Other interest revenue |  |  | 460785 | 419794 | 
+ |  |  |  |  | 862293 | 777577 | 
+FM Reg 36(2)(d) |  | The 2026 original budget estimate in relation to: |  |  |  |  | 
+ |  | Trade and other receivables overdue interest was $2,500. |  |  |  |  | 
+ | (b) | Expenses |  |  |  |  | 
+AASB 1054.10 |  | Auditors remuneration |  |  |  |  | 
+ |  | - Audit of the Annual Financial Report |  |  | 45689 | 41067 | 
+AASB 1054.11 |  | - Other services – grant acquittals |  |  | 3674 | 3168 | 
+ |  |  |  |  | 49363 | 44235 | 
+ |  | Employee Costs |  |  |  |  | 
+AASB 101.97 
+AASB 119.25 |  | Employee benefit costs |  |  | 23347167 | 22953416 | 
+ |  | Other employee costs |  |  | 2451452 | 2295342 | 
+ |  |  |  |  | 25798619 | 25248758 | 
+ |  | Finance costs |  |  |  |  | 
+AASB 7.20(b) |  | Interest and financial charges paid/payable for lease liabilities and borrowings |  |  | 545521 | 578906 | 
+AASB 137.60 |  | Provisions: unwinding of discount |  |  | 2325 | 0 | 
+ |  |  |  |  | 547846 | 578906 | 
+ |  | Other expenditure |  |  |  |  | 
+AASB 1058.29 (a) (ii) |  | Impairment losses on rates and statutory receivables |  |  | 3681 | 1145 | 
+AASB 15.113 (b) |  | Impairment losses on trade receivables |  |  | 4897 | 1317 | 
+AASB 15.113 (b) |  | Impairment losses on other receivables |  |  | 1980 | 1659 | 
+AASB 15.113 (b) |  | Impairment losses on contract assets |  |  | 8740 | 0 | 
+AASB 136.126 (a) |  | Impairment losses on property, plant and equipment |  | 8(a) | 95000 | 0 | 
+AASB 101.98(a) |  | Write down of inventories to net realisable value |  | 6 | 1162609 | 623500 | 
+ |  | Sundry expenses |  |  | 201609 | 169138 | 
+ |  |  |  |  | 1478516 | 796759 | 
+AASB 15.118(c) |  | The impairment loss on contract assets has been recognised in relation to expenditure incurred for a future |  |  |  |  | 
+ |  | event for which grant funding is yet to be received. This amount was previously recognised as revenue |  |  |  |  | 
+ |  | as the Shire had satisfied the relevant performance obligations in the contract. During review of the grant |  |  |  |  | 
+ |  | expenditure management identified certain expenses as unable to be claimed under the grant agreement. |  |  |  |  | 
+ |  | The write down of inventories to net realisable value relates to the revaluation of land held for resale |  |  |  |  | 
+ |  | following the completion and marketing of stage 2 of the subdivision development. |  |  |  |  | 
+--- SHEET: Cash ---
+ |  | SHIRE OF COUNTRY |  |  |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  |  |  | 
+ | 3. | CASH AND CASH EQUIVALENTS |  |  | Note | 2026 | 2025 |  | 
+ |  |  |  |  |  | $ | $ |  | 
+AASB 101.77 |  | Cash at bank and on hand |  |  |  | 4137864 | 8187302 |  | 
+ |  | Term deposits |  |  |  | 20424815 | 11454473 |  | 
+ |  | Total cash and cash equivalents |  |  |  | 24562679 | 19641775 |  | 
+ |  | Held as |  |  |  |  |  |  | 
+ |  | - Unrestricted cash and cash equivalents |  |  |  | 9329223 | 8826765 |  | 
+ |  | - Restricted cash and cash equivalents |  |  | 20 | 15233456 | 10815010 |  | 
+ |  |  |  |  |  | 24562679 | 19641775 |  | 
+AASB 101.117 |  | MATERIAL ACCOUNTING POLICIES |  |  |  |  |  |  | 
+ |  | Cash and cash equivalents |  |  | Restricted financial assets |  |  |  | 
+AASB 107.6 |  | Cash and cash equivalents include cash on hand, cash at bank, |  |  | Restricted financial asset balances are not available for general use |  |  |  | AASB 1058.37
+AASB 107.7 |  | deposits available on demand with banks and other short term |  |  | by the local government due to externally imposed restrictions. |  |  |  | 
+AASB 107.46 |  | highly liquid investments with original maturities of three months |  |  | Restrictions are specified in an agreement, contract or legislation. |  |  |  | 
+ |  | or less that are readily convertible to known amounts of cash |  |  | This applies to reserve accounts, unspent grants, subsidies and |  |  |  | 
+ |  | and which are subject to an insignificant risk of changes in value. |  |  | contributions and unspent loans that have not been fully expended in |  |  |  | 
+ |  |  |  |  | the manner specified by the contributor, legislation or loan agreement. |  |  |  | 
+ |  | Bank overdrafts are reported as short term borrowings in current |  |  |  |  |  |  | 
+ |  | liabilities in the statement of financial position. |  |  |  |  |  |  | 
+ |  | Term deposits are presented as cash equivalents if they have |  |  |  |  |  |  | 
+ |  | a maturity of three months or less from the date of acquisition |  |  |  |  |  |  | 
+ |  | and are repayable with 24 hours notice with no loss of interest. |  |  |  |  |  |  | 
+ | 4. | OTHER FINANCIAL ASSETS |  |  | Note | 2026 | 2025 |  | 
+AASB 7.6 |  |  |  |  |  | $ | $ |  | 
+AASB 101.77 | (a) | Current assets |  |  |  |  |  |  | 
+AASB 7.8(f) |  | Financial assets at amortised cost |  |  |  | 9332905 | 8372692 |  | 
+ |  |  |  |  |  | 9332905 | 8372692 |  | 
+ |  | Other financial assets at amortised cost |  |  |  |  |  |  | 
+AASB 101.77 |  | Self-supporting loans receivable |  |  | 30(d) | 165843 | 165843 |  | 
+AASB 101.77 |  | Term deposits |  |  |  | 7167062 | 7106849 |  | 
+AASB 101.77 |  | Treasury bonds |  |  |  | 2000000 | 1100000 |  | 
+ |  |  |  |  |  | 9332905 | 8372692 |  | 
+ |  | Held as |  |  |  |  |  |  | 
+ |  | - Unrestricted other financial assets at amortised cost |  |  |  | 165843 | 165843 |  | 
+ |  | - Restricted other financial assets at amortised cost |  |  | 19(a) | 9167062 | 8206849 |  | 
+ |  |  |  |  |  | 9332905 | 8372692 |  | 
+AASB 7.31 | (b) | Non-current assets |  |  |  |  |  |  | 
+AASB 7.8(f) |  | Financial assets at amortised cost |  |  |  | 2358080 | 523923 |  | 
+AASB 7.8(a) |  | Financial assets at fair value through profit or loss |  |  |  | 23160 | 17517 |  | 
+ |  |  |  |  |  | 2381240 | 541440 |  | 
+ |  | Financial assets at amortised cost |  |  |  |  |  |  | 
+AASB 101.77 |  | Self-supporting loans receivable |  |  |  | 358080 | 523923 |  | 
+ |  | Term deposits |  |  |  | 2000000 | 0 |  | 
+ |  |  |  |  |  | 2358080 | 523923 |  | 
+ |  | Financial assets at fair value through profit or loss |  |  |  |  |  |  | 
+AASB 101.77 |  | Units in Local Government House Trust - opening balance |  |  |  | 17517 | 12409 |  | 
+ |  | Movement attributable to fair value increment |  |  |  | 5643 | 5108 |  | 
+ |  | Units in Local Government House Trust - closing balance |  |  |  | 23160 | 17517 |  | 
+ |  | Loans receivable from clubs/institutions have the same terms and conditions as the related borrowing disclosed in Note 31(a) as self- |  |  |  |  |  |  | 
+ |  | supporting loans. Fair value of financial assets at fair value through profit or loss is determined from the net asset value of the units |  |  |  |  |  |  | 
+ |  | held in the Trust at balance date as compiled by WALGA. |  |  |  |  |  |  | 
+AASB 101.117 |  | MATERIAL ACCOUNTING POLICIES |  |  |  |  |  |  | 
+ |  | Other financial assets at amortised cost |  |  | Financial assets at fair value through profit or loss |  |  |  | 
+AASB 9.4.1.2 |  | The Shire classifies financial assets at amortised cost if both of |  |  | The Shire classifies the following financial assets at fair |  |  |  | AASB 9.4.1.5
+ |  | the following criteria are met: |  |  | value through profit or loss: |  |  |  | 
+ |  | -  the asset is held within a business model whose objective is to |  |  | - debt investments which do not qualify for measurement at either |  |  |  | 
+ |  | collect the contractual cashflows; and |  |  | amortised cost or fair value through other comprehensive income. |  |  |  | 
+ |  | -  the contractual terms give rise to cash flows that are solely |  |  | - equity investments which the Shire has elected to recognise as |  |  |  | 
+ |  | payments of principal and interest. |  |  | fair value through profit or loss. |  |  |  | 
+ |  | Fair values of financial assets at amortised cost are not materially |  |  |  |  |  |  | 
+ |  | different to their carrying amounts, since the interest receivable |  |  |  |  |  |  | 
+ |  | on those assets is either close to current market rates or the |  |  |  |  |  |  | 
+ |  | assets are of a short term nature. Non-current financial assets at |  |  |  |  |  |  | 
+ |  | amortised cost fair values are based on discounted cash flows using |  |  |  |  |  |  | 
+ |  | a current market rates. They are classified as level 2 fair values in |  |  |  |  |  |  | 
+ |  | the fair value hierarchy (see Note 28 (i)) due to the observable |  |  |  |  |  |  | 
+ |  | market rates. |  |  |  |  |  |  | 
+AASB 107.33 |  | Interest received is presented under cashflows from operating |  |  |  |  |  |  | 
+ |  | activities in the Statement of Cash Flows where it is earned from |  |  |  |  |  |  | 
+ |  | financial assets that are held for cash management purposes. |  |  |  |  |  |  | 
+--- SHEET: Trade and Other Receivables ---
+ |  | SHIRE OF COUNTRY |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  | 
+ | 5. | TRADE AND OTHER RECEIVABLES |  | Note | 2026 | 2025 | 
+ |  |  |  |  | $ | $ | 
+AASB 101.66
+AASB 101.77
+AASB 101.78(b) |  | Current |  |  |  |  | 
+AASB 9.5.1.3, 9.5.2.1
+AASB 1058.29(a) |  | Rates and statutory receivables |  |  | 999070 | 756897 | 
+AASB 15.116 (a) |  | Trade receivables |  |  | 619220 | 763909 | 
+AASB 9.5.1.3, 9.5.2.1 |  | Other receivables |  |  | 406531 | 331212 | 
+Interpretation 1031 |  | GST receivable |  |  | 504760 | 75679 | 
+AASB 9.5.1.3 |  | Receivables for employee related provisions |  | 17 | 25034 | 20253 | 
+AASB 9.5.5.1 |  | Allowance for credit losses of rates and statutory receivables |  |  | -1568 | -2332 | 
+AASB 9.5.5.1 |  | Allowance for credit losses of trade receivables |  | 26(b) | -12347 | -11030 | 
+AASB 9.5.5.1 |  | Allowance for credit losses of other receivables |  | 26(b) | -2304 | -1956 | 
+ |  |  |  |  | 2538396 | 1932632 | 
+AASB 101.66,77 |  | Non-current |  |  |  |  | 
+AASB 9.5.1.1, 5.2.1 |  | Rates and statutory receivables |  |  | 195448 | 164810 | 
+ |  |  |  |  | 195448 | 164810 | 
+AASB 7.42D(a)-(c),(e) |  | The carrying amounts of the trade and other receivables include receivables which are subject to a factoring arrangement. |  |  |  |  | 
+AASB 9.B4.1.3 |  | Under the factoring arrangement, the Shire of Country has transferred the relevant receivables to the factor in |  |  |  |  | 
+ |  | exchange for cash and is prevented from selling or pledging the receivables. Late payment and credit risk remains |  |  |  |  | 
+ |  | with the Shire of Country, therefore the Shire continues to recognise the transferred assets in their entirety. The |  |  |  |  | 
+ |  | amount repayable under the factoring arrangement is presented as a secured borrowing under other loans at |  |  |  |  | 
+ |  | Note 16. The Shire considers that the held to collect business model remains appropriate for these receivables and |  |  |  |  | 
+ |  | continues measuring them at amortised cost. |  |  |  |  | 
+AASB 15.116(a) |  | Disclosure of opening and closing balances related to contracts with customers |  |  |  |  | 
+ |  | Information about receivables from contracts with |  |  | 2022-06-30 00:00:00 | 2023-06-30 00:00:00 | 2022-07-01 00:00:00
+ |  | customers. |  |  | 2026 | 2025 | 2024
+ |  |  |  | Note | Actual | Actual | Actual
+ |  |  |  |  | $ | $ | $
+ |  | Trade and other receivables from contracts with customers |  |  | 478071 | 525274 | 538382
+ |  | Contract assets |  | 7 | 413813 | 23000 | 12560
+ |  | Allowance for credit losses of trade receivables |  | 5 | -12347 | -11030 | -11546
+ |  | Allowance for impairment of contract assets |  | 7 | -8740 | 0 | 0
+AASB 15.116(a) |  | Total trade and other receivables from contracts with customers |  |  | 870797 | 537244 | 539396
+AASB 101.117 |  | MATERIAL ACCOUNTING POLICIES |  |  |  |  | 
+ |  | Rates and statutory receivables |  | Classification and subsequent measurement |  |  | 
+AASB 9.Aus2.1.1 |  | Rates and statutory receivables are non-contractual |  | Receivables which are generally due for settlement within |  |  | AASB 101.66
+ |  | receivables arising from statutory requirements and include |  | 30 days except rates receivables which are expected to be |  |  | 
+ |  | amounts due from ratepayers for unpaid rates and service |  | collected within 12 months are classified as current assets. |  |  | 
+ |  | charges and other statutory charges or fines. |  | All other receivables such as deferred pensioner rates |  |  | 
+ |  |  |  | receivable more than 12 months after the end of the reporting |  |  | 
+AASB 9.C6 |  | Rates and statutory receivables are recognised when the |  | period are classified as non-current assets. |  |  | 
+AASB 9.C7 |  | taxable event has occurred and the amount can be |  |  |  |  | 
+ |  | measured reliably. |  | Trade and other receivables are held with the objective |  |  | 
+ |  |  |  | to collect the contractual cashflows and therefore the Shire |  |  | 
+ |  | Trade receivables |  | measures them subsequently at amortised cost using |  |  | 
+ |  | Trade receivables are amounts receivable from contractual |  | the effective interest rate method. |  |  | 
+ |  | arrangements with customers for goods sold, services |  |  |  |  | 
+ |  | performed or grants or contributions with sufficiently |  | Due to the short term nature of current receivables, their |  |  | AASB 7.25,29(a)
+ |  | specific performance obligations or for the construction of |  | carrying amount is considered to be the same as their |  |  | AASB 13.97,93(b),(d)
+ |  | recognisable non-financial assets as part of the ordinary |  | fair value. Non-current receivables are indexed to |  |  | 
+ |  | course of business. |  | inflation, therefore any difference between the face value |  |  | 
+ |  |  |  | and fair value is considered immaterial. |  |  | 
+ |  | Other receivables |  |  |  |  | 
+ |  | Other receivables are amounts receivable from contractual |  |  |  |  | 
+ |  | arrangements with third parties other than contracts |  |  |  |  | 
+ |  | with customers and amounts receivable as grants with |  |  |  |  | 
+ |  | sufficiently specific performance obligations or for the |  |  |  |  | 
+ |  | construction of recognisable non-financial assets. |  |  |  |  | 
+ |  | Measurement |  |  |  |  | 
+AASB 9.5.1.3 |  | Trade and other receivables are recognised initially at the |  |  |  |  | 
+AASB 7.21 |  | amount of the transaction price. |  |  |  |  | 
+ |  | SHIRE OF COUNTRY |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  | 
+ | 6. | INVENTORIES |  |  |  |  | 
+ |  |  |  | Note | 2026 | 2025 | 
+AASB 101.77 |  | Current |  |  | $ | $ | 
+AASB 102.36(b) |  | Fuel and materials |  |  | 568974 | 473684 | 
+AASB 101.78(c) |  | Visitor centre stock |  |  | 126840 | 80654 | 
+ |  | Land held for resale |  |  |  |  | 
+ |  | Cost of acquisition |  |  | 10656 | 79500 | 
+ |  | Development costs |  |  | 165484 | 2356984 | 
+ |  |  |  |  | 871954 | 2990822 | 
+ |  | Non-current |  |  |  |  | 
+ |  | Land held for resale |  |  |  |  | 
+ |  | Cost of acquisition |  |  | 56040 | 56040 | 
+ |  | Development costs |  |  | 3474321 | 1264920 | 
+ |  |  |  |  | 3530361 | 1320960 | 
+ |  | The following movements in inventories occurred during the year: |  |  |  |  | 
+ |  | Balance at beginning of year |  |  | 4311782 | 3936999 | 
+AASB 102.36(d) |  | Inventories expensed during the year |  |  | -997735 | -567401 | 
+AASB 102.36(e) |  | Write down of inventories to net realisable value |  | 2(b) | -1162609 | -623500 | 
+ |  | Additions to inventory |  |  | 2250877 | 1565684 | 
+AASB 102.36(b) |  | Balance at end of year |  |  | 4402315 | 4311782 | 
+AASB 101.117(b) |  | MATERIAL ACCOUNTING POLICIES |  |  |  |  | 
+AASB 102 |  | General |  | Land held for resale (Continued) |  |  | 
+AASB 102.9 |  | Inventories are measured at the lower of cost and net |  | Borrowing costs and holding costs incurred after |  |  | 
+ |  | realisable value. |  | development is completed are expensed. |  |  | 
+AASB 102.36(a) |  | Net realisable value is the estimated selling price in the |  | Gains and losses are recognised in profit or loss at |  |  | 
+ |  | ordinary course of business less the estimated costs of |  | the time of signing an unconditional contract of sale if |  |  | 
+ |  | completion and the estimated costs necessary to make |  | significant risks and rewards, and effective control over |  |  | 
+ |  | the sale. |  | the land, are passed onto the buyer at this point. |  |  | 
+ |  | Land held for resale |  | Land held for resale is classified as current except |  |  | 
+AASB 102.9 |  | Land held for development and resale is valued at the |  | where it is expected to be sold more than 12 months after |  |  | 
+AASB 102.10 |  | lower of cost and net realisable value. Cost includes the |  | the end of the reporting period based on the Shire’s |  |  | 
+AASB 102.36(a) |  | cost of acquisition, development, and holding costs until |  | intentions to release for sale. |  |  | 
+ |  | completion of development. |  |  |  |  | 
+--- SHEET: Other assets ---
+ |  | SHIRE OF COUNTRY |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  | 
+ | 7. | OTHER ASSETS |  |  |  |  | 
+ |  |  |  | 2026 | 2025 |  | 
+ |  |  |  | $ | $ |  | 
+ |  | Other assets - current |  |  |  |  | 
+AASB 101.77,78(b) |  | Prepayments |  | 505684 | 566051 |  | 
+AASB 15.116(a) |  | Contract assets |  | 413813 | 129541 |  | 
+AASB 15.113(b) |  | Allowance for impairment of contract assets |  | -8740 | 0 |  | 
+ |  |  |  | 910757 | 695592 |  | 
+AASB 5.38 |  | Non-current assets held for sale |  | 653000 | 0 |  | 
+ |  | Land classified as non-current assets held for sale |  |  |  |  | 
+AASB 5.41(a),(b),(c) |  | During the year council elected to dispose of vacant land on Main Street. The property is currently being marketed for sale. |  |  |  |  | 
+ |  | The property is to be disposed of by public auction in August 2026, with a number of parties having already shown an interest |  |  |  |  | 
+ |  | in the property. |  |  |  |  | 
+AASB 101.117 |  | MATERIAL ACCOUNTING POLICIES |  |  |  |  | 
+ |  | Other current assets |  | Non-current assets held for sale |  |  | AASB 5.6 to 12A
+ |  | Other non-financial assets include prepayments which |  | Assets are classified as held for sale where |  |  | 
+ |  | represent payments in advance of receipt of goods or |  | the carrying amount will be recovered through a sale rather |  |  | 
+ |  | services or that part of expenditure made in one |  | than continuing use and the asset is available for |  |  | 
+ |  | accounting period covering a term extending beyond |  | immediate sale with a sale being highly probable. |  |  | 
+ |  | that period. |  | Non-current assets classified as held for sale are valued |  |  | AASB 5.15
+ |  |  |  | at the lower of the carrying amount and fair value less |  |  | 
+ |  | Contract assets |  | costs to sell. |  |  | 
+AASB 15.117 |  | Contract assets primarily relate to the Shire's right to |  |  |  |  | 
+ |  | consideration for work completed but not billed at the end of |  | The fair value of land was determined using the sales |  |  | AASB 13.91(a)
+ |  | the period. |  | comparison approach using comparable properties |  |  | AASB 13.93(b),(d)
+ |  |  |  | in the area. This is a level 2 measurement as |  |  | AASB 5.41(c)
+AASB 15.118 (c) |  | Impairment of assets associated with contracts with |  | per the fair value hierarchy set out in Note 28(i). |  |  | 
+ |  | customers are detailed at Note 2(b). |  |  |  |  | 
+ |  |  |  | The fair value measurement also takes into account |  |  | AASB 13.27-33
+ |  |  |  | a market participant’s ability to use the asset in its highest |  |  | 
+ |  |  |  | and best use or to sell it to another market participant that |  |  | 
+ |  |  |  | would use the asset in its highest and best use. |  |  | 
+--- SHEET: PPE ---
+ |  | SHIRE OF COUNTRY |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | 8. | PROPERTY, PLANT AND EQUIPMENT |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | (a) | Movements in balances |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | Movement in the balances of each class of property, plant and equipment between the beginning and the end of the current financial year. |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 16.95 |  |  |  | Assets not subject to operating lease |  |  | Assets subject to operating lease |  |  | Total property |  |  |  |  | Plant and equipment |  | 
+ |  |  | Note | Land | Buildings |  | Land | Buildings |  | Land | Buildings | Work in progress | Total property |  | Furniture and equipment | Plant and equipment | Total property, plant and equipment
+ |  |  |  | $ | $ |  | $ | $ |  | $ | $ | $ | $ |  | $ | $ | $
+ |  | Balance at 1 July 2024 |  | 64119340 | 57664893 |  | 10657 | 563138 |  | 64129997 | 58228031 | 3404707 | 125762735 |  | 4204094 | 8790546 | 138757375
+AASB 116.73(e)(i) |  | Additions* |  | 0 | 8413491 |  | 0 | 0 |  | 0 | 8413491 | 1508964 | 9922455 |  | 45311 | 3346932 | 13314698
+AASB 116.73(e)(ix) |  | Disposals |  | 0 | -236541 |  | 0 | 0 |  | 0 | -236541 | 0 | -236541 |  | 0 | -740672 | -977213
+AASB 116.73(e)(vii) |  | Depreciation |  | 0 | -868480 |  | 0 | -6435 |  | 0 | -874915 | 0 | -874915 |  | -342141 | -854249 | -2071305
+ |  | Transfers |  | 0 | 2567097 |  | 0 | 0 |  | 0 | 2567097 | -2567097 | 0 |  | 0 | 0 | 0
+ |  | Balance at 30 June 2025 |  | 64119340 | 67540460 |  | 10657 | 556703 |  | 64129997 | 68097163 | 2346574 | 134573734 |  | 3907264 | 10542557 | 149023555
+ |  | Comprises: |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 116.73(d) |  | Gross balance amount at 30 June 2025 |  | 64119340 | 71688550 |  | 10657 | 563138 |  | 64129997 | 72251688 | 2346574 | 138728259 |  | 4904276 | 13266977 | 156899512
+AASB 116.73(d) |  | Accumulated depreciation at 30 June 2025 |  | 0 | -3592090 |  | 0 | -6435 |  | 0 | -3598525 | 0 | -3598525 |  | -997012 | -2724420 | -7319957
+AASB 116.73(d) |  | Accumulated impairment loss at 30 June 2025 |  | 0 | -556000 |  | 0 | 0 |  | 0 | -556000 | 0 | -556000 |  | 0 | 0 | -556000
+ |  | Balance at 30 June 2025 | 8(b) | 64119340 | 67540460 |  | 10657 | 556703 |  | 64129997 | 68097163 | 2346574 | 134573734 |  | 3907264 | 10542557 | 149023555
+AASB 116.73(e)(i) |  | Additions* |  | 0 | 3723171 |  | 0 | 0 |  | 0 | 3723171 | 2227620 | 5950791 |  | 704665 | 2625933 | 9281389
+AASB 116.73(e)(ix) |  | Disposals |  | -135000 | 0 |  | 0 | 0 |  | -135000 | 0 | 0 | -135000 |  | 0 | -725425 | -860425
+AASB 116.73(e)(iv) |  | Revaluation increments / (decrements) transferred to revaluation surplus |  | 243156 | 2280113 |  | 0 | 0 |  | 243156 | 2280113 | 0 | 2523269 |  | 0 | 0 | 2523269
+ |  | Assets classified as held for sale |  | -653000 | 0 |  | 0 | 0 |  | -653000 | 0 | 0 | -653000 |  | 0 | 0 | -653000
+ |  | Impairment (losses) / reversals** |  | 0 | 0 |  | 0 | 0 |  | 0 | 0 | 0 | 0 |  | 0 | -95000 | -95000
+AASB 116.73(e)(vii) |  | Depreciation |  | 0 | -966304 |  | 0 | -6435 |  | 0 | -972739 | 0 | -972739 |  | -352641 | -905883 | -2231263
+ |  | Transfers |  | 0 | 3589071 |  | 0 | 0 |  | 0 | 3589071 | -3589071 | 0 |  | 0 | 0 | 0
+ |  | Balance at 30 June 2026 |  | 63574496 | 76166511 |  | 10657 | 550268 |  | 63585153 | 76716779 | 985123 | 141287055 |  | 4259288 | 11442182 | 156988525
+ |  | Comprises: |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 116.73(d) |  | Gross balance amount at 30 June 2026 |  | 63574496 | 81280905 |  | 10657 | 563138 |  | 63585153 | 81844043 | 985123 | 146414319 |  | 5608941 | 15167485 | 167190745
+AASB 116.73(d) |  | Accumulated depreciation at 30 June 2026 |  | 0 | -4558394 |  | 0 | -12870 |  | 0 | -4571264 | 0 | -4571264 |  | -1349653 | -3630303 | -9551220
+AASB 116.73(d) |  | Accumulated impairment loss at 30 June 2026 |  | 0 | -556000 |  | 0 | 0 |  | 0 | -556000 | 0 | -556000 |  | 0 | -95000 | -651000
+AASB 101.77 |  | Balance at 30 June 2026 | 8(b) | 63574496 | 76166511 |  | 10657 | 550268 |  | 63585153 | 76716779 | 985123 | 141287055 |  | 4259288 | 11442182 | 156988525
+ |  | * Asset additions included non-cash additions. Refer to Note 2(a). |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 136.130(a) |  | ** The impairment loss relates to a grader damaged in an accident. The whole amount was recognised as other expense in profit or loss, as there was no amount |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | included in the asset revaluation surplus relating to plant and equipment. Refer Note 2(b). |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 116.74A(a) |  | An amount of $90,000 (nil in prior year) was received from an insurance company as compensation for the damage to the grader. |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+--- SHEET: PPE AASB13 ---
+ |  | SHIRE OF COUNTRY |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  |  |  |  |  |  |  |  | 
+ | 8. | PROPERTY, PLANT AND EQUIPMENT (Continued) |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 13.91 | (b) | Carrying amount measurements |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 116.77 |  | Asset class | Note | Carrying amount 2026 | Carrying amount 2025 | Fair value hierarchy |  | Valuation technique |  | Basis of valuation |  | Date of last valuation |  | Inputs used
+ |  |  |  | $ | $ |  |  |  |  |  |  |  |  | 
+ | (i) | Fair value - as determined at the last valuation date |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | Land and buildings |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | Land - market value |  | 11037997 | 11679100 | 2 |  | Market approach using recent observable market data for similar properties |  | Independent registered valuer |  | 2026-06-18 00:00:00 |  | Price per square metre
+ |  | Land - subject to usage restrictions |  | 52547156 | 52450897 | 3 |  | Market approach using recent observable market data for similar properties |  | Independent registered valuer |  | 2026-06-18 00:00:00 |  | Price per square metre, discounted due to usage restrictions
+ |  | Total land | 8(a) | 63585153 | 64129997 |  |  |  |  |  |  |  |  | 
+ |  | Buildings - non specialised |  | 3864406 | 3351869 | 2 |  | Market approach using recent observable market data for similar properties |  | Independent registered valuer |  | 2026-06-18 00:00:00 |  | Price per square metre
+ |  | Buildings - specialised |  | 72852373 | 64745294 | 3 |  | Cost approach using current replacement cost |  | Management valuation |  | 2026-06-18 00:00:00 |  | Construction costs and current condition, residual values and remaining useful life assessments inputs
+ |  | Total buildings | 8(a) | 76716779 | 68097163 |  |  |  |  |  |  |  |  | 
+ |  | Level 3 inputs are based on assumptions with regards to future values and patterns of consumption utilising current information. If the basis of these assumptions were varied, |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | they have the potential to result in a significantly higher or lower fair value measurement. |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | During the period there were no changes in the valuation techniques used by the local government to determine the fair value of property, plant and equipment using either |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | level 2 or level 3 inputs. The valuation techniques applied to property subject to lease was the same as that applied to property not subject to lease. |  |  |  |  |  |  |  |  |  |  |  | 
+--- SHEET: Infrastructure ---
+ |  | SHIRE OF COUNTRY |  |  |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  |  |  | 
+ | 9. | INFRASTRUCTURE |  |  |  |  |  |  | 
+ | (a) | Movements in balances |  |  |  |  |  |  | 
+ |  | Movement in the balances of each class of infrastructure between the beginning and the end of the current financial year. |  |  |  |  |  |  | 
+ |  |  | Infrastructure - roads | Infrastructure - footpaths | Infrastructure - drainage | Infrastructure - parks and ovals | Infrastructure - other | Infrastructure - landfill assets | Total infrastructure
+ |  |  | $ | $ | $ | $ | $ | $ | $
+AASB 116.73(e) |  | Balance at 1 July 2024 | 240069153 | 42220433 | 51597970 | 32918805 | 68939140 | 1873467 | 437618968
+AASB 116.73(e)(i) |  | Additions | 8168464 | 668430 | 478354 | 940951 | 6536378 | 0 | 16792577
+AASB 116.73(e)(iv) |  | Revaluation increments / (decrements) transferred to revaluation surplus | -5541368 | -17545047 | 0 | -3548140 | -15484112 | 0 | -42118667
+AASB 116.73(e)(v),(vi) |  | Revaluation (loss) / reversals transferred to profit or loss | 0 | 0 | -102356 | 0 | 0 | 0 | -102356
+AASB 116.73(e)(vii) |  | Depreciation | -7094251 | -756134 | -876345 | -635643 | -2222125 | -85680 | -11670178
+ |  | Balance at 30 June 2025 | 235601998 | 24587682 | 51097623 | 29675973 | 57769281 | 1787787 | 400520344
+ |  | Comprises: |  |  |  |  |  |  | 
+AASB 116.73(d) |  | Gross balance at 30 June 2025 | 367597754 | 31377775 | 85800436 | 47242811 | 83794399 | 2656070 | 618469245
+AASB 116.73(d) |  | Accumulated depreciation at 30 June 2025 | -131995756 | -6790093 | -34702813 | -17566838 | -26025118 | -868283 | -217948901
+AASB 116.73(e) |  | Balance at 30 June 2025 | 235601998 | 24587682 | 51097623 | 29675973 | 57769281 | 1787787 | 400520344
+AASB 116.73(e)(i) |  | Additions * | 3512905 | 608634 | 1800736 | 1803564 | 3968818 | 75000 | 11769657
+'AASB 116.73(e)(x) |  | Acquisition of infrastructure on recognition of related provision |  |  |  |  |  | 112988 | 112988
+ |  | Impairment (losses) / reversals ** | -1005689 | 0 | 0 | 0 | 0 | 0 | -1005689
+AASB 116.73(e)(vii) |  | Depreciation | -7118392 | -770801 | -986628 | -659910 | -2379808 | -88535 | -12004074
+ |  | Balance at 30 June 2026 | 230990822 | 24425515 | 51911731 | 30819627 | 59358291 | 1887240 | 399393226
+ |  | Comprises: |  |  |  |  |  |  | 
+AASB 116.73(d) |  | Gross balance at 30 June 2026 | 371110659 | 31986409 | 87601172 | 49046375 | 87763217 | 2844058 | 630351890
+AASB 116.73(d) |  | Accumulated depreciation at 30 June 2026 | -139114148 | -7560894 | -35689441 | -18226748 | -28404926 | -956818 | -229952975
+AASB 116.73(d) |  | Accumulated impairment loss at 30 June 2026 | -1005689 | 0 | 0 | 0 | 0 | 0 | -1005689
+AASB 101.77 |  | Balance at 30 June 2026 | 230990822 | 24425515 | 51911731 | 30819627 | 59358291 | 1887240 | 399393226
+ |  | * Asset additions included non-cash additions. Refer to Note 2(a). |  |  |  |  |  |  | 
+AASB 136.130(a) |  | ** The impairment loss relates to assets damaged by a flood event. The whole amount was recognised in the asset revaluation surplus |  |  |  |  |  |  | 
+ |  | relating to the relevant asset class. Refer to Note 19. |  |  |  |  |  |  | 
+--- SHEET: Infr.AASB13 ---
+ |  | SHIRE OF COUNTRY |  |  |  |  |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  |  |  |  |  | 
+ | 9. | INFRASTRUCTURE (Continued) |  |  |  |  |  |  |  |  | 
+AASB 13.91 | (b) | Carrying amount measurements |  |  |  |  |  |  |  |  | 
+AASB 116.77 |  | Asset class | Fair value hierarchy |  | Valuation technique |  | Basis of valuation |  | Date of last valuation |  | Inputs used
+AASB 116.Aus77.1 | (i) | Fair value - as determined at the last valuation date |  |  |  |  |  |  |  |  | 
+ |  | Infrastructure - roads | 3 |  | Cost approach using current replacement cost |  | Management valuation |  | 2025-06-18 00:00:00 |  | Construction costs and current condition, and remaining useful life assessments inputs
+ |  | Infrastructure - footpaths | 3 |  | Cost approach using current replacement cost |  | Management valuation |  | 2025-06-18 00:00:00 |  | Construction costs and current condition, and remaining useful life assessments inputs
+ |  | Infrastructure - drainage | 3 |  | Cost approach using current replacement cost |  | Management valuation |  | 2025-06-18 00:00:00 |  | Construction costs and current condition, and remaining useful life assessments inputs
+ |  | Infrastructure - parks and ovals | 3 |  | Cost approach using current replacement cost |  | Management valuation |  | 2025-06-18 00:00:00 |  | Construction costs and current condition, and remaining useful life assessments inputs
+ |  | Infrastructure - other | 3 |  | Cost approach using current replacement cost |  | Management valuation |  | 2025-06-18 00:00:00 |  | Construction costs and current condition, and remaining useful life assessments inputs
+ |  | Infrastructure - landfill assets | 3 |  | Cost approach using current replacement cost |  | Management valuation |  | 2024-06-18 00:00:00 |  | Construction costs and current condition, and remaining useful life assessments inputs
+ |  | Level 3 inputs are based on assumptions with regards to future values and patterns of consumption utilising current information. If the basis of these assumptions were varied, they |  |  |  |  |  |  |  |  | 
+ |  | have the potential to result in a significantly higher or lower fair value measurement. |  |  |  |  |  |  |  |  | 
+ |  | During the period there were no changes in the valuation techniques used to determine the fair value of infrastructure using level 3 inputs. |  |  |  |  |  |  |  |  | 
+--- SHEET: Fixed Assets Depreciation ---
+ |  | SHIRE OF COUNTRY |  |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  |  | 
+ | 10. | FIXED ASSETS |  |  |  |  |  | 
+ | (a) | Depreciation |  |  |  |  |  | 
+AASB 101.117 |  | Depreciation rates |  |  |  |  |  | 
+AASB 116.73(c) |  | Useful lives for the different asset classes for the current and |  |  |  |  |  | 
+ |  | prior years are included in the table below: |  |  |  |  |  | 
+ |  | Asset class |  | Useful life |  |  |  | 
+AASB 101.77 |  | Buildings |  | 30 to 50 years |  |  |  | 
+ |  | Furniture and equipment |  | 4 to 10 years |  |  |  | 
+ |  | Plant and equipment |  | 5 to 15 years |  |  |  | 
+ |  | Sealed roads and streets |  |  |  |  |  | 
+ |  | formation |  | not depreciated |  |  |  | 
+ |  | pavement |  | 50 years |  |  |  | 
+ |  | seal |  |  |  |  |  | 
+ |  | - bituminous seals |  | 20 years |  |  |  | 
+ |  | - asphalt surfaces |  | 25 years |  |  |  | 
+ |  | Gravel roads |  |  |  |  |  | 
+ |  | formation |  | not depreciated |  |  |  | 
+ |  | pavement |  | 50 years |  |  |  | 
+ |  | Footpaths - slab |  | 20 years |  |  |  | 
+ |  | Sewerage piping |  | 100 years |  |  |  | 
+ |  | Water supply piping and drainage systems |  | 75 years |  |  |  | 
+ |  | Infrastructure other |  | 15 to 50 years |  |  |  | 
+ |  | Landfill assets |  | 30 years |  |  |  | 
+ |  | Right-of-use (buildings) |  | Based on the remaining lease term |  |  |  | 
+ |  | Right-of-use (plant and equipment) |  | Based on the remaining lease term |  |  |  | 
+AASB 108.39 |  | Revision of useful lives of plant and equipment |  |  |  |  |  | 
+AASB 116.76 |  | During the year the estimated total useful lives of plant and equipment used in the |  |  |  |  |  | 
+ |  | maintenance of road infrastructure were revised upwards from 10 to 15 years. The net |  |  |  |  |  | 
+ |  | effect of the change is a net decrease in depreciation going forward of $197,475. |  |  |  |  |  | 
+--- SHEET: Fixed Assets SAP ---
+ |  | SHIRE OF COUNTRY |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  | 
+ | 10. | FIXED ASSETS (Continued) |  |  | 
+AASB 101.117 |  | MATERIAL ACCOUNTING POLICIES |  |  | 
+AASB 116 |  | Initial recognition |  | Depreciation | 
+AASB 116.15 |  | An item of property, plant and equipment or infrastructure that qualifies |  | The depreciable amount of all property, plant and equipment and | AASB 116.73(b)
+ |  | for recognition as an asset is measured at its cost. |  | infrastructure, is depreciated on a straight-line basis over the | AASB 116.50
+ |  |  |  | individual asset’s useful life from the time the asset is held ready for | 
+ |  | Upon initial recognition, cost is determined as the amount paid (or |  | use. Leasehold improvements are depreciated over the shorter of | 
+ |  | other consideration given) to acquire the assets, plus costs incidental |  | either the unexpired period of the lease or the estimated useful life of | 
+ |  | to the acquisition. The cost of non-current assets constructed by the |  | the improvements. | 
+ |  | Shire includes the cost of all materials used in construction, direct |  |  | 
+ |  | labour on the project and an appropriate proportion of variable and |  | The assets residual values and useful lives are reviewed, and | AASB 116.51
+AASB 116.Aus15.1 |  | fixed overheads. For assets acquired at zero cost or otherwise |  | adjusted if appropriate, at the end of each reporting period. | 
+ |  | significantly less than fair value, cost is determined as fair value at the |  |  | 
+ |  | date of acquisition. |  | Depreciation on revaluation | 
+ |  |  |  | When an item of property, plant and equipment and infrastructure is | AASB 116.35
+FM Reg 17A(5) |  | Assets for which the fair value as at the date of acquisition is under |  | revalued, any accumulated depreciation at the date of the revaluation | 
+ |  | $5,000 are not recognised as an asset in accordance with Local |  | is treated in one of the following ways: | 
+ |  | Government (Financial Management) Regulation 17A(5). These |  | (i) The gross carrying amount is adjusted in a manner that is | 
+ |  | assets are expensed immediately. |  | consistent with the revaluation of the carrying amount of the asset | 
+ |  |  |  | and the accumulated depreciation is the balancing figure; or | 
+ |  | Where multiple individual low value assets are purchased together |  | (ii) Eliminated against the gross carrying amount of the asset and the | 
+ |  | as part of a larger asset or collectively forming a larger asset |  | net amount restated to the revalued amount of the asset. | 
+ |  | exceeding the threshold, the individual assets are recognised as |  |  | 
+ |  | one asset and capitalised. |  | Impairment | 
+ |  |  |  | In accordance with Local Government (Financial Management) | AASB 136.59
+ |  | Individual assets that are land, buildings and infrastructure acquired |  | Regulations 17A(4C), the Shire is not required to comply with | FM Reg 17A(4C)
+ |  | between scheduled revaluation dates of the asset class in accordance |  | AASB 136 Impairment of Assets to determine the recoverable amount | 
+ |  | with the Shire's revaluation policy, are recognised at cost and disclosed |  | of its non-financial assets that are land or buildings classified as | 
+ |  | as being at reportable value. |  | property, plant and equipment, infrastructure or vested improvements | 
+ |  |  |  | that the local government controls in circumstances where there has | 
+ |  | Measurement after recognition |  | been an impairment indication of a general decrease in asset values. | 
+FM Reg 17A(2) (b), (c) |  | Plant and equipment including furniture and equipment and right-of-use |  |  | 
+ |  | assets (other than vested improvements) are measured using the |  | In other circumstances where it has been assessed that one or more | 
+ |  | cost model as required under Local Government (Financial |  | of these non-financial assets are impaired, the asset's carrying | 
+AASB 116.30 |  | Management) Regulation 17A(2). Assets held under the cost model |  | amount is written down immediately to its recoverable amount if the | 
+ |  | are carried at cost less accumulated depreciation and any impairment |  | asset's carrying amount is greater than its estimated recoverable | 
+ |  | losses. |  | amount. | 
+FM Reg 17A(4) |  | Reportable value |  | Gains or losses on disposal | 
+FM Reg 17A(2)(a) |  | In accordance with Local Government (Financial Management) |  | Gains and losses on disposals are determined by comparing | 
+ |  | Regulation 17A(2), the carrying amount of non-financial assets that are |  | proceeds with the carrying amount. These gains and losses are | 
+ |  | land and buildings classified as property, plant and equipment, |  | included in the statement of comprehensive income in the period in | 
+ |  | investment properties, infrastructure or vested improvements that the |  | which they arise. | 
+ |  | local government controls is the reportable value. |  |  | 
+FM Reg 17A(4) |  | Reportable value is for the purpose of Local Government (Financial |  |  | 
+ |  | Management) Regulation 17A(4) is the fair value of the asset at its |  |  | 
+ |  | last valuation date minus (to the extent applicable) the accumulated |  |  | 
+ |  | depreciation and any accumulated impairment losses in respect of the |  |  | 
+ |  | non-financial asset subsequent to its last valuation date. |  |  | 
+ |  | Revaluation |  |  | 
+FM Reg 17A(4A) |  | Land and buildings classified as property, plant and equipment, |  |  | 
+ |  | infrastructure or vested improvements that the local government |  |  | 
+ |  | controls and measured at reportable value, are only required to be |  |  | 
+ |  | revalued every five years in accordance with the regulatory framework. |  |  | 
+ |  | This includes buildings and infrastructure items which were |  |  | 
+ |  | pre-existing improvements (i.e. vested improvements) on land vested in |  |  | 
+ |  | the Shire. |  |  | 
+FM Reg 17A(4B)(b) |  | Whilst the regulatory framework only requires a revaluation to occur |  |  | 
+ |  | every five years, it also provides for the Shire to revalue earlier if it |  |  | 
+ |  | chooses to do so. |  |  | 
+AASB 116.Aus39.1 |  | For land, buildings and infrastructure, increases in the carrying |  |  | 
+ |  | amount arising on revaluation of asset classes are credited to a |  |  | 
+ |  | revaluation surplus in equity. |  |  | 
+ |  | Decreases that offset previous increases of the same class of asset |  |  | 
+ |  | are recognised against revaluation surplus directly in equity. All other |  |  | 
+ |  | decreases are recognised in profit or loss. |  |  | 
+ |  | Subsequent increases are then recognised in profit or loss to the |  |  | 
+ |  | extent they reverse a net revaluation decrease previously recognised |  |  | 
+ |  | in profit or loss for the same class of asset. |  |  | 
+--- SHEET: Leases ---
+ |  | SHIRE OF COUNTRY |  |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  |  | 
+ | 11. | LEASES |  |  |  |  |  | 
+ | (a) | Right-of-use assets |  |  |  |  |  | 
+AASB 16.54 |  | Movement in the balance of each class of right-of-use asset between the beginning and the end of the current financial year. |  | Note | Right-of-use assets - land and buildings | Right-of-use assets - plant and equipment | Total right-of-use assets | 
+ |  |  |  |  | $ | $ | $ | 
+ |  | Balance at 1 July 2024 |  |  | 285000 | 0 | 285000 | 
+ |  | Additions* |  |  | 0 | 156400 | 156400 | 
+ |  | Depreciation |  |  | -90000 | -32583 | -122583 | 
+ |  | Balance at 30 June 2025 |  |  | 195000 | 123817 | 318817 | 
+AASB 116.73 (d) |  | Gross balance amount at 30 June 2025 |  |  | 360000 | 156400 | 516400 | 
+AASB 116.73 (d) |  | Accumulated depreciation at 30 June 2025 |  |  | -165000 | -32583 | -197583 | 
+ |  | Balance at 30 June 2025 |  |  | 195000 | 123817 | 318817 | 
+AASB 16.53 (h) |  | Additions* |  |  | 0 | 302250 | 302250 | 
+AASB 16.53 (a) |  | Depreciation |  |  | -90000 | -102069 | -192069 | 
+AASB 16.53 (j) |  | Balance at 30 June 2026 |  |  | 105000 | 323998 | 428998 | 
+AASB 116.73 (d) |  | Gross balance amount at 30 June 2026 |  |  | 360000 | 458650 | 818650 | 
+AASB 116.73 (d) |  | Accumulated depreciation at 30 June 2026 |  |  | -255000 | -134652 | -389652 | 
+ |  | Balance at 30 June 2026 |  |  | 105000 | 323998 | 428998 | 
+AASB 16.54 |  | The following amounts were recognised in the statement |  |  | 2026 |  | 2025 | 
+ |  | of comprehensive income during the period in respect |  |  | Actual |  | Actual | 
+ |  | of leases where the Shire is the lessee: |  |  | $ |  | $ | 
+AASB 16.53 (a) |  | Depreciation on right-of-use assets |  |  | -192069 |  | -122583 | 
+AASB 16.53 (b) |  | Finance charge on lease liabilities |  | 31(d) | -17092 |  | -13102 | 
+AASB 16.53 (c) |  | Short-term lease payments recognised as expense |  |  | -3000 |  | -3200 | 
+AASB 16.53 (d) |  | Low-value asset lease payments recognised as expense |  |  | -5000 |  | -4500 | 
+AASB 16.53 (e) |  | Expenses for variable lease payment not recognised as a liability |  |  | -2000 |  | -2000 | 
+ |  | Total amount recognised in the statement of comprehensive income |  |  | -219161 |  | -145385 | 
+AASB 16.53 (g) |  | Total cash outflow from leases |  |  | -180301 |  | -118351 | 
+AASB 16.47 (b) | (b) | Lease liabilities |  |  |  |  |  | 
+ |  | Current |  |  | 205134 |  | 127670 | 
+ |  | Non-current |  |  | 302743 |  | 241166 | 
+ |  |  |  | 31(d) | 507877 |  | 368836 | 
+AASB 16.59 |  | The Shire has two leases relating to plant and equipment. The lease term for both leases is 4 years. One of the leases |  |  |  |  |  | 
+ |  | has variable lease payments. The measurement of lease liabilities does not include variable lease payments and any |  |  |  |  |  | 
+ |  | future cash outflows associated with leases not yet commenced to which the Shire is committed. The land and building |  |  |  |  |  | 
+ |  | lease has a term of 4 years with an extension option of 4 years and a termination option of 6 months. Refer to Note 31(d) |  |  |  |  |  | 
+ |  | for details of lease liabilities. |  |  |  |  |  | 
+ |  | Secured liabilities and assets pledged as security |  |  |  |  |  | 
+AASB 7.7 |  | Lease liabilities are effectively secured, as the rights to the leased assets recognised in the financial statements |  |  |  |  |  | 
+AASB 7.14(b) |  | revert to the lessor in the event of default. |  |  |  |  |  | 
+AASB 101.17(b) |  | MATERIAL ACCOUNTING POLICIES |  |  |  |  |  | 
+ |  | Leases |  | Right-of-use assets - measurement |  |  |  | 
+AASB 16.9 |  | At inception of a contract, the Shire assesses if the contract |  | Right-of-use assets are measured at cost. All right-of-use assets |  |  |  | 
+ |  | contains or is a lease. A contract is, or contains, a lease if the |  | (other than vested improvements) under zero cost concessionary |  |  |  | 
+ |  | contract conveys the right to control the use of an identified asset |  | leases are measured at zero cost (i.e. not recognised in the |  |  |  | 
+ |  | for a period of time in exchange for consideration. |  | Statement of Financial Position). The exception is vested |  |  |  | 
+ |  |  |  | improvements on concessionary land leases such as roads, |  |  |  | 
+AASB 16.22 |  | At the commencement date, a right-of-use asset is recognised |  | buildings or other infrastructure which are reported at fair value. |  |  |  | 
+AASB 16.26 |  | at cost and lease liability at the present value of the lease |  |  |  |  |  | 
+ |  | payments that are not paid at that date. The lease payments are |  | Refer to Note 10 under revaluation for details on the material |  |  |  | 
+ |  | discounted using the interest rate implicit in the lease, if that rate |  | accounting policies applying to vested improvements. |  |  |  | 
+ |  | can be readily determined. If that rate cannot be readily |  |  |  |  |  | 
+ |  | determined, the Shire uses its incremental borrowing rate. |  | Right-of-use assets - depreciation |  |  |  | 
+ |  |  |  | Right-of-use assets are depreciated over the lease term or |  |  |  | AASB 16.32
+AASB 16.5 |  | All contracts that are classified as short-term leases (i.e. a lease |  | useful life of the underlying asset, whichever is the shorter. |  |  |  | 
+ |  | with a term of 12 months or less) and leases of low |  | Where a lease transfers ownership of the underlying asset, |  |  |  | 
+ |  | value assets are recognised as an operating expense on a |  | or the cost of the right-of-use asset reflects that the |  |  |  | 
+ |  | straight-line basis over the term of the lease. |  | Shire anticipates to exercise a purchase option, the |  |  |  | 
+ |  |  |  | specific asset is depreciated over the useful life of the |  |  |  | 
+ |  | Details of individual lease liabilities required by regulations |  | underlying asset. |  |  |  | 
+ |  | are provided at Note 31(d). |  |  |  |  |  | 
+ |  | SHIRE OF COUNTRY |  |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  |  | 
+ | 11. | LEASES (Continued) |  |  |  |  |  | 
+ | (c) | Lessor - property, plant and equipment subject to lease |  |  |  |  |  | 
+ |  |  |  |  | 2026 |  | 2025 | 
+ |  |  |  |  | Actual |  | Actual | 
+AASB 16.97 |  | The table below represents a maturity analysis of the undiscounted |  |  | $ |  | $ | 
+ |  | lease payments to be received after the reporting date. |  |  |  |  |  | 
+ |  | Less than 1 year |  |  | 60000 |  | 60000 | 
+ |  | 1 to 2 years |  |  | 60000 |  | 60000 | 
+ |  | 2 to 3 years |  |  | 60000 |  | 60000 | 
+ |  | 3 to 4 years |  |  | 60000 |  | 60000 | 
+ |  | 4 to 5 years |  |  | 60000 |  | 60000 | 
+ |  | > 5 years |  |  | 240000 |  | 300000 | 
+ |  |  |  |  | 540000 |  | 600000 | 
+AASB 16.90(b) |  | Amounts recognised in profit or loss for property, plant and equipment subject to lease |  |  |  |  |  | 
+ |  | Rental income |  |  | 60000 |  | 60000 | 
+ |  | The Shire leases houses to staff and aged persons with rentals payable monthly. These leases are classified as operating |  |  |  |  |  | 
+ |  | leases as they do not transfer substantially all of the risks and rewards incidental to the ownership of the assets. |  |  |  |  |  | 
+ |  | The staff houses are not considered investment property as they are leased for use in the supply of services |  |  |  |  |  | 
+ |  | to the community. The aged persons housing are considered a joint operation and are not considered investment |  |  |  |  |  | 
+ |  | property as the primary purpose is provision of community housing. |  |  |  |  |  | 
+AASB 16.92 |  | Lease payments for some contracts include CPI increases, but there are no other variable lease |  |  |  |  |  | 
+ |  | payments that depend on an index or rate. Although the Shire is exposed to changes in the |  |  |  |  |  | 
+ |  | residual value at the end of the current leases, the Shire typically enters into new operating leases and |  |  |  |  |  | 
+ |  | therefore will not immediately realise any reduction in residual value at the end of these leases. |  |  |  |  |  | 
+ |  | Expectations about the future residual values are reflected in the fair value of the properties. |  |  |  |  |  | 
+ |  | Refer to Note 12 for details of leased investment property. |  |  |  |  |  | 
+ |  | MATERIAL ACCOUNTING POLICIES |  |  |  |  |  | 
+AASB 16.61 |  | The Shire as lessor |  |  |  |  |  | 
+ |  | Upon entering into each contract as a lessor, the Shire assesses |  | Initial direct costs incurred in entering into an operating |  |  |  | AASB 16.83
+ |  | if the lease is a finance or operating lease. |  | lease (e.g. legal cost, cost to setup) are included in the |  |  |  | 
+ |  |  |  | carrying amount of the leased asset and recognised as |  |  |  | 
+AASB 16.62 |  | All leases are classified as operating leases as they do not transfer |  | an expense on a straight-line basis over the lease term. |  |  |  | 
+ |  | substantially all the risks and rewards of ownership to the lessee. |  |  |  |  |  | 
+AASB 16.81 |  | Rental income received from operating leases is recognised on |  | When a contract is determined to include lease and |  |  |  | 
+ |  | a straight-line basis over the term of the specific lease. |  | non-lease components, the Shire applies AASB 15 |  |  |  | 
+ |  |  |  | Revenue from Contracts with Customers to allocate |  |  |  | 
+ |  |  |  | the consideration under the contract to each component. |  |  |  | 
+--- SHEET: Inv. Prop ---
+ |  | SHIRE OF COUNTRY |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  | 
+ |  |  |  | 2026 | 2026 | 2025 | 
+ | 12. | INVESTMENT PROPERTY |  | Actual | Budget | Actual | 
+ |  |  |  | $ | $ | $ | 
+FM Reg 17A(2)(a)(ii) |  | Non-current assets - at reportable value |  |  |  |  | 
+AASB 140.76 |  | Carrying balance at 1 July |  | 2235410 |  | 1675065 | 
+AASB 140.76(a) |  | Acquisitions |  | 0 |  | 560345 | 
+AASB 140.76(d) |  | Net gain/(loss) from fair value adjustment |  | 111274 |  | 0 | 
+AASB 140.76 |  | Closing balance at 30 June |  | 2346684 |  | 2235410 | 
+ |  | Leasing arrangements |  |  |  |  | 
+AASB 16.97 |  | Lease payments under non-cancellable operating |  |  |  |  | 
+ |  | leases of investment properties not recognised in the |  |  |  |  | 
+ |  | financial statements are receivable as follows: |  |  |  |  | 
+ |  | Less than 1 year |  | 176868 | 176868 | 173400 | 
+ |  | 1 to 2 years |  | 234709 | 234709 | 230107 | 
+ |  | 2 to 3 years |  | 234709 | 234709 | 230107 | 
+ |  | 3 to 4 years |  | 234709 | 234709 | 230107 | 
+ |  | 4 to 5 years |  | 234710 | 234710 | 230107 | 
+ |  | > 5 years |  | 402348 | 402348 | 597625 | 
+ |  |  |  | 1518053 | 1518053 | 1691453 | 
+AASB 16.92 |  | The investment properties are leased to tenants under operating leases with rentals payable monthly. |  |  |  |  | 
+ |  | Lease income from operating leases where the Shire is a lessor is recognised in income on a straightline |  |  |  |  | 
+ |  | basis over the lease term. |  |  |  |  | 
+ |  | Lease payments for some contracts include CPI increases, but there are no other variable lease |  |  |  |  | 
+ |  | payments that depend on an index or rate. Although the Shire is exposed to changes in the |  |  |  |  | 
+ |  | residual value at the end of the current leases, the Shire group typically enters into new operating leases and |  |  |  |  | 
+ |  | therefore will not immediately realise any reduction in residual value at the end of these leases. |  |  |  |  | 
+ |  | Expectations about the future residual values are reflected in the fair value of the properties. |  |  |  |  | 
+AASB 140.75(h) |  | Refer to Note 23 for disclosure of contractual obligations to purchase, construct or develop investment |  |  |  |  | 
+ |  | property or for repairs, maintenance or enhancements. |  |  |  |  | 
+ |  | Refer to Note 11 for details of leased property, plant and equipment not classified as investment property |  |  |  |  | 
+AASB 101.117 |  | MATERIAL ACCOUNTING POLICIES |  |  |  |  | 
+AASB 140 |  | Investment properties |  | Revaluation |  |  | 
+AASB 140.33 |  | Investment properties are principally freehold buildings, |  | In accordance with the regulatory framework, |  |  | FM Reg 17A(4A)(a)
+AASB 140.35,75(a), (c) |  | held for long-term rental yields and not occupied by the |  | investment properties are required to be revalued |  |  | 
+ |  | Shire. |  | whenever required by AASB 140 and, in any event, |  |  | 
+ |  |  |  | every five years. |  |  | 
+FM Reg 17A(2)(a) |  | In accordance with Local Government (Financial |  |  |  |  | 
+ |  | Management) Regulation 17A(2), the non-financial assets |  | Fair value of investment properties |  |  | 
+ |  | that are investment properties are shown at their |  | A management valuation was performed to |  |  | AASB 140.75(e)
+ |  | reportable value. |  | determine the fair value of investment properties. |  |  | 
+ |  |  |  | The main Level 3 inputs used in the valuation were |  |  | 
+FM Reg 17A(4) |  | Reportable value for the purposes of Local Government |  | discount rates, yields, expected vacancy rates |  |  | 
+ |  | (Financial Management) Regulation 17A(4) is the fair |  | and rental growth rates estimated by management |  |  | 
+ |  | value of the asset at its last valuation date. |  | based on comparable transactions and industry |  |  | 
+ |  |  |  | data. |  |  | 
+--- SHEET: Intangible assets ---
+ |  | SHIRE OF COUNTRY |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  | 
+ | 13. | INTANGIBLE ASSETS |  |  |  |  | 
+ |  |  |  | 2026 | 2025 |  | 
+ |  |  |  | Actual | Actual |  | 
+ |  | Intangible assets |  | $ | $ |  | 
+ |  | Non-current |  |  |  |  | 
+AASB 138.118(c) |  | Computer software development |  | 1950450 | 300450 |  | 
+ |  | Less: Accumulated amortisation |  | -619000 | -289000 |  | 
+ |  |  |  | 1331450 | 11450 |  | 
+AASB 138.118(e) |  | Movements in balances of computer software |  |  |  |  | 
+ |  | during the financial year are shown as follows: |  |  |  |  | 
+ |  | Balance at 1 July |  | 11450 | 67450 |  | 
+ |  | Additions - development of computer software |  | 1650000 | 0 |  | 
+ |  | Amortisation |  | -330000 | -56000 |  | 
+ |  | Balance at 30 June |  | 1331450 | 11450 |  | 
+ |  | TOTAL INTANGIBLE ASSETS |  | 1331450 | 11450 |  | 
+ |  | Amortisation |  |  |  |  | 
+AASB 138.118 (d) |  | The estimated useful life of intangible assets is 5 years for the current and prior years. |  |  |  |  | 
+ |  | MATERIAL ACCOUNTING POLICIES |  |  |  |  | 
+AASB 138.57, 66, 74, 97 |  | Computer software |  | Computer software (continued) |  |  | 
+ |  | Costs associated with maintaining software |  | Directly attributable costs that are capitalised as |  |  | 
+ |  | programmes are recognised as an expense as |  | part of the software include employee costs and |  |  | 
+ |  | incurred. Development costs that are directly |  | an appropriate portion of relevant overheads. |  |  | 
+ |  | attributable to the design and testing of identifiable |  |  |  |  | 
+ |  | and unique software products controlled by the |  | Capitalised development costs are recorded as |  |  | 
+ |  | the Shire are recognised as intangible assets where |  | intangible assets and amortised from the point at |  |  | 
+ |  | the following criteria are met: |  | which the asset is ready for use. |  |  | 
+ |  | - it is technically feasible to complete the software |  |  |  |  | 
+ |  | so that it will be available for use; |  | Amortisation |  |  | AASB 138.118(a), (b)
+ |  | - management intends to complete the software |  | All intangible assets with a finite useful life, are |  |  | 
+ |  | and use or sell it; |  | amortised on a straight-line basis over the individual |  |  | 
+ |  | - there is an ability to use or sell the software; |  | asset’s useful life from the time the asset is held ready |  |  | 
+ |  | - it can be demonstrated how the software will |  | for use. |  |  | 
+ |  | generate probable future economic benefits; |  |  |  |  | 
+ |  | - adequate technical, financial and other resources |  | The residual value of intangible assets is considered |  |  | 
+ |  | to complete the development and to use or sell |  | to be zero and the useful life and amortisation method |  |  | 
+ |  | the software are available; and |  | are reviewed at the end of each financial year. |  |  | 
+ |  | - the expenditure attributable to the software during |  |  |  |  | 
+ |  | its development can be reliably measured. |  | Amortisation is included within depreciation in the |  |  | 
+ |  |  |  | Statement of Comprehensive Income. |  |  | 
+--- SHEET: Trade and other payables ---
+ |  | SHIRE OF COUNTRY |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  | 
+ | 14. | TRADE AND OTHER PAYABLES |  | 2026 | 2025 | 
+ |  |  |  | $ | $ | 
+ |  | Current |  |  |  | 
+ |  | Trade payables |  | 3250616 | 2662161 | 
+ |  | Prepaid rates |  | 15000 | 19508 | 
+ |  | Accrued payroll liabilities |  | 703680 | 365401 | 
+ |  | Statutory liabilities |  | 115640 | 564841 | 
+ |  | Bonds and deposits held |  | 84360 | 76899 | 
+ |  |  |  | 4169296 | 3688810 | 
+AASB 101.117 |  | MATERIAL ACCOUNTING POLICIES |  |  |  | 
+ |  | Financial liabilities |  | Trade and other payables |  | 
+AASB 7.B5 |  | Financial liabilities are initially recognised at fair value |  | Trade and other payables represent liabilities for |  | AASB 101.17(c)
+ |  | when the Shire becomes a party to the contractual |  | goods and services provided to the Shire prior to the |  | 
+ |  | provisions of the instrument. |  | end of the financial year that are unpaid and arise |  | 
+ |  |  |  | when the Shire becomes obliged to make future |  | 
+ |  | Non-derivative financial liabilities (excluding financial |  | payments in respect of the purchase of these |  | 
+ |  | guarantees) are subsequently measured at amortised |  | goods and services. The amounts are unsecured, |  | 
+ |  | cost. |  | are recognised as a current liability and are usually |  | 
+ |  |  |  | paid within 30 days of recognition. The carrying |  | 
+AASB 9(3.3.1) |  | Financial liabilities are derecognised where the related |  | amounts of trade and other payables are |  | 
+ |  | obligations are discharged, cancelled or expired. The |  | considered to be the same as their fair values, due |  | 
+ |  | difference between the carrying amount of the financial |  | to their short-term nature. |  | 
+ |  | liability extinguished or transferred to another party and |  |  |  | 
+ |  | any consideration paid, including the transfer of |  | Prepaid rates |  | 
+ |  | non-cash assets or liabilities assumed, is recognised in |  | Prepaid rates are, until the taxable event has |  | AASB 1058.29(b)
+ |  | profit or loss. |  | occurred (start of the next financial year), |  | 
+ |  |  |  | refundable at the request of the ratepayer. Rates |  | 
+ |  | Statutory liabilities |  | received in advance are initially recognised as a |  | 
+ |  | Statutory liabilities, are amounts owed to regulatory |  | financial liability. When the taxable event occurs, |  | 
+ |  | authorities due to statutory obligations such as FBT and |  | the financial liability is extinguished and the Shire |  | 
+ |  | PAYG. GST payable is offset against GST receivable and |  | recognises income for the prepaid rates that have |  | 
+ |  | any net GST payable is included as a statutory liability. |  | not been refunded. |  | 
+--- SHEET: Other liabilities ---
+ |  | SHIRE OF COUNTRY |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  | 
+ | 15. | OTHER LIABILITIES |  | 2026 | 2025 |  | 
+ |  |  |  | $ | $ |  | 
+ |  | Current |  |  |  |  | 
+AASB 15.106 |  | Contract liabilities |  | 1718955 | 403499 |  | 
+AASB 1058.16 |  | Capital grant/contributions liabilities |  | 4169847 | 2538658 |  | 
+ |  |  |  | 5888802 | 2942157 |  | 
+ |  | Non-current |  |  |  |  | 
+AASB 1058.16 |  | Capital grant/contributions liabilities |  | 307010 | 481437 |  | 
+ |  |  |  | 307010 | 481437 |  | 
+AASB 15.116(a) |  | Reconciliation of changes in contract liabilities |  |  |  |  | 
+ |  | Opening balance |  | 403499 | 309715 |  | 
+ |  | Additions |  | 1718955 | 403499 |  | 
+AASB 15.116(b) |  | Revenue from contracts with customers included as a contract liability at the start of the period |  | -403499 | -309715 |  | 
+ |  |  |  | 1718955 | 403499 |  | 
+AASB 15.120(a) |  | The aggregate amount of the performance obligations unsatisfied (or partially unsatisfied) in relation to these contract liabilities was $2,000,000 ($650,000 in prior year) |  |  |  |  | 
+AASB 15.120(b) |  | The Shire expects to satisfy the performance obligations, from contracts with customers unsatisfied at the end of the reporting period, within the next 12 months. |  |  |  |  | 
+ |  | Reconciliation of changes in capital grant/contribution liabilities |  |  |  |  | 
+ |  | Opening balance |  | 3020095 | 856131 |  | 
+ |  | Additions |  | 3995420 | 2653009 |  | 
+AASB 1058.31 |  | Revenue from capital grant/contributions held as a liability at the start of the period |  | -2538658 | -489045 |  | 
+ |  |  |  | 4476857 | 3020095 |  | 
+AASB 1058.33(a) |  | Expected satisfaction of capital grant/contribution liabilities |  |  |  |  | 
+ |  | Less than 1 year |  | 4169847 | 174427 |  | 
+ |  | 1 to 2 years |  | 257010 | 2538658 |  | 
+ |  | 2 to 3 years |  | 0 | 257010 |  | 
+ |  | 3 to 4 years |  | 30000 | 0 |  | 
+ |  | 4 to 5 years |  | 0 | 30000 |  | 
+ |  | > 5 years |  | 20000 | 20000 |  | 
+ |  |  |  | 4476857 | 3020095 |  | 
+AASB 1058.32 |  | Performance obligations in relation to capital grant/contribution liabilities are satisfied |  |  |  |  | 
+ |  | as project milestones are met or on completion of construction or acquisition of the asset. |  |  |  |  | 
+ |  | MATERIAL ACCOUNTING POLICIES |  |  |  |  | 
+ |  | Contract liabilities |  | Capital grant/contribution liabilities |  |  | AASB 1058.35
+ |  | Contract liabilities represent the Shire's obligation to |  | Capital grant/contribution liabilities represent the Shire's |  |  | 
+ |  | transfer goods or services to a customer for which the |  | obligations to construct recognisable non-financial |  |  | 
+AASB 15.117 |  | Shire has received consideration from the customer. |  | assets to identified specifications to be controlled by the |  |  | 
+ |  |  |  | Shire which are yet to be satisfied. Capital grant/contribution |  |  | 
+ |  | Contract liabilities represent obligations which are not |  | liabilities are recognised as income when the |  |  | 
+ |  | yet satisfied. Contract liabilities are recognised as revenue |  | obligations in the contract are satisfied. |  |  | 
+ |  | when the performance obligations in the contract are satisfied. |  |  |  |  | 
+--- SHEET: Borrowings ---
+ |  | SHIRE OF COUNTRY |  |  |  |  |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  |  |  |  |  | 
+ | 16. | BORROWINGS |  |  |  |  |  |  |  |  | 
+ |  |  |  | 2026 |  |  |  | 2025 |  |  | 
+ |  |  | Note | Current | Non-current | Total |  | Current | Non-current | Total | 
+ |  | Secured |  | $ | $ | $ |  | $ | $ | $ | 
+ |  | Bank loans |  | 248311 | 257229 | 505540 |  | 239701 | 505540 | 745241 | 
+ |  | Debentures |  | 1975696 | 12277299 | 14252995 |  | 1834422 | 12452995 | 14287417 | 
+ |  | Other loans |  | 564098 | 0 | 564098 |  | 706549 | 0 | 706549 | 
+ |  | Total secured borrowings | 31(a) | 2788105 | 12534528 | 15322633 |  | 2780672 | 12958535 | 15739207 | 
+ |  | Secured liabilities and assets pledged as security |  |  |  |  |  |  |  |  | 
+AASB 7.7 |  | Debentures, bank overdrafts and bank loans are secured by a floating charge over the assets of the Shire of Country. |  |  |  |  |  |  |  |  | 
+AASB 7.14(b) |  | Other loans relate to transferred receivables. Refer to Note 5. |  |  |  |  |  |  |  |  | 
+AASB 101.135(d) |  | The Shire of Country has complied with the financial covenants of its borrowing facilities during the 2026 and 2025 years. |  |  |  |  |  |  |  |  | 
+ |  | MATERIAL ACCOUNTING POLICIES |  |  |  |  |  |  |  |  | 
+AASB 123.8 |  | Borrowing costs |  |  |  |  |  | Risk |  |  | 
+AASB 123.Aus8.1 |  | The Shire has elected to recognise borrowing costs as an expense when |  |  |  |  |  | Details of individual borrowings required by regulations |  |  | 
+ |  | incurred regardless of how the borrowings are applied. |  |  |  |  |  | are provided at Note 31(a). |  |  | 
+AASB 7.25,29(a) |  | Fair values of borrowings are not materially different to their carrying |  |  |  |  |  |  |  |  | 
+ |  | amounts, since the interest payable on those borrowings is either close to |  |  |  |  |  |  |  |  | 
+ |  | current market rates or the borrowings are of a short term nature. |  |  |  |  |  |  |  |  | 
+AASB 13.97,93(b),(d) |  | Borrowings fair values are based on discounted cash flows using a |  |  |  |  |  |  |  |  | 
+ |  | current borrowing rate. They are classified as level 3 fair values in the fair |  |  |  |  |  |  |  |  | 
+ |  | value hierarchy (see Note 28(i)) due to the unobservable inputs, including |  |  |  |  |  |  |  |  | 
+ |  | own credit risk. |  |  |  |  |  |  |  |  | 
+--- SHEET: Employee related provisions ---
+ |  | SHIRE OF COUNTRY |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  | 
+ | 17. | EMPLOYEE RELATED PROVISIONS |  |  |  |  | 
+ |  | Employee related provisions |  |  |  |  | 
+ |  |  |  | 2026 | 2025 |  | 
+ |  | Current provisions |  | $ | $ |  | 
+ |  | Employee benefit provisions |  |  |  |  | 
+ |  | Annual leave |  | 1482964 | 1086712 |  | 
+ |  | Long service leave |  | 2533875 | 2134942 |  | 
+ |  | Other employee leave provisions |  | 482246 | 562630 |  | 
+ |  |  |  | 4499085 | 3784284 |  | 
+ |  | Employee related other provisions |  |  |  |  | 
+ |  | Employment on-costs |  | 763004 | 590611 |  | 
+ |  |  |  | 763004 | 590611 |  | 
+ |  | Total current employee related provisions |  | 5262089 | 4374895 |  | 
+ |  | Non-current provisions |  |  |  |  | 
+ |  | Employee benefit provisions |  |  |  |  | 
+ |  | Long service leave |  | 629022 | 596799 |  | 
+ |  |  |  | 629022 | 596799 |  | 
+ |  | Employee related other provisions |  |  |  |  | 
+ |  | Employment on-costs |  | 106676 | 93142 |  | 
+ |  |  |  | 106676 | 93142 |  | 
+ |  | Total non-current employee related provisions |  | 735698 | 689941 |  | 
+ |  | Total employee related provisions |  | 5997787 | 5064836 |  | 
+ |  | Provision is made for benefits accruing to employees in respect of wages and salaries, annual leave |  |  |  |  | 
+ |  | and long service leave and associated on-costs for services rendered up to the reporting date and |  |  |  |  | 
+ |  | recorded as an expense during the period the services are delivered. |  |  |  |  | 
+ |  | Annual leave liabilities are classified as current, as there is no unconditional right to defer settlement |  |  |  |  | 
+ |  | for at least 12 months after the end of the reporting period. |  |  |  |  | 
+AASB 101.117 |  | MATERIAL ACCOUNTING POLICIES |  |  |  |  | 
+ |  | Employee benefits |  | Other long-term employee benefits |  |  | AASB 119.156
+ |  | The Shire’s obligations for employees’ annual leave, long service |  | Long-term employee benefits provisions are measured at the |  |  | 
+AASB 101.69 |  | leave and other employee leave entitlements are recognised as |  | present value of the expected future payments to be made to |  |  | 
+ |  | employee related provisions in the Statement of Financial |  | employees. Expected future payments incorporate |  |  | 
+ |  | Position. |  | assumptions such as anticipated future wage and salary levels, |  |  | 
+ |  |  |  | durations of service and employee departures and are |  |  | 
+AASB 119.11 |  | Short-term employee benefits |  | discounted at rates determined by reference to market yields |  |  | 
+ |  | Provision is made for the Shire’s obligations for short-term |  | at the end of the reporting period on government bonds that |  |  | 
+AASB 101.69 |  | employee benefits. Short-term employee benefits are benefits |  | have maturity dates that approximate the terms of the |  |  | 
+ |  | (other than termination benefits) that are expected to be settled |  | obligations. Any remeasurements for changes in assumptions |  |  | 
+ |  | wholly before 12 months after the end of the annual reporting |  | of obligations for other long-term employee benefits are |  |  | 
+ |  | period in which the employees render the related service, |  | recognised in profit or loss in the periods in which the |  |  | 
+ |  | including wages, salaries and sick leave. Short-term employee |  | changes occur. |  |  | 
+ |  | benefits are measured at the (undiscounted) amounts expected |  |  |  |  | 
+ |  | to be paid when the obligation is settled. |  | The Shire’s obligations for long-term employee benefits are |  |  | 
+ |  |  |  | presented as non-current provisions in its statement of |  |  | 
+AASB 119.51(a) |  | The Shire’s obligations for short-term employee benefits such as |  | financial position, except where the Shire does not have an |  |  | 
+ |  | wages, salaries and sick leave are recognised as a part of |  | unconditional right to defer settlement for at least 12 months |  |  | 
+ |  | current trade and other payables in the statement of financial |  | after the end of the reporting period, in which case the |  |  | 
+ |  | position. |  | obligations are presented as current provisions. |  |  | 
+--- SHEET: Other provisions ---
+ |  | SHIRE OF COUNTRY | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 | 
+AASB 137.84 | 18. | OTHER PROVISIONS | 
+ |  |  | Make good provisions
+ |  |  | $
+AASB 137.84 (a) |  | Opening balance at 1 July 2025 | 
+ |  | Current provisions | 265094
+ |  | Non-current provisions | 1370687
+ |  |  | 1635781
+AASB 137.84(b) |  | Additional provision | 112988
+AASB 137.84(c) |  | Amounts used | -50000
+AASB 137.84(d) |  | Unused amounts reversed | -30500
+AASB 137.84(e) |  | Charged to profit or loss | 
+ |  | - unwinding of discount | 2325
+AASB 137.84(a) |  | Balance at 30 June 2026 | 1670594
+ |  | Comprises | 
+ |  | Current | 306484
+ |  | Non-current | 1364110
+ |  |  | 1670594
+ |  | Other provisions | 
+AASB 137.85(a) |  | Amounts which are expected to be paid out within 12 months of the reporting date | 
+AASB 137.85(b) |  | are classified as current. Exact timing of payment of non-current obligations is unable | 
+ |  | to be reliably estimated as it is dependent on factors beyond the control of the local government. | 
+ |  | Make good provisions | 
+ |  | Under the licence for the operation of the City waste landfill site, the Shire has a legal | 
+ |  | obligation to restore the site and continue to monitor the site for contamination. | 
+ |  | The provision for future remediation costs is the best estimate of the present value of the | 
+ |  | expenditure required to settle the remediation obligation and continued monitoring of the site | 
+ |  | at the reporting date. Expected future remediation costs are reviewed annually and any | 
+ |  | changes in the estimate are reflected in the remediation provision at each reporting date. | 
+ |  | The additional provision of $112,988 was recognised in relation to the make good costs | 
+ |  | associated with the clearing and construction of a new landfill cell within the waste | 
+ |  | facility site. The cost of the new landfill cell includes the additional provision as a | 
+ |  | non-cash addition directly relating to the liabilities. | 
+ |  | There was an unused amount of the provision arising from a reduction in the estimated cost of | 
+ |  | the remediation of the existing landfill area. The non-cash reversal of the provision of $30,500 | 
+ |  | was transferred to the revaluation surplus - Infrastructure landfill assets. Refer note 19. | 
+ |  | The make good provision is reassessed annually whilst the fair value of the related landfill | 
+ |  | asset is only required to be assessed every 5 years. | 
+ |  | MATERIAL ACCOUNTING POLICIES | 
+ |  | Provisions | 
+AASB 137.14 |  | Provisions are recognised when the Shire has a present | 
+ |  | legal or constructive obligation, as a result of past events, | 
+ |  | for which it is probable that an outflow of economic benefits | 
+ |  | will result and that outflow can be reliably measured. | 
+AASB 137.36 |  | Provisions are measured using the best estimate of the | 
+ |  | amounts required to settle the obligation at the end of the | 
+ |  | reporting period. | 
+--- SHEET: Reval Surpl ---
+ |  | SHIRE OF COUNTRY |  |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  |  | 
+ | 19. | REVALUATION SURPLUS |  |  |  |  |  | 
+ |  |  | 2026 | Total | 2026 | 2025 | Total | 2025
+AASB 116.Aus39.1 |  |  | Opening | Movement on | Closing | Opening | Movement on | Closing
+AASB 116.Aus40.1 |  |  | balance | revaluation | balance | balance | revaluation | balance
+ |  |  | $ | $ | $ | $ | $ | $
+AASB 101.77 |  | Revaluation surplus - Land | 19203298 | 243156 | 19446454 | 19203298 | 0 | 19203298
+AASB 101.106(A) |  | Revaluation surplus - Buildings | 400544 | 2280113 | 2680657 | 400544 | 0 | 400544
+ |  | Revaluation surplus - Infrastructure - roads | 79915493 | -1005689 | 78909804 | 85456861 | -5541368 | 79915493
+ |  | Revaluation surplus - Infrastructure - footpaths | 11059784 | 0 | 11059784 | 28604831 | -17545047 | 11059784
+ |  | Revaluation surplus - Infrastructure - parks and ovals | 3422205 | 0 | 3422205 | 6970345 | -3548140 | 3422205
+ |  | Revaluation surplus - Infrastructure - other | 1239718 | 0 | 1239718 | 16723830 | -15484112 | 1239718
+ |  | Revaluation surplus - Infrastructure - landfill assets | 4644871 | 30500 | 4675371 | 4644871 | 0 | 4644871
+ |  |  | 119885913 | 1548080 | 121433993 | 162004580 | -42118667 | 119885913
+ |  | Revaluation surplus - Share from investments in associates | 4568 | 176 | 4744 | 5136 | -568 | 4568
+ |  |  | 119890481 | 1548256 | 121438737 | 162009716 | -42119235 | 119890481
+ |  | In the current year, the movement in the revaluation surplus for infrastructure roads relates to an impairment loss as a result of a flood event. Refer to Note 9(a). |  |  |  |  |  | 
+ |  | The movement in the revaluation surplus for landfill assets relates to reversal of the unused amount of the associated provision |  |  |  |  |  | 
+ |  | for landfill make good costs. Refer to Note 18. |  |  |  |  |  | 
+--- SHEET: Other Items ---
+ |  | SHIRE OF COUNTRY |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  | 
+ | 20. | RESTRICTIONS OVER FINANCIAL ASSETS |  |  |  | 
+ |  |  |  |  | 2026 | 2025
+ |  |  |  | Note | Actual | Actual
+ |  |  |  |  | $ | $
+AASB 1058.37 (a) |  | The following classes of financial assets have restrictions |  |  |  | 
+ |  | imposed by regulations or other externally imposed |  |  |  | 
+ |  | requirements which limit or direct the purpose for which |  |  |  | 
+ |  | the resources may be used: |  |  |  | 
+ |  | - Cash and cash equivalents |  | 3 | 15540466 | 11296447
+ |  | - Financial assets at amortised cost |  | 4 | 9167062 | 8206849
+ |  |  |  |  | 24707528 | 19503296
+ |  | The restricted financial assets are a result of the following |  |  |  | 
+ |  | specific purposes to which the assets may be used: |  |  |  | 
+AASB 1058.37(a) |  | Restricted reserve accounts |  | 32 | 18120032 | 15924018
+ |  | Contract liabilities |  | 15 | 1718955 | 403499
+ |  | Capital grant/contributions liabilities |  | 15 | 4476857 | 3020095
+AASB 1058.37 (a) |  | Unspent borrowings |  | 31(c) | 391684 | 155684
+ |  | Total restricted financial assets |  |  | 24707528 | 19503296
+ | 21. | UNDRAWN BORROWING FACILITIES AND CREDIT |  |  |  | 
+ |  | STANDBY ARRANGEMENTS |  |  |  | 
+ |  | Credit standby arrangements |  |  |  | 
+AASB 107.8 |  | Bank overdraft limit |  |  | 500000 | 500000
+ |  | Bank overdraft at balance date |  |  | 0 | 0
+AASB 107.8 |  | Credit card limit |  |  | 55000 | 55000
+ |  | Credit card balance at balance date |  |  | -16581 | -2684
+ |  | Total amount of credit unused |  |  | 538419 | 552316
+AASB 107.50(a) |  | Loan facilities |  |  |  | 
+AASB 101.69 |  | Loan facilities - current |  |  | 2788105 | 2780672
+ |  | Loan facilities - non-current |  |  | 12534528 | 12958535
+ |  | Total facilities in use at balance date |  |  | 15322633 | 15739207
+ |  | Unused loan facilities at balance date |  |  | NIL | NIL
+--- SHEET: Contingent Liabilities ---
+ |  | SHIRE OF COUNTRY |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  | 
+ | 22. | CONTINGENT LIABILITIES |  |  | 
+AASB 137.86 |  | In compliance with the Contaminated Sites Act 2003, |  |  | 
+ |  | the Shire has listed sites to be possible sources of contamination. |  |  | 
+ |  | Details of those sites are: |  |  | 
+ |  | - Country Shire Airport |  |  | 
+ |  | - Country Shire Depot |  |  | 
+ |  | Until the Shire conducts an investigation to determine the presence and scope of contamination, |  |  | 
+ |  | assess the risk, and agree with the Department of Water and Environmental Regulation on the |  |  | 
+AASB 137.91 |  | need and criteria for remediation using a risk based approach, the Shire is unable to estimate the |  |  | 
+ |  | potential costs associated with remediation of these sites. This approach is consistent with the |  |  | 
+ |  | Department of Water and Environmental Regulation Guidelines. |  |  | 
+ | 23. | CAPITAL COMMITMENTS |  |  | 
+ |  |  |  | 2026 | 2025
+ |  |  |  | $ | $
+AASB 116.74(c) |  | Contracted for: |  |  | 
+ |  | - capital expenditure projects |  | 3210066 | 7988379
+ |  | - plant & equipment purchases |  | 350147 | 165894
+AASB 140.75(h) |  | - investment property |  | 56080 | 31650
+ |  |  |  | 3616293 | 8185923
+ |  | Payable: |  |  | 
+ |  | - not later than one year |  | 3616293 | 8185923
+ |  | The capital expenditure projects outstanding at the end of the current reporting period represent |  |  | 
+ |  | the construction of the new recreation centre and purchase of a new grader (the prior year |  |  | 
+ |  | commitment was for the construction of the new recreation centre and a truck). |  |  | 
+--- SHEET: KMP ---
+ |  | SHIRE OF COUNTRY |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  | 
+ | 24. | RELATED PARTY TRANSACTIONS |  |  |  | 
+FM Reg 44 | (a) | Council member remuneration |  |  |  | 
+FM Reg 36(3)(d) |  |  |  |  |  | 
+ |  | Fees, expenses and allowances to be paid or |  | 2026 | 2026 | 2025
+ |  | reimbursed to council members. | Note | Actual | Budget | Actual
+ |  |  |  | $ | $ | $
+ |  | President's annual allowance |  | 53216 | 53216 | 50364
+ |  | President's meeting attendance fees |  | 28670 | 28670 | 28560
+ |  | President's superannuation |  | 6706 | 6706 | 3025
+ |  | President's annual allowance for ICT expenses |  | 550 | 550 | 545
+ |  | President's travel and accommodation expenses |  | 4561 | 4500 | 4782
+ |  |  |  | 93703 | 93642 | 87276
+ |  | Deputy President's annual allowance |  | 13304 | 13304 | 12591
+ |  | Deputy President's meeting attendance fees |  | 28670 | 28670 | 28560
+ |  | Deputy President's superannuation |  | 5037 | 5037 | 1577
+ |  | Deputy President's annual allowance for ICT expenses |  | 550 | 550 | 545
+ |  | Deputy President's travel and accommodation expenses |  | 3562 | 3200 | 3384
+ |  |  |  | 51123 | 50761 | 46657
+ |  | All other council member's meeting attendance fees |  | 86010 | 86010 | 85680
+ |  | All other council member's superannuation |  | 10321 | 10321 | 3285
+ |  | All other council member's annual allowance for ICT expenses |  | 1650 | 1650 | 1635
+ |  | All other council member's travel and accommodation expenses |  | 8790 | 8400 | 9307
+ |  |  |  | 106771 | 106381 | 99907
+ |  |  | 24(b) | 251597 | 250784 | 233840
+ | (b) | Key management personnel (KMP) compensation |  |  |  | 
+ |  | The total of compensation paid to KMP of the |  |  |  | 
+ |  | Shire during the year are as follows: |  |  |  | 
+AASB 124.17(a) |  | Short-term employee benefits |  | 1165891 |  | 1246081
+AASB 124.17(b) |  | Post-employment benefits |  | 110658 |  | 101985
+AASB 124.17(c) |  | Employee - other long-term benefits |  | 165904 |  | 168410
+AASB 124.17(d) |  | Employee - termination benefits |  | 0 |  | 15674
+ |  | Council member costs | 24(a) | 251597 |  | 233840
+ |  |  |  | 1694050 |  | 1765990
+ |  | Short-term employee benefits |  |  |  | 
+ |  | These amounts include all salary and fringe benefits awarded to KMP except for details in |  |  |  | 
+ |  | respect to fees and benefits paid to council members which may be separately found in the table above. |  |  |  | 
+ |  | Post-employment benefits |  |  |  | 
+ |  | These amounts are the current-year's cost of the Shire's superannuation contributions |  |  |  | 
+ |  | made during the year. |  |  |  | 
+ |  | Other long-term benefits |  |  |  | 
+ |  | These amounts represent annual leave and long service leave entitlements accruing during the year. |  |  |  | 
+ |  | Termination benefits |  |  |  | 
+ |  | These amounts represent termination benefits paid to KMP (Note: may or may not be applicable in any given year). |  |  |  | 
+ |  | Council member costs |  |  |  | 
+ |  | These amounts represent payments of member fees, expenses, allowances and reimbursements during the year. |  |  |  | 
+ |  | SHIRE OF COUNTRY |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  | 
+ | 24. | RELATED PARTY TRANSACTIONS (Continued) |  |  |  | 
+ | (c) | Transactions with related parties |  |  |  | 
+ |  | Transactions between related parties and the Shire are on normal commercial terms and conditions, |  |  |  | 
+ |  | no more favourable than those available to other parties, unless otherwise stated. |  |  |  | 
+ |  | No outstanding balances or provisions for doubtful debts or guarantees exist in relation to related parties at year end. |  |  |  | 
+ |  | In addition to KMP compensation above the following transactions |  | 2026 |  | 2025
+ |  | occurred with related parties: |  | Actual |  | Actual
+ |  |  |  | $ |  | $
+ |  | Sale of goods and services |  | 13032 |  | 11068
+ |  | Purchase of goods and services |  | 265941 |  | 369871
+ |  | Short term employee benefits - other related parties |  | 85612 |  | 84306
+ |  | Distribution of equity by associate |  | 5500 |  | 500
+ |  | Contribution to equity in associate |  | 0 |  | 10250
+ |  | Amounts outstanding from related parties: |  |  |  | 
+ |  | Trade and other receivables |  | 13540 |  | 5684
+ |  | Amounts payable to related parties: |  |  |  | 
+ |  | Trade and other payables |  | 25601 |  | 32564
+AASB 124.9 | (d) | Related parties |  |  |  | 
+ |  | The Shire's main related parties are as follows: |  |  |  | 
+ |  | i. Key management personnel |  |  |  | 
+ |  | Any person(s) having authority and responsibility for planning, directing and controlling the activities of the |  |  |  | 
+ |  | Shire, directly or indirectly, including any council member, are considered key management personnel. |  |  |  | 
+ |  | ii. Other Related Parties |  |  |  | 
+ |  | During the previous year, a company controlled by a related party of a council member, was awarded a contract |  |  |  | 
+ |  | under the selective tender process on terms and conditions equivalent for those that prevail in arm's length |  |  |  | 
+ |  | transactions under the Shire's procurement process. |  |  |  | 
+ |  | The contract involved roadworks in the Shire, and amounted to $265,941 in the current year ($369,871 in the prior year). |  |  |  | 
+ |  | The Shire provides finance and governance services to its associate, the value of these services amounted to |  |  |  | 
+ |  | $13,032 in the current year ($11,068 in the prior year). |  |  |  | 
+ |  | Short-term employee benefits related to an associate person of the CEO who was employed by the Shire under |  |  |  | 
+ |  | normal employment terms and conditions. |  |  |  | 
+ |  | Outside of normal citizen type transactions with the Shire, there were no other related party transactions involving |  |  |  | 
+ |  | key management personnel and/or their close family members and/or their controlled (or jointly controlled) entities. |  |  |  | 
+ |  | iii. Entities subject to significant influence by the Shire |  |  |  | 
+ |  | Joint arrangements detailed in Note 24 and associates detailed in Note 25. |  |  |  | 
+--- SHEET: Joint arrangements ---
+ |  | SHIRE OF COUNTRY |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  | 
+ | 25. | JOINT ARRANGEMENTS |  | 
+AASB 12.1(a) |  | Share of joint operations |  | 
+AASB 12.2(a) |  | The Shire has an agreement with the Department of Communities for the provision of community housing |  | 
+AASB 12.21(a)(iii) |  | on Town Street, Shire. This arrangement constitutes a joint arrangement as unanimous decisions |  | 
+ |  | are required by the parties to the agreement amounting to joint control.  The arrangement has been determined |  | 
+ |  | to be a joint operation. |  | 
+AASB 12.21(a)(ii) |  | The assets held under the agreement by both parties are land and 6 x 2 bedroom units. The ownership of the |  | 
+AASB 12.21(a)(i) |  | joint operation being the Shire Aged Houses, is defined in the agreement including the percentage of |  | 
+AASB 12.2(b)(ii) |  | each party's proportionate interest in the assets of the joint operation. The Shire is entitled to and responsible for |  | 
+ |  | 100% of the rent income and expenses associated with the joint operation. Surplus funds are held in the Aged |  | 
+ |  | Persons unit reserve account for future building maintenance. |  | 
+ |  | The Shire manages the property and tenancy of the joint operation and the effects of its interest in the joint |  | 
+ |  | operations are as follows: |  | 
+ |  |  | 2026 | 2025
+AASB 12.1(b)
+AASB 12.20(a) |  | Statement of financial position | Actual | Actual
+ |  |  | $ | $
+ |  | Cash and cash equivalents | 12650 | 10650
+ |  | Land and buildings (6 x 2 bedroom units) @ 25% | 300000 | 300000
+ |  | Less: accumulated depreciation | -97500 | -90000
+ |  | Total assets | 215150 | 220650
+ |  | Reserve accounts | 12650 | 10650
+ |  | Total equity | 12650 | 10650
+AASB 12.1(b)
+AASB 12.20(a) |  | Statement of comprehensive income |  | 
+ |  | Other revenue | 3000 | 3000
+ |  | Depreciation | -7500 | -7500
+ |  | Other expense | -1000 | -750
+ |  | Profit/(loss) for the period | -5500 | -5250
+ |  | Other comprehensive income | 0 | 0
+ |  | Total comprehensive income for the period | -5500 | -5250
+AASB 12.1(b)
+AASB 12.20(a) |  | Statement of cash flows |  | 
+ |  | Other revenue | 3000 | 3000
+ |  | Other expense | -1000 | -750
+ |  | Net cash provided by (used in) operating activities | 2000 | 2250
+ |  | MATERIAL ACCOUNTING POLICIES |  | 
+ |  | Joint operations |  | 
+AASB 11.15 |  | A joint operation is a joint arrangement where the Shire has joint |  | 
+ |  | control with two or more parties to the joint arrangement. All parties |  | 
+ |  | to joint arrangement have rights to the assets, and obligations for |  | 
+ |  | the liabilities relating to the arrangement. |  | 
+AASB 11.21 |  | Assets, liabilities, revenues and expenses relating to the Shire's |  | 
+ |  | interest in the joint operation are accounted for in accordance with |  | 
+ |  | the relevant Australian Accounting Standards. |  | 
+--- SHEET: Investment in associates ---
+ |  | SHIRE OF COUNTRY |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  | 
+ | 26. | INVESTMENT IN ASSOCIATES |  |  |  | 
+ | (a) | Investment in associates |  |  |  | 
+ |  | Set out in the table below are the associates of the Shire. All associates are measured using the equity method. |  |  |  | 
+ |  | Western Australia is the principal place of business for all associates. |  |  |  | 
+ |  |  | % of ownership interest |  | 2026 | 2025
+ |  | Name of entity | 2026 | 2025 | Actual | Actual
+ |  |  |  |  | $ | $
+ |  | Country Regional Council (Refer to Note 26(b)) | 0.16666666666666666 | 0.16666666666666666 | 204331 | 200777
+ |  | Immaterial investments in associates (Refer to Note 26(c)) |  |  | 6476 | 6120
+ |  | Total equity-accounted investments |  |  | 210807 | 206897
+ | (b) | Share of investment in Country Regional Council |  |  |  | 
+AASB 12.21 |  | The Shire has a 1/6th interest in Country Regional Council. The Regional Council was formed to manage the development and |  |  |  | 
+ |  | sale of land at Country Town Estate on behalf of six local governments. |  |  |  | 
+AASB 12.9(e) |  | The Shire has determined it has significant influence over the Regional Council despite holding less than 20 percent of the |  |  |  | 
+ |  | voting rights as the Shire has representation on council and participates in policy-making decisions |  |  |  | 
+ |  | including the decisions regarding contributions and distributions. |  |  |  | 
+AASB 12.21(b)(i) |  | The tables below reflect the summarised financial information of the material investments in associates |  |  |  | 
+AASB 12.B14 |  | based on the audited results of the Country Regional Council. This does not reflect the Shire's share of those amounts. |  |  |  | 
+ |  | They have been amended to reflect adjustments made by the Shire when using the equity method, including fair value |  |  |  | 
+ |  | adjustments and modifications for differences in accounting policy. |  |  |  | 
+ |  |  |  |  | 2026 | 2025
+AASB 12.B12(b) |  | Summarised statement of comprehensive income |  | Note | Actual | Actual
+ |  |  |  |  | $ | $
+AASB 12.B12(b)(v) |  | Revenue |  |  | 756789 | 680562
+AASB 12.B13(e) |  | Interest revenue |  |  | 561 | 697
+AASB 12.B13(f) |  | Finance cost |  |  | -244841 | -199348
+AASB 12.B13(d) |  | Depreciation |  |  | -353165 | -293744
+AASB 12.B12(b)(vi) |  | Profit/(loss) from continuing operations |  |  | 50268 | -55336
+AASB 12.B12(b)(vii) |  | Profit/(loss) from discontinued operations |  |  | 0 | 0
+ |  | Profit/(loss) for the period |  |  | 50268 | -55336
+AASB 12.B12(b)(viii) |  | Other comprehensive income |  |  | 1056 | 0
+AASB 12.B12(b)(ix) |  | Total comprehensive income for the period |  |  | 51324 | -55336
+AASB 12.B12(b) |  | Summarised statement of financial position |  |  |  | 
+AASB 12.B13(a) |  | Cash and cash equivalents |  |  | 3583124 | 3005799
+ |  | Other current assets |  |  | 32089 | 12168
+AASB 12.B12(b)(i) |  | Total current assets |  |  | 3615213 | 3017967
+AASB 12.B12(b)(ii) |  | Non-current assets |  |  | 7848100 | 6527642
+ |  | Total assets |  |  | 11463313 | 9545609
+AASB 12.B13(b) |  | Current financial liabilities |  |  | 1543987 | 2678923
+ |  | Other current liabilities |  |  | 12564 | 13698
+AASB 12.B12(b)(iii) |  | Total current liabilities |  |  | 1556551 | 2692621
+AASB 12.B13(c) |  | Non-current financial liabilities |  |  | 8657718 | 5627259
+ |  | Other non-current liabilities |  |  | 23056 | 21065
+AASB 12.B12(b)(iv) |  | Total non-current liabilities |  |  | 8680774 | 5648324
+ |  | Total liabilities |  |  | 10237325 | 8340945
+ |  | Net assets |  |  | 1225988 | 1204664
+AASB 12.B14(b) |  | Reconciliation to carrying amounts |  |  |  | 
+ |  | Opening net assets 1 July |  |  | 1204664 | 1200000
+ |  | Changes in members contributions |  |  | -30000 | 60000
+ |  | Profit/(Loss) for the period |  |  | 50268 | -55336
+ |  | Other comprehensive income |  |  | 1056 | 0
+ |  | Closing net assets 30 June |  |  | 1225988 | 1204664
+ |  | Carrying amount at 1 July |  |  | 200777 | 200000
+ |  | - Share of associates net profit/(loss) for the period |  | 26(e) | 8378 | -9223
+ |  | - Share of associates other comprehensive income arising during the period |  |  | 176 | 0
+ |  | - Distribution of equity by associate |  |  | -5000 | 0
+ |  | - Contribution to equity in associate |  |  | 0 | 10000
+ |  | Carrying amount at 30 June (Refer to Note 26(a)) |  |  | 204331 | 200777
+ |  | SHIRE OF COUNTRY |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  | 
+ | 26. | INVESTMENT IN ASSOCIATES (Continued) |  |  |  | 
+ | (c) | Immaterial investments in associates |  |  |  | 
+ |  | Aggregate carrying amount of interests in individually immaterial associates accounted for using the equity method are reflected in the table below. |  |  |  | 
+ |  |  |  |  | 2026 | 2025
+ |  |  |  | Note | Actual | Actual
+ |  |  |  |  | $ | $
+AASB 12.B16(a) |  | - Share of associates net profit for the period |  | 26(e) | 856 | 1276
+AASB 12.B16(c) |  | - Share of associates other comprehensive income arising during the period |  |  | 0 | -568
+AASB 12.B16(d) |  | - Share of associates total comprehensive income arising during the period |  |  | 856 | 708
+ |  | Carrying amount at 1 July |  |  | 6120 | 5662
+ |  | - Share of associates total comprehensive income arising during the period |  |  | 856 | 708
+ |  | - Distribution of equity by associates |  |  | -500 | -500
+ |  | - Contribution to equity in associates |  |  | 0 | 250
+AASB 12.B16 |  | Carrying amount at 30 June (Refer to Note 26(a)) |  |  | 6476 | 6120
+ | (d) | Contingent liabilities from investments in associates |  |  |  | 
+AASB 12.23(b) |  | Contingent liabilities - associates |  |  |  | 
+ |  | Share of contingent liabilities incurred jointly with other investors of the associate |  |  | 783000 | 205000
+ |  | Contingent liabilities relating to liabilities of the associate for which the Shire is severally liable |  |  | 150000 | 150000
+ |  |  |  |  | 933000 | 355000
+AASB 101.117 |  | MATERIAL ACCOUNTING POLICIES |  |  |  | 
+ |  | Investments in associates |  |  |  | 
+AASB 128.3 |  | An associate is an entity over which the Shire has significant influence, |  |  |  | 
+ |  | that is it has the power to participate in the financial and operating |  |  |  | 
+ |  | policy decisions of the investee but not control or joint control of those |  |  |  | 
+ |  | policies. |  |  |  | 
+AASB 128.16 |  | Investments in associates are accounted for using the equity |  |  |  | 
+ |  | method. The equity method of accounting, is whereby the |  |  |  | 
+ |  | investment is initially recognised at cost and adjusted thereafter |  |  |  | 
+ |  | for the post-acquisition change in the Shire’s share of net assets |  |  |  | 
+ |  | of the associate. In addition, the Shire’s share of the profit or loss |  |  |  | 
+ |  | of the associate is included in the Shire’s profit or loss. |  |  |  | 
+ |  |  |  |  | 2026 | 2025
+ |  |  |  |  | Actual | Actual
+ | (e) | Share of associates net profit/(loss) for the period |  |  | $ | $
+ |  | Investment in Country Regional Council (Refer to Note 26(b)) |  |  | 8378 | -9223
+ |  | Immaterial investments in associates (Refer to Note 26(c)) |  |  | 856 | 1276
+ |  |  |  |  | 9234 | -7947
+--- SHEET: Post Balance Date ---
+ |  | SHIRE OF COUNTRY
+AASB 101.10(e) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT
+ |  | FOR THE YEAR ENDED 30 JUNE 2026
+AASB 110 | 27. | EVENTS OCCURRING AFTER THE END OF THE REPORTING PERIOD
+ |  | Following the end of the financial year the Shire's administration building was significantly damaged by fire. The
+ |  | exact extent of the damage is yet to be quantified. The Shire maintains fire insurance cover and does not expect
+ |  | to incur significant financial loss as a result. Operations are expected to be disrupted for a period of six to nine
+ |  | months as repairs are undertaken.
+--- SHEET: Other MAP ---
+ |  | SHIRE OF COUNTRY |  |  | 
+AASB 101.10(e) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  | 
+AASB 101.17(b) | 28. | OTHER MATERIAL ACCOUNTING POLICIES |  |  | 
+Interpretation 1031 |  | a) Goods and services tax (GST) |  | i) Fair value hierarchy | AASB 13.93
+ |  | Revenues, expenses and assets are recognised net of the amount of GST, |  | AASB 13 Fair Value Measurement requires the disclosure of fair value information | 
+ |  | except where the amount of GST incurred is not recoverable from the |  | by level of the fair value hierarchy, which categorises fair value measurement into | 
+ |  | Australian Taxation Office (ATO). |  | one of three possible levels based on the lowest level that an input that is | 
+ |  |  |  | significant to the measurement can be categorised into as follows: | 
+ |  | Receivables and payables are stated inclusive of GST receivable or payable. |  |  | 
+ |  | The net amount of GST recoverable from, or payable to, the ATO is included |  | Level 1 | 
+ |  | with receivables or payables in the statement of financial position. |  | Measurements based on quoted prices (unadjusted) in active markets for | 
+ |  |  |  | identical assets or liabilities that the entity can access at the measurement date. | 
+ |  | Cash flows are presented on a gross basis. The GST components of cash |  |  | 
+ |  | flows arising from investing or financing activities which are recoverable from, |  | Level 2 | 
+ |  | or payable to, the ATO are presented as operating cash flows. |  | Measurements based on inputs other than quoted prices included in Level 1 that | 
+ |  |  |  | are observable for the asset or liability, either directly or indirectly. | 
+ |  | b) Current and non-current classification |  |  | 
+AASB 101.66 |  | The asset or liability is classified as current if it is expected to be settled |  | Level 3 | 
+AASB 101.69 |  | within the next 12 months, being the Shire’s operational cycle. In the case of |  | Measurements based on unobservable inputs for the asset or liability. | 
+ |  | liabilities where the Shire does not have the right to defer settlement beyond |  |  | 
+ |  | 12 months, such as vested long service leave, the liability is classified as current |  | The fair values of assets and liabilities that are not traded in an active market are | AASB 13.93(d)
+ |  | even if not expected to be settled within the next 12 months. Inventories held |  | determined using one or more valuation techniques. These valuation techniques | 
+ |  | for resale are classified as current or non-current based on the Shire's |  | maximise, to the extent possible, the use of observable market data. If all | 
+ |  | intentions to release for sale. |  | significant inputs required to measure fair value are observable, the asset or | 
+ |  |  |  | liability is included in Level 2. If one or more significant inputs are not based on | 
+AASB 101.51(e) |  | c) Rounding off figures |  | observable market data, the asset or liability is included in Level 3. | 
+FM Reg 15(3) |  | All figures shown in this annual financial report, other than a rate in the dollar, |  |  | 
+AASB 101.51(d) |  | are rounded to the nearest dollar. Amounts are presented in Australian Dollars. |  | j) Valuation techniques | 
+ |  |  |  | The Shire selects a valuation technique that is appropriate in the circumstances | 
+AASB 101.38 |  | d) Comparative figures |  | and for which sufficient data is available to measure fair value. The availability of | 
+ |  | Where required, comparative figures have been adjusted to conform with |  | sufficient and relevant data primarily depends on the specific characteristics of | 
+ |  | changes in presentation for the current financial year. |  | the asset or liability being measured. The valuation techniques selected by the | 
+ |  |  |  | Shire are consistent with one or more of the following valuation approaches: | 
+AASB 101.10(f) |  | When the Shire applies an accounting policy retrospectively, makes a |  |  | 
+ |  | retrospective restatement or reclassifies items in its financial statements that |  | Market approach | AASB 13.B5
+ |  | has a material effect on the statement of financial position, an additional |  | Valuation techniques that use prices and other relevant information generated by | 
+ |  | (third) Statement of Financial Position as at the beginning of the preceding |  | market transactions for identical or similar assets or liabilities. | 
+ |  | period in addition to the minimum comparative financial statements is presented. |  |  | 
+ |  |  |  | Income approach | AASB 13.B10
+FM Reg 36(2) |  | e) Budget comparative figures |  | Valuation techniques that convert estimated future cash flows or income and | 
+ |  | Unless otherwise stated, the budget comparative figures shown in this annual |  | expenses into a single discounted present value. | 
+ |  | financial report relate to the original budget estimate for the relevant item of |  |  | 
+ |  | disclosure. |  | Cost approach | AASB 13.B8
+ |  |  |  | Valuation techniques that reflect the current replacement cost of the service | 
+ |  | f) Superannuation |  | capacity of an asset. | 
+ |  | The Shire contributes to a number of Superannuation Funds on behalf of |  |  | 
+ |  | employees and council members. All funds to which the Shire contributes |  | Each valuation technique requires inputs that reflect the assumptions that | AASB 13.11,61,67
+ |  | are defined contribution plans. |  | buyers and sellers would use when pricing the asset or liability, including | 
+ |  |  |  | assumptions about risks. When selecting a valuation technique, the Shire gives | 
+AASB 116.73(a) |  | g) Fair value of assets and liabilities |  | priority to those techniques that maximise the use of observable inputs and | 
+AASB 13.2 |  | Fair value is the price that the Shire would receive to sell the asset or would |  | minimise the use of unobservable inputs. Inputs that are developed using market | 
+ |  | have to pay to transfer a liability, in an orderly (i.e. unforced) transaction |  | data (such as publicly available information on actual transactions) and reflect | 
+ |  | between independent, knowledgeable and willing market participants at the |  | the assumptions that buyers and sellers would generally use when pricing the | 
+ |  | measurement date. |  | asset or liability are considered observable, whereas inputs for which market | 
+ |  |  |  | data is not available and therefore are developed using the best information | 
+AASB 13.16-21 |  | To the extent possible, market information is extracted from either the |  | available about such assumptions are considered unobservable. | 
+ |  | principal market for the asset or liability or, in the absence of such a |  |  | 
+ |  | market, the most advantageous market available to the Shire at the end of the |  | k) Impairment of assets | AASB 136.9,12
+ |  | reporting period. |  | In accordance with Australian Accounting Standards the Shire's assets, other | 
+ |  |  |  | than inventories, are assessed at each reporting date to determine whether | 
+AASB 13.27-33 |  | For non-financial assets, the fair value measurement also takes into account |  | there is any indication they may be impaired. | 
+ |  | a market participant’s ability to use the asset in its highest and best use or |  |  | 
+ |  | to sell it to another market participant that would use the asset in its highest |  | Where such an indication exists, an impairment test is carried out on the asset | FM Reg 17A(4C)
+AASB 13.Aus29.1 |  | and best use. The Shire only considers whether the highest and best use |  | by comparing the recoverable amount of the asset, being the higher of the | 
+ |  | differs from its current use where it is highly probable a non-financial asset |  | asset's fair value less costs to sell and value in use, to the asset's carrying | 
+ |  | will be used for an alternative purpose or the asset is held for the purpose of |  | amount except for non-financial assets that are: | 
+ |  | generating net cash inflows. |  | - land and buildings classified as property, plant and equipment; | 
+ |  |  |  | - infrastructure; or | 
+ |  | h) Interest revenue |  | - vested improvements that the local government controls, in | 
+ |  | Interest revenue is calculated by applying the effective interest rate to the |  | circumstances where there has been an impairment indication of a general | 
+ |  | gross carrying amount of a financial asset measured at amortised cost |  | decrease in asset values. | 
+ |  | except for financial assets that subsequently become credit-impaired. For |  | These non-financial assets are assessed in accordance with the regulatory | 
+ |  | credit-impaired financial assets the effective interest rate is applied to the |  | framework detailed in Note 10. | 
+ |  | net carrying amount of the financial asset (after deduction of the loss |  |  | 
+ |  | allowance). |  | Any excess of the asset's carrying amount over its recoverable amount is | 
+ |  |  |  | recognised immediately in profit or loss, unless the asset is carried at a revalued | 
+ |  |  |  | amount in accordance with another Standard (e.g. AASB 116 Property, Plant | 
+ |  |  |  | and Equipment) whereby any impairment loss of a revalued asset is treated as | 
+ |  |  |  | a revaluation decrease in accordance with that other Standard. | 
+--- SHEET: Rates ---
+ |  | SHIRE OF COUNTRY |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | 29. | RATING INFORMATION |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+FM Reg 39(a)-(d) | (a) | General rates |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+FM Reg 36(2)(d) |  |  |  |  |  |  | 2025/26 | 2025/26 | 2025/26 | 2025/26 |  | 2025/26 | 2025/26 | 2025/26 |  | 2024/25
+ |  |  |  |  |  | Number | Actual | Actual | Actual | Actual |  | Budget | Budget | Budget |  | Actual
+ |  | RATE TYPE |  |  | Rate in | of | rateable | rate | interim | total |  | rate | interim | total |  | total
+ |  | Rate description | Basis of valuation |  | $ | properties | value* | revenue | rates | revenue |  | revenue | rate | revenue |  | revenue
+ |  |  |  |  |  |  | $ | $ | $ | $ |  | $ | $ | $ |  | $
+ |  | Residential | Gross rental valuation |  | 9.6541 | 15266 | 312710691 | 30189403 | 171841 | 30361244 |  | 31117502 | 165000 | 31282502 |  | 30702874
+ |  | Comm/Industrial | Gross rental valuation |  | 9.7661 | 2106 | 22275990 | 2175495 | 0 | 2175495 |  | 1151024 | 0 | 1151024 |  | 1149688
+ |  | Rural | Unimproved valuation |  | 0.4331 | 1180 | 631068181 | 2733156 | 0 | 2733156 |  | 2733156 | 0 | 2733156 |  | 2651161
+ |  | Mining | Unimproved valuation |  | 0.8662 | 5 | 325674 | 2821 | 0 | 2821 |  | 2821 | 0 | 2821 |  | 2793
+FM Reg 22(1)(d)(ii) |  | Total general rates |  |  |  | 18557 | 966380536 | 35100875 | 171841 | 35272716 |  | 35004503 | 165000 | 35169503 |  | 34506516
+ |  |  |  |  | Minimum |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  | payment |  |  |  |  |  |  |  |  |  |  | 
+ |  | Minimum payment |  |  | $ |  |  |  |  |  |  |  |  |  |  | 
+ |  | Residential | Gross rental valuation |  | 992 | 2064 | 15678414 | 2047488 | 0 | 2047488 |  | 2047488 | 0 | 2047488 |  | 2000140
+ |  | Comm/Industrial | Gross rental valuation |  | 992 | 1032 | 6864621 | 1023744 | 0 | 1023744 |  | 1023744 | 0 | 1023744 |  | 999100
+ |  | Rural | Unimproved valuation |  | 1070 | 168 | 25346841 | 179760 | 0 | 179760 |  | 179760 | 0 | 179760 |  | 176400
+ |  | Mining | Unimproved valuation |  | 1070 | 2 | 156781 | 2140 | 0 | 2140 |  | 2140 | 0 | 2140 |  | 2100
+ |  | Total minimum payments |  |  |  | 3266 | 48046657 | 3253132 | 0 | 3253132 |  | 3253132 | 0 | 3253132 |  | 3177740
+ |  | Total general rates and minimum payments |  |  |  | 21823 | 1014427193 | 38354007 | 171841 | 38525848 |  | 38257635 | 165000 | 38422635 |  | 37684256
+ |  |  |  |  | Rate in |  |  |  |  |  |  |  |  |  |  | 
+ |  | Specified area rates |  |  | $ |  |  |  |  |  |  |  |  |  |  | 
+ |  | Country Water Scheme | Unimproved valuation |  | 0.3 | 17 | 42039333 | 126118 | 250 | 126368 |  | 126050 | 0 | 126050 |  | 123434
+ |  | Ex-gratia rates |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | Rural | Unimproved valuation |  | 0.4331 | 3 | 8173863 | 35401 | 0 | 35401 |  | 25401 | 0 | 25401 |  | 21580
+AASB 1058.B28 |  | Total amount raised from rates (excluding general rates) |  |  |  | 20 | 50213196 | 161519 | 250 | 161769 |  | 151451 | 0 | 151451 |  | 145014
+FM Reg 42(2)(a) |  | Discounts |  |  |  |  |  |  |  | -866480 |  |  |  | -836797 |  | -807546
+FM Reg 42(2)(c) |  | Concessions |  |  |  |  |  |  |  | -158340 |  |  |  | -158800 |  | -152801
+ |  | Total rates |  |  |  |  |  |  |  | 37662797 |  |  |  | 37578489 |  | 36868923
+ | (b) | Rates related information |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+FM Reg 43(c)(ii)
+AASB 1058.29(a) (i) |  | Rates instalment interest |  |  |  |  |  |  |  | 142613 |  |  |  | 143000 |  | 140560
+FM Reg 43(c)(i)
+FM Reg31(3)(d) |  | Rates instalment plan charges |  |  |  |  |  |  |  | 73164 |  |  |  | 71500 |  | 70850
+FM Reg 43(a) |  | Rates overdue interest |  |  |  |  |  |  |  | 195035 |  |  |  | 160000 |  | 174756
+FM Reg 42(d) |  | Rates written off |  |  |  |  |  |  |  | 10398 |  |  |  | 11000 |  | 6890
+ |  | *Rateable Value at time of raising of rate. |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+--- SHEET: Surplus,Deficit ---
+ |  | SHIRE OF COUNTRY |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  | 
+ | 30. | DETERMINATION OF SURPLUS OR DEFICIT |  |  |  | 
+ |  | The following amounts have been excluded from the determination of the |  |  | 2025/26 | 
+ |  | budgeted deficiency in accordance with Financial Management Regulation 32. |  | 2025/26 | Budget | 2024/25
+ |  | Reconciling items relate to movements within current assets and liabilities |  | (30 June 2026 | (30 June 2026 | (30 June 2025
+ |  | reflected on the statement of financial activity and required to reconcile the |  | carried | carried | carried
+ |  | Net current assets to the surplus or deficit after imposition of general rates. | Note | forward) | forward) | forward)
+ |  |  |  | $ | $ | $
+ | (a) | Amounts excluded from operating activities |  |  |  | 
+ |  | Less: Profit on asset disposals |  | -29653 | -13575 | -439462
+ |  | Less: Fair value adjustments to financial assets at fair value through profit or loss |  | -5643 | -5200 | -5108
+ |  | Less: Share of net profit of associates and joint ventures accounted for using the equity method |  | -9234 | -1000 | 7947
+ |  | Add: Loss on disposal of assets |  | 298878 | 97420 | 41763
+ |  | Add: Loss on revaluation of fixed assets | 9(a) | 0 | 0 | 102356
+ |  | Add: Impairment of Plant and Equipment | 8(a) | 95000 | 0 | 0
+ |  | Add: Depreciation | 10(a) | 14757406 | 14330986 | 13920066
+ |  | Non-cash movements in non-current assets and liabilities: |  |  |  | 
+ |  | - Investment property | 12 | -111274 | 0 | 0
+ |  | - Pensioner deferred rates |  | -30638 | 30080 | 0
+ |  | - Reclassification to assets held for sale | 7 | 653000 | 0 | 0
+ |  | - Employee benefit provisions |  | 45757 | 0 | -33975
+ |  | - Other provisions |  | -89065 | 0 | 90456
+ |  | - Contract liabilities |  | 0 | 650000 | -3158263
+ |  | - Inventory |  | -2209401 | -1370687 | 123500
+ |  | Amounts excluded from operating activities |  | 13365133 | 13718024 | 10649280
+ | (b) | Amounts excluded from investing activities |  |  |  | 
+ |  | Movement in non-current capital grant/contribution liability |  | -174427 | -650000 | -260300
+ |  | Property, plant and equipment received for substantially less than fair value | 8(a) | 656000 | 0 | 300000
+ |  | Infrastructure received for substantially less than fair value | 9(a) | 3165078 | 0 | 0
+ |  | Acquisition of infrastructure on recognition of related provision | 18 | 112988 | 0 | 0
+ |  | Non-cash capital grants, subsidies and contributions |  | -3821078 | 0 | -300000
+ |  | Right of use assets received - non-cash | 11(a) | 302250 | 300000 | 156400
+ |  | Non-cash movements in non-current assets and liabilities: |  |  |  | 
+ |  | - Transfer to  non current financial assets at amortised cost - term deposit |  | -2000000 | 0 | 0
+ |  | Reconciling item - movement between current assets |  |  |  | 
+ |  | - Financial assets at amortised cost - term deposits |  | 2960213 | 0 | 0
+ |  | Amounts excluded from investing activities |  | 1201024 | -350000 | -103900
+ | (c) | Amounts excluded from financing activities |  |  |  | 
+ |  | Non-cash proceeds from new leases | 31(d) | -302250 | -300000 | -156400
+ |  | Amounts excluded from financing activities |  | -302250 | -300000 | -156400
+ | (d) | Adjustments to net current assets |  |  |  | 
+ |  | Less: Reserve accounts | 32 | -18120032 | -17555512 | -15924018
+ |  | Less: Current assets not expected to be received at end of year |  |  |  | 
+ |  | - Financial assets at amortised cost - self supporting loans | 4(a) | -165843 | -165843 | -165843
+ |  | Add: Current liabilities not expected to be cleared at end of year |  |  |  | 
+ |  | - Current portion of borrowings | 16 | 2788105 | 2788105 | 2780672
+ |  | - Current portion of lease liabilities | 11(b) | 205134 | 205134 | 127670
+ |  | Total adjustments to net current assets |  | -15292636 | -14728116 | -13181519
+ |  | Net current assets used in the Statement of financial activity |  |  |  | 
+ |  | Total current assets |  | 38869691 | 28053107 | 33633513
+ |  | Less: Total current liabilities |  | -18619910 | -13324991 | -14179298
+ |  | Less: Total adjustments to net current assets |  | -15292636 | -14728116 | -13181519
+ |  | Surplus or deficit after imposition of general rates |  | 4957145 | 0 | 6272696
+--- SHEET: Borrowing and lease liabilities ---
+ |  | SHIRE OF COUNTRY |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 101.51 | 31. | BORROWING AND LEASE LIABILITIES |  |  |  |  |  |  |  |  |  |  |  |  | 
+ | (a) | Borrowings |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  | Actual |  |  |  |  |  |  |  | Budget |  |  | 
+FM Reg 48(f) |  | Purpose | Note | Principal at 1 July 2024 | New loans during 2024-25 | Principal repayments during 2024-25 | Principal at 30 June 2025 | New loans during 2025-26 | Principal repayments during 2025-26 | Principal at 
+30 June 2026 |  | Principal at 1 July 2025 | New loans during 2025-26 | Principal repayments during 2025-26 | Principal at 30 June 2026
+FM Reg 36(2)(d) |  |  |  | $ | $ | $ | $ | $ | $ | $ |  | $ | $ | $ | $
+ |  | Library extensions |  | 0 | 0 | 0 | 0 | 1800000 | -76851 | 1723149 |  | 0 | 2000000 | -76851 | 1923149
+ |  | Oval lighting |  | 966723 | 0 | -109333 | 857390 | 0 | -117754 | 739636 |  | 857390 | 0 | -117754 | 739636
+ |  | Country Recreation Centre |  | 6941785 | 0 | -731297 | 6210488 | 0 | -752658 | 5457830 |  | 6210488 | 0 | -752658 | 5457830
+ |  | Airport upgrades |  | 6404155 | 0 | -616883 | 5787272 | 0 | -638662 | 5148610 |  | 5787272 | 0 | -638662 | 5148610
+ |  | Saleyard upgrades |  | 976632 | 0 | -231391 | 745241 | 0 | -239701 | 505540 |  | 745241 | 0 | -239701 | 505540
+ |  | Admin building roof |  | 822524 | 0 | -80023 | 742501 | 0 | -82654 | 659847 |  | 742501 | 0 | -82654 | 659847
+ |  | Factored Receivables |  | 706549 | 0 | 0 | 706549 | 250000 | -392451 | 564098 |  | 706549 | 200000 | -200000 | 706549
+ |  | Total |  | 16818368 | 0 | -1768927 | 15049441 | 2050000 | -2300731 | 14798710 |  | 15049441 | 2200000 | -2108280 | 15141161
+ |  | Self-supporting loans |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | DFES Headquarters |  | 851396 | 0 | -161630 | 689766 | 0 | -165843 | 523923 |  | 689766 | 0 | -165843 | 523923
+ |  | Total self-
+supporting 
+loans |  | 851396 | 0 | -161630 | 689766 | 0 | -165843 | 523923 |  | 689766 | 0 | -165843 | 523923
+ |  | Total borrowings | 16 | 17669764 | 0 | -1930557 | 15739207 | 2050000 | -2466574 | 15322633 |  | 15739207 | 2200000 | -2274123 | 15665084
+FM Reg 48(f) (v) |  | Self-supporting loans are financed by payments from third parties. These are shown in Note 4 as other financial assets at amortised cost. |  |  |  |  |  |  |  |  |  |  |  |  | 
+FM Reg 48(f) (v) |  | All other loan repayments were financed by general purpose revenue. |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | Borrowing finance cost payments |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | Purpose |  | Loan number | Institution | Interest rate | Date final payment is due |  | Actual for year ending 
+30 June 2025 | Budget for year ending 30 June 2025 |  | Actual for year ending 
+30 June 2024 |  |  | 
+ |  |  |  |  |  |  |  |  | $ | $ |  | $ |  |  | 
+ |  | Library extensions |  | 259 | WATC* | 0.0326 | 2043-03-30 00:00:00 |  | -29340 | -29340 |  | 0 |  |  | 
+ |  | Oval lighting |  | 256 | WATC* | 0.0756 | 2028-04-20 00:00:00 |  | -62635 | -62635 |  | -71056 |  |  | 
+ |  | Country Recreation Centre |  | 257 | WATC* | 0.029 | 2029-07-31 00:00:00 |  | -174687 | -174687 |  | -196048 |  |  | 
+ |  | Airport upgrades |  | 252 | WATC* | 0.035 | 2030-08-30 00:00:00 |  | -197015 | -197015 |  | -218794 |  |  | 
+ |  | Saleyard upgrades |  | 258 | Bank | 0.0356 | 2025-02-01 00:00:00 |  | -24417 | -24417 |  | -32727 |  |  | 
+ |  | Admin building roof |  | 254 | WATC* | 0.0326 | 2028-02-28 00:00:00 |  | -23537 | -23537 |  | -26168 |  |  | 
+ |  | Total |  |  |  |  |  |  | -511631 | -511631 |  | -544793 |  |  | 
+ |  | Self-supporting loans finance cost payments |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | DFES Headquarters |  | 252 | WATC* | 0.0259 |  |  | -16798 | -16798 |  | -21011 |  |  | 
+ |  | Total self-supporting loans finance cost payments |  |  |  |  |  |  | -16798 | -16798 |  | -21011 |  |  | 
+ |  | Total finance cost payments |  |  |  |  |  |  | -528429 | -528429 |  | -565804 |  |  | 
+ |  | * WA Treasury Corporation |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | SHIRE OF COUNTRY |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 101.51 | 31. | BORROWING AND LEASE LIABILITIES (Continued) |  |  |  |  |  |  |  |  |  |  |  |  | 
+FM Reg 48(d) | (b) | New borrowings - 2025/26 |  |  |  |  |  |  |  |  |  |  |  |  | 
+FM Reg 36(2)(d) |  |  |  |  |  |  | Amount borrowed |  | Amount (used) |  |  | Total | Actual |  | 
+ |  |  |  | Loan | Term | Interest | 2026 | 2026 | 2026 | 2026 |  | interest and | balance |  | 
+ |  | Particulars/purpose | Institution | type | years | rate | Actual | Budget | Actual | Budget |  | charges | unspent |  | 
+ |  |  |  |  |  | % | $ | $ | $ | $ |  | $ | $ |  | 
+ |  | Library extensions | WATC* | Debenture | 10 | 0.0326 | 1800000 | 2000000 | -1564000 | -2000000 |  | 293400 | 236000 |  | 
+ |  |  |  |  |  |  | 1800000 | 2000000 | -1564000 | -2000000 |  | 293400 | 236000 |  | 
+ |  | * WA Treasury Corporation |  |  |  |  |  |  |  |  |  |  |  |  | 
+FM Reg 48(a) | (c) | Unspent borrowings |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  | Unspent | Borrowed | Expended | Unspent |  |  |  |  |  | 
+ |  |  |  |  | Date | balance | during | during | balance |  |  |  |  |  | 
+ |  | Particulars |  | Institution | Borrowed | 1 July 2025 | 2025-26 | 2025-26 | 30 June 2026 |  |  |  |  |  | 
+ |  |  |  |  |  | $ | $ | $ | $ |  |  |  |  |  | 
+ |  | Country Recreation Centre |  | WATC* | 2015-10-01 00:00:00 | 155684 | 0 | 0 | 155684 |  |  |  |  |  | 
+ |  | Library extensions |  | WATC* | 2019-09-30 00:00:00 | 0 | 1800000 | -1564000 | 236000 |  |  |  |  |  | 
+ |  |  |  |  |  | 155684 | 1800000 | -1564000 | 391684 |  |  |  |  |  | 
+ |  | * WA Treasury Corporation |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 101.112 | (d) | Lease liabilities |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  | Actual |  |  |  |  |  |  |  | Budget |  |  | 
+ |  | Purpose | Note | Principal at 1 July 2024 | New leases during 2024-25 | Principal repayments during 2024-25 | Principal at 30 June 2025 | New leases during 2025-26 | Principal repayments during 2025-26 | Principal at 30 June 2026 |  | Principal at 1 July 2025 | New leases during 2025-26 | Principal repayments during 2025-26 | Principal at 30 June 2026
+ |  |  |  | $ | $ | $ | $ | $ | $ | $ |  | $ | $ | $ | $
+ |  | Ranger vehicles |  | 0 | 156400 | -18384 | 138016 | 0 | -37738 | 100278 |  | 138016 | 0 | -37738 | 100278
+ |  | Heavy plant |  | 0 | 0 | 0 | 0 | 302250 | -35539 | 266711 |  | 0 | 300000 | -35000 | 265000
+ |  | Land and building lease |  | 317685 | 0 | -86865 | 230820 | 0 | -89932 | 140888 |  | 230820 | 0 | -89932 | 140888
+ |  | Total lease liabilities | 11(b) | 317685 | 156400 | -105249 | 368836 | 302250 | -163209 | 507877 |  | 368836 | 300000 | -162670 | 506166
+ |  | Lease finance cost payments |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | Purpose |  | Lease number | Institution | Interest rate | Date final payment is due |  | Actual for year ending 
+30 June 2026 | Budget for year ending 30 June 2026 |  | Actual for year ending 30 June 2025 | Lease term |  | 
+ |  |  |  |  |  |  |  |  | $ | $ |  | $ |  |  | 
+ |  | Ranger vehicles |  | 98341 | Vehicle Leasing | 0.035 | 2027-09-01 00:00:00 |  | -4503 | -4503 |  | -2737 | 48 months |  | 
+ |  | Heavy plant |  | 96353 | Vehicle Leasing | 0.035 | 2028-08-31 00:00:00 |  | -5291 | -7298 |  | 0 | 48 months |  | 
+ |  | Land and building lease |  | 96354 | Simple Leasing | 0.035 | 2026-10-31 00:00:00 |  | -7298 | -5000 |  | -10365 | 48 months |  | 
+ |  | Total finance cost payments |  |  |  |  |  |  | -17092 | -16801 |  | -13102 |  |  | 
+--- SHEET: Reserve accounts ---
+ |  | SHIRE OF COUNTRY |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  |  | 2026 | 2026 | 2026 | 2026 |  | 2026 | 2026 | 2026 | 2026 |  | 2025 | 2025 | 2025 | 2025
+ |  |  |  | Actual | Actual | Actual | Actual |  | Budget | Budget | Budget | Budget |  | Actual | Actual | Actual | Actual
+FM Reg 36(1)(a) |  |  |  | opening | transfer | transfer | closing |  | opening | transfer | transfer | closing |  | opening | transfer | transfer | closing
+FM Reg 36(2)(d) | 32. | RESERVE ACCOUNTS |  | balance | to | (from) | balance |  | balance | to | (from) | balance |  | balance | to | (from) | balance
+FM Reg 38.1 (b-e) |  |  |  | $ | $ | $ | $ |  | $ | $ | $ | $ |  | $ | $ | $ | $
+ |  |  | Restricted by legislation/agreement |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | (a) | Sewerage rate reserve | 56840 | 0 | -10654 | 46186 |  | 56840 | 0 | 0 | 56840 |  | 56840 | 0 | 0 | 56840
+ |  | (b) | Developer contributions reserve | 664810 | 1356840 | 0 | 2021650 |  | 664810 | 1500000 | 0 | 2164810 |  | 164140 | 500670 | 0 | 664810
+ |  | (c) | Aged persons unit reserve | 10650 | 2000 | 0 | 12650 |  | 10650 | 2000 | 0 | 12650 |  | 8400 | 2250 | 0 | 10650
+ |  | (d) | Payment in lieu of parking plan reserve | 2144635 | 97922 | 0 | 2242557 |  | 2144635 | 26501 | 0 | 2171136 |  | 2108095 | 36540 | 0 | 2144635
+ |  |  |  | 2876935 | 1456762 | -10654 | 4323043 |  | 2876935 | 1528501 | 0 | 4405436 |  | 2337475 | 539460 | 0 | 2876935
+ |  |  | Restricted by council |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | (e) | Leave reserve | 150522 | 624 | 0 | 151146 |  | 150522 | 624 | 0 | 151146 |  | 149898 | 624 | 0 | 150522
+ |  | (f) | Building reserve | 4301443 | 2525065 | -4301443 | 2525065 |  | 4301443 | 0 | -2725422 | 1576021 |  | 10641967 | 1376855 | -7717379 | 4301443
+ |  | (g) | Airport reserve | 2190421 | 2242959 | -2148051 | 2285329 |  | 2190421 | 2970205 | -1019571 | 4141055 |  | 1972536 | 2768964 | -2551079 | 2190421
+ |  | (h) | Waste management reserve | 2990856 | 3078909 | -466143 | 5603622 |  | 2990856 | 2322700 | -604086 | 4709470 |  | 1379579 | 3087434 | -1476157 | 2990856
+ |  | (i) | Plant replacement reserve | 1772154 | 132532 | -500000 | 1404686 |  | 1772154 | 132532 | -801060 | 1103626 |  | 758421 | 1049468 | -35735 | 1772154
+ |  | (j) | Asset management reserve | 1641687 | 485454 | -300000 | 1827141 |  | 1641687 | 92671 | -265600 | 1468758 |  | -1697071 | 3513758 | -175000 | 1641687
+ |  |  |  | 13047083 | 8465543 | -7715637 | 13796989 |  | 13047083 | 5518732 | -5415739 | 13150076 |  | 13205330 | 11797103 | -11955350 | 13047083
+ |  |  |  | 15924018 | 9922305 | -7726291 | 18120032 |  | 15924018 | 7047233 | -5415739 | 17555512 |  | 15542805 | 12336563 | -11955350 | 15924018
+AASB 1058.37 |  |  | All reserves are supported by cash and cash equivalents and financial assets at amortised cost and are restricted within equity as Reserve accounts. |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  | In accordance with council resolutions or adopted budget in relation to each reserve account, the purpose for which the reserves are set aside and their anticipated date of use are as follows: |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+FM Reg 38(1)(a) |  |  | Name of reserve account | Purpose of the reserve account |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  | Restricted by legislation/agreement |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | (a) | Sewerage rate reserve | To hold specified area rates as required by section 6.37.2(b) of the Local Government Act 1995. |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | (b) | Developer contributions reserve | To hold developer contributions as required by State Planning Policy 3.6 Infrastructure Contributions (SPP 3.6). |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | (c) | Aged persons unit reserve | To hold funds from the joint operation in accordance with the agreement with Department of Communities. |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | (d) | Payment in lieu of parking plan reserve | To hold payment in lieu of parking as required by section 2.77I of Planning and Development (Local Planning Schemes) Regulations 2015. |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  |  | Restricted by council |  |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | (e) | Leave reserve | To be used to pay annual and long service leave liabilities. |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | (f) | Building reserve | Expenditure for the construction and maintenance of buildings. |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | (g) | Airport reserve | Expenditure for the future maintenance, development and improvements at the Country Airport. |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | (h) | Waste management reserve | Expenditure for future waste management the rehabilitation, redevelopment and development of refuse sites. |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | (i) | Plant replacement reserve | Future expenditure for replacement of plant. |  |  |  |  |  |  |  |  |  |  |  |  | 
+ |  | (j) | Asset management reserve | Expenditure for future renewal of fixed assets. |  |  |  |  |  |  |  |  |  |  |  |  | 
+--- SHEET: Trust ---
+ |  | SHIRE OF COUNTRY |  |  |  |  | 
+AASB 101.10(e)(ea) |  | NOTES TO AND FORMING PART OF THE FINANCIAL REPORT |  |  |  |  | 
+AASB 101.38 |  | FOR THE YEAR ENDED 30 JUNE 2026 |  |  |  |  | 
+FM Reg 37 | 33. | TRUST FUNDS |  |  |  |  | 
+ |  | Funds held at balance date which are required to be held in trust and which are not included in the |  |  |  |  | 
+ |  | financial statements are as follows: |  |  |  |  | 
+ |  |  |  | 1 July 2025 | Amounts received | Amounts paid | 30 June 2026
+ |  |  |  | $ | $ | $ | $
+LGA 3.47 (5) |  | Proceeds of sale of abandoned vehicles |  | 684691 | 326401 | -256011 | 755081
+Fire and Emergency Services Act 1998 36U |  | ESL Levy |  | 4658 | 269681 | -258097 | 16242
+PDA 154 |  | Cash-in-lieu of public open space |  | 368400 | 0 | -56897 | 311503
+LGA 6.9(4) |  | Unclaimed monies |  | 6587 | 2568 | -1350 | 7805
+ |  |  |  | 1064336 | 598650 | -572355 | 1090631

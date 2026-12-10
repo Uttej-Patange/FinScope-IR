@@ -1,0 +1,88 @@
+--- SHEET: 6-month budget ---
+ | Takutai Moana Financial Assistance Scheme: Budget Template |  |  |  |  |  |  |  |  |  |  |  | 
+ | You can use this template to submit your budgets. Your funding requests should align with the budgets you have submitted. We recommend that quotes are gathered where possible from at least three different providers. For any items where an hourly rate is not available, please include the total cost as the hourly rate and note the number ONE as estimated hours. If your expenditure type is not available in the drop down list, please select 'Other' from the list and identify it in the notes column. |  |  |  |  |  |  |  |  |  |  |  | 
+ | Applicant Group Name | Te Arawhiti |  |  |  |  |  |  |  |  |  |  | 
+ | MAC/CIV/IP number | CIV-2022-123-456 |  |  |  |  |  |  |  |  |  |  | 
+ | Date submitted | 2022-12-22 00:00:00 |  |  |  |  |  |  |  |  |  |  | 
+ | Budget timeframe | January - June 2023 |  |  |  |  |  |  |  |  |  |  | 
+ | Funding Type | Funding Workstream | Activity Description | Expenditure Type | Hourly Rate | Estimated Hours | Date | Estimated Completion Date | Total  value (excl GST) | Total  value (incl GST) | Notes |  | 
+ | Reimbursement | Activity Funding | General administration, including but not limited to communicating with professional services, administering funding, keeping up to date on court matters. | Project Manager | 150 | 30 | 2023-01-01 00:00:00 | 2023-06-30 00:00:00 | 4500 | 5175 | 5hrs/month |  | 
+ | Reimbursement | Activity Funding |  | Project Coordinator | 50 | 30 | 2023-01-01 00:00:00 | 2023-06-30 00:00:00 | 1500 | 1724.9999999999998 | 5hrs/month |  | 
+ | Reimbursement | Activity Funding |  | Senior Associate (Lawyer) | 250 | 12 | 2023-01-01 00:00:00 | 2023-06-30 00:00:00 | 3000 | 3449.9999999999995 | 2 hrs/month |  | 
+ | Reimbursement | Activity Funding |  | Senior Historian | 130 | 2 | 2023-01-01 00:00:00 | 2023-06-30 00:00:00 | 260 | 299 |  |  | 
+ | Reimbursement | Activity Funding | First payment to historian for agreed work to date as per contract | Senior Historian | 20000 | 1 |  | 2023-03-30 00:00:00 | 20000 | 23000 |  |  | 
+ | Reimbursement | Activity Funding | Hui with overlapping applicants to discuss boundaries | Project Manager | 150 | 6 | 2023-03-01 00:00:00 | 2023-06-30 00:00:00 | 900 | 1035 |  |  | 
+ | Reimbursement | Activity Funding |  | Senior Associate (Lawyer) | 250 | 6 | 2023-04-08 00:00:00 | 2023-04-08 00:00:00 | 1500 | 1724.9999999999998 |  |  | 
+ | Small Grant | Activity Funding | Hui venue and catering costs |  | 1500 | 1 | 2023-04-08 00:00:00 | 2023-04-08 00:00:00 | 1500 | 1724.9999999999998 | 30 people |  | 
+ | Reimbursement | Court Funding | Prepare and submit CMC affadavits | Senior Associate (Lawyer) | 250 | 2 | 2023-04-17 00:00:00 | 2023-04-21 00:00:00 | 500 | 575 |  |  | 
+ | Reimbursement | Court Funding |  | Junior Lawyer | 150 | 5 | 2023-04-17 00:00:00 | 2023-04-21 00:00:00 | 750 | 862.4999999999999 |  |  | 
+ | Reimbursement | Court Funding | CMC attendance | Senior Associate (Lawyer) | 250 | 4 | 2023-04-24 00:00:00 | 2023-04-24 00:00:00 | 1000 | 1150 |  |  | 
+ | Reimbursement | Court Funding | CMC disbursements (travel etc) | Senior Associate (Lawyer) | 100 | 1 | 2023-04-24 00:00:00 | 2023-04-24 00:00:00 | 100 | 114.99999999999999 |  |  | 
+ |  |  |  |  |  |  |  | Summary |  |  |  |  | 
+ |  |  |  |  |  |  |  | Activity Funding Sub-total | 33160 | 38134 |  |  | 
+ |  |  |  |  |  |  |  | Collaboration Funding Sub-total |  |  |  |  | 
+ |  |  |  |  |  |  |  | Court Funding Sub-total | 2350 | 2702.5 |  |  | 
+ |  |  |  |  |  |  |  | Total | 35510 | 40836.5 |  |  | 
+--- SHEET: 3-month budget ---
+ | Takutai Moana Financial Assistance Scheme: Budget Template |  |  |  |  |  |  |  |  |  |  |  | 
+ | You can use this template to submit your budgets. Your funding requests should align with the budgets you have submitted. We recommend that quotes are gathered where possible from at least three different providers. For any items where an hourly rate is not available, please include the total cost as the hourly rate and note the number ONE as estimated hours. If your expenditure type is not available in the drop down list, please select 'Other' from the list and identify it in the notes column. |  |  |  |  |  |  |  |  |  |  |  | 
+ | Applicant Group Name | Te Arawhiti |  |  |  |  |  |  |  |  |  |  | 
+ | MAC/CIV/IP number | CIV-2022-123-456 |  |  |  |  |  |  |  |  |  |  | 
+ | Date submitted | 2022-12-22 00:00:00 |  |  |  |  |  |  |  |  |  |  | 
+ | Budget timeframe (i.e. DD/MM/YY to DD/MM/YY) | January - March 2023 |  |  |  |  |  |  |  |  |  |  | 
+ | Funding Type | Funding Workstream | Activity Description | Expenditure Type | Hourly Rate | Estimated Hours | Date | Estimated Completion Date | Total value (excl GST) | Total value (incl GST) | Notes |  | 
+ | Reimbursement | Activity Funding | interview with iwi members to record affadavits | Junior Lawyer | 150 | 80 | 2023-01-09 00:00:00 | 2023-01-13 00:00:00 | 12000 | 13799.999999999998 | includes review time |  | 
+ | Reimbursement | Activity Funding | Disbursements - food | Food | 40 | 10 | 2023-01-09 00:00:00 | 2023-01-13 00:00:00 | 400 | 459.99999999999994 | $40/day |  | 
+ | Reimbursement | Activity Funding | Disbursements - accommodation | Travel | 200 | 4 | 2023-01-09 00:00:00 | 2023-01-13 00:00:00 | 800 | 919.9999999999999 | $200/night |  | 
+ | Reimbursement | Activity Funding | online hui to discuss TEG completed | Senior Associate (Lawyer) | 250 | 2 | 2023-01-27 00:00:00 | 2023-01-27 00:00:00 | 500 | 575 |  |  | 
+ | Reimbursement | Activity Funding | online hui to discuss TEG completed | Junior Lawyer | 150 | 2 | 2023-01-27 00:00:00 | 2023-01-28 00:00:00 | 300 | 345 |  |  | 
+ | Reimbursement | Activity Funding | online hui to discuss TEG completed | Project Manager | 150 | 2 | 2023-01-27 00:00:00 | 2023-01-29 00:00:00 | 300 | 345 |  |  | 
+ | Reimbursement | Activity Funding | 2nd hui with contracted historian | Project Manager | 250 | 1 | 2023-02-20 00:00:00 | 2023-02-28 00:00:00 | 250 | 287.5 |  |  | 
+ | Reimbursement | Activity Funding | 3rd hui with contracted historian | Senior Associate (Lawyer) | 150 | 1 | 2023-02-20 00:00:00 | 2023-02-28 00:00:00 | 150 | 172.5 |  |  | 
+ |  |  |  |  |  |  |  | Summary |  |  |  |  | 
+ |  |  |  |  |  |  |  | Activity Funding Sub-total | 14700 | 16905 |  |  | 
+ |  |  |  |  |  |  |  | Collaboration Funding Sub-total |  |  |  |  | 
+ |  |  |  |  |  |  |  | Court Funding Sub-total |  |  |  |  | 
+ |  |  |  |  |  |  |  | Total | 14700 | 16905 |  |  | 
+--- SHEET: Small Grant budget ---
+ | Takutai Moana Financial Assistance Scheme: Budget Template |  |  |  |  |  |  |  |  |  |  |  | 
+ | You can use this template to submit your budgets. Your funding requests should align with the budgets you have submitted. We recommend that quotes are gathered where possible from at least three different providers. For any items where an hourly rate is not available, please include the total cost as the hourly rate and note the number ONE as estimated hours. If your expenditure type is not available in the drop down list, please select 'Other' from the list and identify it in the notes column. |  |  |  |  |  |  |  |  |  |  |  | 
+ | Applicant Group Name | Te Arawhiti |  |  |  |  |  |  |  |  |  |  | 
+ | MAC/CIV/IP number | CIV-2022-123-456 |  |  |  |  |  |  |  |  |  |  | 
+ | Date submitted | 2022-12-22 00:00:00 |  |  |  |  |  |  |  |  |  |  | 
+ | Budget timeframe (i.e. DD/MM/YY to DD/MM/YY) | 1 March 2023 - 8 March 2023 |  |  |  |  |  |  |  |  |  |  | 
+ | Funding Type | Funding Workstream | Activity Description | Expenditure Type | Hourly Rate | Estimated Hours | Date | Estimated Completion Date | Total value (excl GST) | Total value (incl GST) | Notes |  | 
+ | Small Grant | Activity Funding | Meeting with neighbouring applicant group (time) | Project Manager | 150 | 8 | 2023-03-06 00:00:00 | 2023-03-06 00:00:00 | 1200 | 1380 | includes review time |  | 
+ | Reimbursement | Activity Funding | Meeting with neighbouring applicant group (time) | Project Coordinator | 40 | 8 | 2023-03-06 00:00:00 | 2023-03-06 00:00:00 | 320 | 368 | $40/day |  | 
+ | Reimbursement | Activity Funding | travel related costs | Travel | 275 | 1 | 2023-03-06 00:00:00 | 2023-03-06 00:00:00 | 275 | 316.25 |  |  | 
+ | Reimbursement | Activity Funding | travel related costs | Travel | 200 | 1 | 2023-03-06 00:00:00 | 2023-03-06 00:00:00 | 200 | 229.99999999999997 | kaumatua |  | 
+ | Reimbursement | Activity Funding | travel related costs | Travel | 175 | 1 | 2023-03-06 00:00:00 | 2023-03-06 00:00:00 | 175 | 201.24999999999997 |  |  | 
+ | Reimbursement | Activity Funding | Venue hire | Venue Hire | 300 | 1 | 2023-03-06 00:00:00 | 2023-03-06 00:00:00 | 300 | 345 |  |  | 
+ | Reimbursement | Activity Funding | Catering @ $25/head | Food | 19 | 10 | 2023-03-06 00:00:00 | 2023-03-06 00:00:00 | 190 | 218.49999999999997 | 10 people @ $19/head |  | 
+ |  |  |  |  |  |  |  | Summary |  |  |  |  | 
+ |  |  |  |  |  |  |  | Activity Funding Sub-total | 2660 | 3059 |  |  | 
+ |  |  |  |  |  |  |  | Collaboration Funding Sub-total |  |  |  |  | 
+ |  |  |  |  |  |  |  | Court Funding Sub-total |  |  |  |  | 
+ |  |  |  |  |  |  |  | Total | 2660 | 3059 |  |  | 
+--- SHEET: Activity & Collaboration budget ---
+ | Takutai Moana Financial Assistance Scheme: Budget Template |  |  |  |  |  |  |  |  |  |  |  | 
+ | You can use this template to submit your budgets. Your funding requests should align with the budgets you have submitted. We recommend that quotes are gathered where possible from at least three different providers. For any items where an hourly rate is not available, please include the total cost as the hourly rate and note the number ONE as estimated hours. If your expenditure type is not available in the drop down list, please select 'Other' from the list and identify it in the notes column. |  |  |  |  |  |  |  |  |  |  |  | 
+ | Applicant Group Name | Te Arawhiti |  |  |  |  |  |  |  |  |  |  | 
+ | MAC/CIV/IP number | CIV-2022-123-456 |  |  |  |  |  |  |  |  |  |  | 
+ | Date submitted | 2022-12-22 00:00:00 |  |  |  |  |  |  |  |  |  |  | 
+ | Budget timeframe (i.e. DD/MM/YY to DD/MM/YY) | January - March 2023 |  |  |  |  |  |  |  |  |  |  | 
+ | Funding Type | Funding Workstream | Activity Description | Expenditure Type | Hourly Rate | Estimated Hours | Date | Estimated Completion Date | Total value (excl GST) | Total value (incl GST) | Notes |  | 
+ | Reimbursement | Activity Funding | 3 hui with overlapping applicants | Project Manager | 150 | 24 | 2023-01-01 00:00:00 | 2023-06-30 00:00:00 | 3600 | 4140 | 8 hours per hui |  | 
+ | Reimbursement | Activity Funding | 3 hui with overlapping applicants | Project Coordinator | 50 | 24 | 2023-01-01 00:00:00 | 2023-06-30 00:00:00 | 1200 | 1380 | 8 hours per hui |  | 
+ | Reimbursement | Collaboration Funding | 3 hui with overlapping applicants | Venue Hire | 300 | 1 | 2023-01-01 00:00:00 | 2023-06-30 00:00:00 | 300 | 345 |  |  | 
+ | Reimbursement | Collaboration Funding | Catering for hui | Food | 20 | 30 | 2023-01-01 00:00:00 | 2023-06-30 00:00:00 | 600 | 690 | 10 people per hui |  | 
+ | Reimbursement | Collaboration Funding | Mediator for hui | Other | 4500 | 1 | 2023-01-01 00:00:00 | 2023-06-30 00:00:00 | 4500 | 5175 | $1500/day |  | 
+ | Reimbursement | Activity Funding | 1st payment to historian | Senior Historian | 20000 | 1 | 2023-01-01 00:00:00 | 2023-03-30 00:00:00 | 20000 | 23000 | as per contract |  | 
+ | Reimbursement | Activity Funding | 2nd payment to historian | Senior Historian | 20000 | 1 | 2023-05-01 00:00:00 | 2023-06-30 00:00:00 | 20000 | 23000 | as per contract |  | 
+ | Reimbursement | Activity Funding | General funding adminstration | Project Coordinator | 50 | 60 | 2023-01-01 00:00:00 | 2023-06-30 00:00:00 | 3000 | 3449.9999999999995 | 10 hours/month |  | 
+ | Reimbursement | Activity Funding | General funding adminstration | Project Manager | 150 | 120 | 2023-01-01 00:00:00 | 2023-06-30 00:00:00 | 18000 | 20700 | 20 hours/month |  | 
+ |  |  |  |  |  |  |  | Summary |  |  |  |  | 
+ |  |  |  |  |  |  |  | Activity Funding Sub-total | 65800 | 75670 |  |  | 
+ |  |  |  |  |  |  |  | Collaboration Funding Sub-total | 5400 | 6210 |  |  | 
+ |  |  |  |  |  |  |  | Court Funding Sub-total |  |  |  |  | 
+ |  |  |  |  |  |  |  | Total | 71200 | 81880 |  |  |

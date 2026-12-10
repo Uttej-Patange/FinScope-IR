@@ -1,0 +1,43 @@
+--- SHEET: Sheet1 ---
+NON-CURRENT ASSETS - ASSET REGISTER RECONCILIATION |  |  |  |  |  |  |  |  |  |  | 
+Month: | January 20XX |  |  |  |  |  |  |  |  |  | 
+ |  | Buildings | Furniture & Equipment | Plant & Machinery | Total 
+Property Plant & Equipment | Infrastructure Roads | Other Infrastructure | Infrastructure Parks & Ovals | Total
+ Infrastructure Assets | Total Non Current Physical Assets | 
+ |  | GL: 1000XXXX | GL: 1000XXXX | GL: 1000XXXX |  | GL: 1000XXXX | GL: 1000XXXX | GL: 1000XXXX |  |  | 
+ | Opening Balance at 1 July 20XX | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+ | Additions per Additions Report |  |  |  | 0 |  |  | 0 | 0 | 0 | 
+ | Disposals per Disposals Report |  |  |  | 0 |  |  |  | 0 | 0 | 
+ | Adjustments/Other Movements: |  |  |  |  |  |  |  |  |  | 
+ | Reclassifications |  |  |  | 0 |  |  |  | 0 | 0 | 
+ | Revaluation Increments/(Decrements) |  |  |  | 0 |  |  |  | 0 | 0 | 
+ | Impairment Losses |  |  |  | 0 |  |  |  | 0 | 0 | 
+ | Calculated Closing Balance | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+ | GL Balance (from Trial Balance) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+ | Variance | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+ | Asset Register Summary Report | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+ | Variance | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+ |  | GL: 1000XXXX | GL: 1000XXXX | GL: 1000XXXX |  | GL: 1000XXXX | GL: 1000XXXX | GL: 1000XXXX |  |  | 
+ | Opening Balance Accum Depn at 1 July 20XX | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+ | Depreciation per Depreciation Report |  |  |  | 0 |  |  |  | 0 | 0 | 
+ | Disposals Reverse Accum. Depn |  |  |  | 0 |  |  |  | 0 | 0 | 
+ | Adjustments/Other Movements: |  |  |  | 0 |  |  |  | 0 | 0 | 
+ | Reclassifications |  |  |  | 0 |  |  |  | 0 | 0 | 
+ | Revaluation Adjustments |  |  |  | 0 |  |  |  | 0 | 0 | 
+ |  |  |  |  | 0 |  |  |  | 0 | 0 | 
+ | Calculated Closing Balance | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+ | GL Balance (from Trial Balance) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+ | Variance to GL | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+ | Asset Register Summary Report |  |  |  | 0 |  |  |  | 0 | 0 | 
+ | Variance to Assets Summary Report | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+ |  | Comments: |  |  |  |  |  |  | TOTAL WDV | 0 | 
+ |  | Add any comments in relation to variances or other anomolies and the actions required to resolve issue. |  |  |  |  |  |  | WDV Per Asset Register |  | 
+ |  |  |  |  |  |  |  |  | Variance | 0 | 
+ |  |  |  |  |  |  |  |  | Total Capex YTD |  | 
+ |  | Supporting Documentation to be filed: |  |  |  |  |  |  | Total Additions | 0 | 
+ |  | Asset Register Summary Report |  |  |  |  |  |  | Variance | 0 | 
+ |  | YTD Asset Additions Report |  |  |  |  |  |  |  |  | 
+ |  | YTD Asset Disposal Report |  |  |  |  |  |  |  |  | 
+ |  | Trial Balance showing relevant account balances at Period End date |  |  |  |  |  |  |  |  | 
+ |  |  |  |  |  |  |  | Prepared by: |  |  | 
+ |  |  |  |  |  |  |  | Reviewed by: |  |  |

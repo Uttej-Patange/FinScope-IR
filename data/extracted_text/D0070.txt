@@ -1,0 +1,188 @@
+--- SHEET: Blank ---
+Budget Submission 20XX - [School name] |  |  |  |  | 
+Sub Program Name & Code: |  |  |  |  | 
+Sub Program Coordinator Name: |  |  |  |  | 
+ |  | Total Estimated Carried Forward: | 0 |  | 
+New Revenue |  |  |  |  | 
+GL Code | GL Code Description | Description | Amount proposed |  | 
+ |  |  | 0 |  | 
+ |  |  | 0 |  | 
+Total Estimated Revenue (New) |  |  | 0 |  | 
+Instructions |  |  |  |  | 
+When preparing your budget request please ensure you use the attached General Ledger expenditure codes and descriptions. If an expense is not shown, record the description of the expense, and the code will be input by the Business Manager. |  |  |  |  | 
+Proposed Recurrent Expenditure |  |  |  |  | 
+GL Code | GL Code Description | Description (include specific details) | $ Request | Approved | 
+86101 | Non Curriculum Consumables (office/teacher requisites/reference materials) |  |  |  | 
+86104 | Curriculum Consumables (daily classroom stationery and materials) |  |  |  | 
+86105 | Computer Applications & Software < $5,000 |  |  |  | 
+86201 | Library Books |  |  |  | 
+86401 | Furniture & fittings <$5,000 |  |  |  | 
+86404 | Technology Equipment <$5,000 |  |  |  | 
+86407 | Plant & Equipment <$5,000 |  |  |  | 
+86803 | Affiliations/Subcriptions/Memberships |  |  |  | 
+86901 | Medical costs/First Aid Materials |  |  |  | 
+86930 | Light Refreshments |  |  |  | 
+89101 | Trading Operations (canteen supplies/uniform) |  |  |  | 
+89103 | Donations, Gifts & Awards |  |  |  | 
+89104 | Fundraising Expenses |  |  |  | 
+89204 | Service Provider |  |  |  | 
+89302 | Camps/Excursions/Activities |  |  |  | 
+Total Proposed Recurrent Expenditure |  |  | 0 | 0 | 
+Proposed Professional Learning (7010) |  |  |  |  | 
+GL Code | GL Code Description | Description (include detailed information of PD and CRT replacement hours) | Request | Approved | 
+80071 | CRT Staff replacement costs |  |  |  | 
+86910 | Conferences/Courses/Seminars |  |  |  | 
+89205 | Payments to Staffing Agencies for CRT and ES staff |  |  |  | 
+Total Proposed PL Expenditure |  |  | 0 | 0 | 
+Proposed Capital/Furniture Expenditure >$5000 (if applicable) |  |  |  |  | 
+GL Code | GL Code Description | Description (include specific detials of requested furniture and equipment) | Request | Approved | 
+26210 | Furniture and Fittings >$5,000 |  |  |  | 
+26215 | Plant and Equipment >$5,000 |  |  |  | 
+Total Proposed Capital Expenditure |  |  | 0 | 0 | 
+Total Expenditure |  |  | 0 | 0 | 
+Additional information for your budget request |  |  |  |  | 
+Any anticipated Camps/Excursions/Activities |  | Estimated Cost based on previous experience |  |  | 
+If yes: | Student Funded? |  |  | Yes / No | 
+ | CRTs required? |  |  | Yes / No | 
+ | Transport required? |  |  | Yes / No | 
+ | Other? |  |  | Yes / No | 
+Details related to above Camps/Excrusions/Activities |  |  |  |  | 
+Links to AIP/School Strategic Plan |  |  |  |  | 
+Enhance the college guaranteed and viable curriculum. |  |  |  |  | 
+20XX Short Term Objectives |  |  |  |  | 
+Complete student set of equipment.  Create section for students with special needs. |  |  |  |  | 
+Long Term Objectives (estimated major costs expected over next 3 years) |  |  |  |  | 
+Long Term Objectives (estimated major costs expected over next 2 years) |  |  |  |  | 
+ | Please submit via email to xxxxxxx, Business Manager no later than Friday 18 September 20XX |  |  |  | 
+--- SHEET: Blank No Rev ---
+Budget Submission 20XX - [School name] |  |  |  | 
+Sub Program Name & Code: |  |  |  | 
+Sub Program Coordinator Name: |  |  |  | 
+ |  | Total Estimated Carried Forward: | 0 | 
+Instructions |  |  |  | 
+When preparing your budget request please ensure you use the attached General Ledger expenditure codes and descriptions. If an expense is not shown, record the description of the expense, and the code will be input by the Business Manager. |  |  |  | 
+Proposed Recurrent Expenditure |  |  |  | 
+GL Code | GL Code Description | Description (include specific details) | $ Request | Approved
+86101 | Non Curriculum Consumables (office/teacher requisites/reference materials) |  |  | 
+86104 | Curriculum Consumables (daily classroom stationery and materials) |  |  | 
+86105 | Computer Applications & Software <$5,000 |  |  | 
+86201 | Library Books |  |  | 
+86401 | Furniture & fittings <$5,000 |  |  | 
+86404 | Technology Equipment <$5,000 |  |  | 
+86407 | Plant & Equipment <$5,000 |  |  | 
+86803 | Affiliations/Subcriptions/Memberships |  |  | 
+86901 | Medical costs/First Aid Materials |  |  | 
+86930 | Light Refreshments |  |  | 
+89101 | Trading Operations (canteen supplies/uniform) |  |  | 
+89103 | Donations, Gifts & Awards |  |  | 
+89104 | Fundraising Expenses |  |  | 
+89204 | Service Provider |  |  | 
+89302 | Camps/Excursions/Activities |  |  | 
+Total Proposed Recurrent Expenditure |  |  | 0 | 0
+Proposed Professional Learning (7010) |  |  |  | 
+GL Code | GL Code Description | Description (include detailed information of PD and CRT replacement hours) | Request | Approved
+80071 | CRT Staff replacement costs |  |  | 
+86910 | Conferences/Courses/Seminars |  |  | 
+89205 | Payments to Staffing Agencies for CRT and ES staff |  |  | 
+Total Proposed PL Expenditure |  |  | 0 | 0
+Proposed Capital/Furniture Expenditure >$5000 (if applicable) |  |  |  | 
+GL Code | GL Code Description | Description (include specific detials of requested furniture and equipment) | Request | Approved
+26210 | Furniture and Fittings >$5,000 |  |  | 
+26215 | Plant and Equipment >$5,000 |  |  | 
+Total Proposed Capital Expenditure |  |  | 0 | 0
+Total Expenditure |  |  | 0 | 0
+Additional information for your budget request |  |  |  | 
+Any anticipated Camps/Excursions/Activities |  | Estimated Cost based on previous experience |  | 
+If yes: | Student Funded? |  |  | Yes / No
+ | CRTs required? |  |  | Yes / No
+ | Transport required? |  |  | Yes / No
+ | Other? |  |  | Yes / No
+Details related to above Camps/Excrusions/Activities |  |  |  | 
+Links to AIP/School Strategic Plan |  |  |  | 
+Enhance the college guaranteed and viable curriculum. |  |  |  | 
+20XX Short Term Objectives |  |  |  | 
+Complete student set of equipment.  Create section for students with special needs. |  |  |  | 
+Long Term Objectives (estimated major costs expected over next 3 years) |  |  |  | 
+Long Term Objectives (estimated major costs expected over next 2 years) |  |  |  | 
+ | Please submit via email to xxxxxxx, Business Manager no later than Friday 18 September 20XX |  |  | 
+--- SHEET: Example 1 - English ---
+Budget Submission 20XX - [School name] |  |  |  | 
+Sub Program Name & Code: |  | 4101 English |  | 
+Sub Program Coordinator Name: |  | Jane Smith |  | 
+ |  | Total Estimated Carried Forward: | 0 | 
+Instructions |  |  |  | 
+When preparing your budget request please ensure you use the attached General Ledger expenditure codes and descriptions. If an expense is not shown, record the description of the expense, and the code will be input by the Business Manager. |  |  |  | 
+Proposed Recurrent Expenditure |  |  |  | 
+GL Code | GL Code Description | Description (include specific details) | $ Request | Approved
+86101 | Non Curriculum Consumables (office/teacher requisites/reference materials) | Teacher reference materials - texts, laminating pouches, pens etc | 3000 | 2400
+86104 | Curriculum Consumables (daily classroom stationery and materials) | Student class materials | 2500 | 2500
+86105 | Computer Applications & Software < $5,000 |  |  | 
+86201 | Library Books |  |  | 
+86803 | Affiliations/Subcriptions/Memberships |  |  | 
+89302 | Camps/Excursions/Activities |  | 2000 | 2000
+Total Proposed Recurrent Expenditure |  |  | 7500 | 6900
+Proposed Professional Learning (7010) |  |  |  | 
+GL Code | GL Code Description | Description (include detailed information of PD and CRT replacement hours) | Request | Approved
+80071 | CRT Staff replacement costs | Replacement to attend 1 day PD | 475.5 | 476
+86910 | Conferences/Courses/Seminars | Literacy Learners online PD - 1 day | 250 | 250
+89205 | Payments to Staffing Agencies for CRT and ES staff |  |  | 
+Total Proposed PL Expenditure |  |  | 725.5 | 726
+Proposed Capital/Furniture Expenditure >$5000 (if applicable) |  |  |  | 
+GL Code | GL Code Description | Description (include specific details of requested furniture and equipment) | Request | Approved
+26210 | Furniture and Fittings >$5,000 | Mobile Primary Teaching Unit -  10 Large book stands at $770 each (Modern Teaching Aids, as per quote) | 7700 | 7700
+26215 | Plant and Equipment >$5,000 |  |  | 
+Total Proposed Capital Expenditure |  |  | 7700 | 7700
+Total Expenditure |  |  | 15925.5 | 15326
+Additional information for your budget request |  |  |  | 
+Any anticipated Camps/Excursions/Activities |  | Estimated Cost based on previous experience |  | 
+If yes: | Student Funded? |  |  | Yes / No
+ | CRTs required? |  |  | Yes / No
+ | Transport required? |  |  | Yes / No
+ | Other? |  |  | Yes / No
+Details related to above Camps/Excrusions/Activities |  |  |  | 
+Links to AIP/School Strategic Plan |  |  |  | 
+Enhance the college guaranteed and viable curriculum. |  |  |  | 
+20XX Short Term Objectives |  |  |  | 
+Long Term Objectives (estimated major costs expected over next 3 years) |  |  |  | 
+ | Please submit via email to xxxxxxx, Business Manager no later than Friday 18 September 20XX |  |  | 
+--- SHEET: Example 2 - ICT ---
+Budget Submission 20XX - [School name] |  |  |  | 
+Sub Program Name & Code: |  | 1301 Information and Communications Technology |  | 
+Sub Program Coordinator Name: |  | Mark White |  | 
+ |  | Total Estimated Carried Forward: | 0 | 
+Instructions |  |  |  | 
+When preparing your budget request please ensure you use the attached General Ledger expenditure codes and descriptions. If an expense is not shown, record the description of the expense, and the code will be input by the Business Manager. |  |  |  | 
+Proposed Recurrent Expenditure |  |  |  | 
+GL Code | GL Code Description | Description (include specific details) | $ Request | Approved
+86105 | Computer Applications & Software < $5,000 | Includes all school applications - Reading Eggs $2,000, Mathletics $3,500 | 5500 | 5500
+86403 | Leased Equipment | Photocopier Lease - Konica as per agreement                                   $450 p/m x 12 months | 5400 | 5400
+86404 | Technology Equipment <$5,000 | Computer leads/adaptors - $2,200                                                     Laptops 10 at $425 ($4,250) LWT                                              Ipads 10 at $448 ($4480) Harvey Norman | 10930 | 10930
+86407 | Plant & Equipment <$5,000 |  |  | 
+86803 | Affiliations/Subcriptions/Memberships |  |  | 
+89201 | Technical Support | 4 hours per week of additional ICT support to Computer Savy as per contract | 20000 | 20000
+Total Proposed Recurrent Expenditure |  |  | 41830 | 41830
+Proposed Professional Learning (7010) |  |  |  | 
+GL Code | GL Code Description | Description (include detailed information of PD and CRT replacement hours) | Request | Approved
+80071 | CRT Staff replacement costs |  |  | 
+86910 | Conferences/Courses/Seminars |  |  | 
+89205 | Payments to Staffing Agencies for CRT and ES staff |  |  | 
+Total Proposed PL Expenditure |  |  | 0 | 0
+Proposed Capital/Furniture Expenditure >$5000 (if applicable) |  |  |  | 
+GL Code | GL Code Description | Description (include specific detials of requested furniture and equipment) | Request | Approved
+26210 | Furniture and Fittings >$5,000 |  |  | 
+26215 | Plant and Equipment >$5,000 |  |  | 
+Total Proposed Capital Expenditure |  |  | 0 | 0
+Total Expenditure |  |  | 41830 | 41830
+Additional information for your budget request |  |  |  | 
+Any anticipated Camps/Excursions/Activities |  | Estimated Cost based on previous experience |  | 
+If yes: | Student Funded? |  |  | Yes / No
+ | CRTs required? |  |  | Yes / No
+ | Transport required? |  |  | Yes / No
+ | Other? |  |  | Yes / No
+Details related to above Camps/Excrusions/Activities |  |  |  | 
+Links to AIP/School Strategic Plan |  |  |  | 
+Enhance the college guaranteed and viable curriculum. |  |  |  | 
+20XX Short Term Objectives |  |  |  | 
+Long Term Objectives (estimated major costs expected over next 3 years) |  |  |  | 
+Rolling replacement of ICT devices across the school is required over the next 3 years.  Additional funds of $50,000 over the next 3 years will be required to replace equipment. |  |  |  | 
+ | Please submit via email to xxxxxxx, Business Manager no later than Friday 18 September 20XX |  |  |

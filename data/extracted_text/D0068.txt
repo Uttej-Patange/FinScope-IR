@@ -1,0 +1,566 @@
+--- SHEET: Mozart Reports ---
+0 | 5ce9c52d83dc499e9635391f7a18bfd5
+--- SHEET: Cover  ---
+ | Statistics
+ | Monthly authorised deposit-taking institution statistics
+ | 2026-10-31 00:00:00
+ | (released 30 November 2026)
+ | AUSTRALIAN PRUDENTIAL REGULATION AUTHORITY   |   APRA.GOV.AU
+--- SHEET: Notes  ---
+Notes | 
+© Australian Prudential Regulation Authority (APRA) 2024
+ 
+This work is licensed under the Creative Commons Attribution 3.0 Australia Licence (CCBY 3.0). | 
+This licence allows you to copy, distribute and adapt this work, provided you attribute the work and do not suggest that APRA endorses you or your work. To view a full copy of the terms of this licence, visit: | 
+http://creativecommons.org/licenses/by/3.0/au/ | 
+Disclaimer | 
+While APRA endeavours to ensure the quality of this publication, APRA does not accept any responsibility for the accuracy, completeness or currency of the material included in this publication, and will not be liable for any loss or damage arising out of any use of, or reliance on, this publication. | 
+Forthcoming issues | 
+This publication will be released on the APRA website by close of business on the last business day (within NSW) of every month, with the exception of the November period edition, which is released on the first business day of January. The data to be released will be for the previous calendar month. | 
+Notation | 
+Amounts are expressed in millions of Australian dollars. Both the Australian-dollar denominated transactions and the Australian-dollar equivalent of foreign-currency denominated transactions are included. | 
+"Blank" indicates that APRA did not collect this item. | 
+Explanatory notes | 
+A set of explanatory notes is provided at the end of the publication to assist the reader in understanding the source and definitions of the data. In particular, these notes help explain differences between the data presented and information publicly released by ADIs in their financial statements and profit announcements. | 
+Enquiries | 
+For more information about the statistics in this publication: | 
+DataAnalytics@apra.gov.au | 
+Manager, External Data Reporting | 
+Australian Prudential Regulation Authority | 
+GPO Box 9836 | 
+Sydney  NSW  2001 | 
+--- SHEET: Contents ---
+Contents |  | 
+Selected assets on Australian books of selected individual ADIs | Table 1 | 
+Loans and advances on Australian books of selected individual ADIs | Table 2 | 
+Selected liabilities on Australian books of selected individual ADIs | Table 3 | 
+Deposits on Australian books of selected individual ADIs | Table 4 | 
+Explanatory notes | Explanatory notes | 
+--- SHEET: Table 1 ---
+Table 1   Selected assets on Australian books of selected individual ADIs  ($ million) |  |  |  |  |  |  |  | 
+October 2026 | Cash and deposits with financial institutions | Trading securities | Investment securities | Net acceptances of customers | Total residents loans and finance leases | Total residents assets | Total securitised assets on balance sheet | 
+Agricultural Bank of China Limited | 220.6 | 0 | 5165.6 | 0 | 3801.7 | 9086.6 | 0 | 
+Alex Bank Pty Ltd | 21.6 | 0 | 10 | 0 | 114.2 | 150.1 | 0 | 
+AMP Bank Limited | 212.4 | 0 | 4427.4 | 0 | 23171.9 | 32472.3 | 12199.7 | 
+Arab Bank Australia Limited | 107.2 | 0 | 219.5 | 0 | 945.7 | 1418.9 | 123.4 | 
+Australia and New Zealand Banking Group Limited | 40082.5 | 24185.9 | 75714.2 | 158.7 | 541059.8 | 798649.6 | 90359.1 | 
+Australian Military Bank Ltd | 135 | 0 | 353.5 | 0 | 2093 | 2917.4 | 306.7 | 
+Australian Settlements Limited | 554.9 | 0 | 114.9 | 0 | 0 | 684.9 | 0 | 
+Avenue Bank Ltd | 8 | 0 | 104.9 | 0 | 0 | 114.4 | 0 | 
+B & E Ltd | 120.5 | 0 | 214.6 | 0 | 1883.4 | 2975.8 | 355.8 | 
+Bank Australia Limited | 383.9 | 0 | 3017.9 | 0 | 17836.8 | 25341.3 | 4208.2 | 
+Bank of America, National Association | 4769.5 | 1032.9 | 2246.6 | 0 | 35901 | 46173.1 | 0 | 
+Bank of Baroda | 4.5 | 0 | 129.9 | 0 | 1159 | 1298.1 | 0 | 
+Bank of China (Australia) Limited | 167.7 | 0 | 1055.1 | 0 | 9926.7 | 11669 | 362.9 | 
+Bank of China Limited | 475.5 | 4996.2 | 8985.7 | 0 | 26256 | 41018.4 | 0 | 
+Bank of Communications Co., Ltd. | 8.5 | 0 | 7551.2 | 0 | 5906.9 | 11843.8 | 0 | 
+Bank of Queensland Limited | 1306.7 | 536.5 | 15445.1 | 0 | 68762.6 | 107232.2 | 19186.3 | 
+Bank of Sydney Ltd | 113.5 | 0 | 540.4 | 0 | 3003.8 | 4395.9 | 639 | 
+Bank of Taiwan | 2.6 | 0 | 495 | 0 | 752.9 | 1254.9 | 0 | 
+Barclays Bank PLC | 2.5 | 0 | 0 | 0 | 1099.2 | 1113.8 | 0 | 
+Bendigo and Adelaide Bank Limited | 998.5 | 0 | 10303.5 | 0 | 85596.2 | 116054 | 13313.8 | 
+Beyond Bank Australia Limited | 427.1 | 0 | 1636.7 | 0 | 10652.9 | 16706.3 | 3777.7 | 
+BNK Banking Corporation Limited | 113.7 | 0 | 199.7 | 0 | 953.3 | 1300.8 | 71.8 | 
+BNP Paribas | 2423.2 | 72.9 | 8244.7 | 0 | 8783.8 | 25062.3 | 0 | 
+Canadian Imperial Bank of Commerce | 314.7 | 0 | 339.3 | 0 | 2970.2 | 3650.5 | 0 | 
+Central West Credit Union Limited | 54.5 | 0 | 93.3 | 0 | 166.6 | 317.1 | 0 | 
+China Construction Bank Corporation | 99.7 | 0 | 9094.7 | 0 | 8279.3 | 17343.5 | 0 | 
+China Everbright Bank Co., Ltd | 152.2 | 0 | 5476.4 | 0 | 3503.7 | 9017 | 0 | 
+China Merchants Bank Co., Ltd | 43.9 | 0 | 746.3 | 0 | 1726.7 | 2475.6 | 0 | 
+Citibank, N.A. | 3309.2 | 0 | 10639.5 | 0.1 | 7408 | 25213.8 | 0 | 
+Coastline Credit Union Limited | 37 | 0 | 132.5 | 0 | 797.1 | 975 | 0 | 
+Commonwealth Bank of Australia | 32476.4 | 22088.9 | 96194.6 | 0 | 957370.8 | 1271121.1 | 113508.6 | 
+Community First Credit Union Limited | 163.3 | 0 | 356.2 | 0 | 2130.6 | 3822.8 | 492.2 | 
+Cooperatieve Rabobank U.A. | 1314.2 | 0 | 1254.8 | 0 | 9882.7 | 26936.4 | 0 | 
+Credit Agricole Corporate and Investment Bank | 50.4 | 0 | 895.6 | 0 | 9043.1 | 10049.5 | 0 | 
+Credit Union Australia Ltd | 630.2 | 0 | 2791 | 0 | 19998.1 | 26509.7 | 4779 | 
+Credit Union SA Ltd | 84.8 | 0 | 247.7 | 0 | 1951.8 | 2586.4 | 273.4 | 
+Cuscal Limited | 2545 | 0 | 1791.9 | 0 | 0 | 4672.5 | 0 | 
+DBS Bank Ltd | 380.4 | 367.8 | 5221.7 | 0 | 14804.7 | 20781.9 | 0 | 
+Defence Bank Limited | 162.5 | 0 | 605.3 | 0 | 4233.4 | 5718.9 | 1282.6 | 
+Deutsche Bank Aktiengesellschaft | 1734 | 883.4 | 137.6 | 0 | 6376.7 | 21579.6 | 0 | 
+Dnister Ukrainian Credit Co-operative Limited | 12 | 0 | 44.5 | 0 | 243.5 | 312.7 | 0 | 
+E.SUN Commercial Bank, Ltd. | 2.5 | 0 | 980.6 | 0 | 4014 | 5012.4 | 0 | 
+First Commercial Bank | 50.1 | 0 | 519.4 | 0 | 2932.2 | 4152.4 | 0 | 
+First Option Bank Ltd | 28 | 0 | 39.1 | 0 | 267.1 | 336.4 | 0 | 
+Gateway Bank Ltd | 70.2 | 0 | 202.9 | 0 | 1634.2 | 2266 | 505 | 
+Goulburn Murray Credit Union Co-operative Limited | 25.2 | 0 | 175.6 | 0 | 474.4 | 686.5 | 0 | 
+Heartland Bank Australia Limited | 71.5 | 0 | 453.2 | 0 | 2764.1 | 3524.3 | 655.9 | 
+Heritage and People's Choice Limited | 335.3 | 0 | 3928.6 | 0 | 23224.3 | 30576.3 | 5096.1 | 
+Horizon Credit Union Ltd | 52.7 | 0 | 168.7 | 0 | 616.2 | 848.1 | 0 | 
+HSBC Bank Australia Limited | 5454.2 | 0 | 15165.8 | 12.5 | 35746.3 | 64327.8 | 8686.4 | 
+Hua Nan Commercial Bank, Ltd. | 7.6 | 0 | 655.4 | 0 | 1368.5 | 2045.4 | 0 | 
+Hume Bank Limited | 102.5 | 0 | 531 | 0 | 1941.2 | 2913.2 | 311 | 
+IMB Ltd | 97.4 | 0 | 1756.6 | 0 | 7699.3 | 11506.5 | 3009.7 | 
+Indue Ltd | 581.4 | 0 | 140.4 | 0 | 2.4 | 777.9 | 0 | 
+Industrial and Commercial Bank of China Limited | 1008.8 | 4206 | 2200.7 | 0 | 13361 | 19941.2 | 0 | 
+ING Bank (Australia) Limited | 5068.8 | 0 | 14036.6 | 0 | 90541 | 128864.1 | 19615.1 | 
+ING Bank N.V. | 38.7 | 0 | 682.1 | 0 | 0 | 25368.4 | 0 | 
+Intesa Sanpaolo SPA | 1.6 | 0 | 680.9 | 0 | 3073.7 | 3757 | 0 | 
+JPMorgan Chase Bank, National Association | 6364.6 | 0 | 1830.9 | 2.4 | 8812.9 | 25242.3 | 0 | 
+Judo Bank Pty Ltd | 500.4 | 0 | 2293.1 | 0 | 15057.4 | 21199.7 | 3331.3 | 
+KEB HANA Bank | 52.8 | 0 | 119.1 | 0 | 836.5 | 1010.8 | 0 | 
+Laboratories Credit Union Limited | 33.8 | 0 | 31.4 | 0 | 268.6 | 334.4 | 0 | 
+Land Bank of Taiwan Co., Ltd. | 15 | 0 | 201 | 0 | 472.1 | 689.1 | 0 | 
+Macarthur Credit Union Ltd | 43.9 | 0 | 66.6 | 0 | 305.2 | 428.9 | 0 | 
+Macquarie Bank Limited | 13413.1 | 22983.3 | 24486.5 | 0 | 222457.3 | 378430 | 96364.6 | 
+Maitland Mutual Limited | 56.6 | 0 | 165 | 0 | 1069 | 1523.2 | 202.5 | 
+Mega International Commercial Bank Co., Ltd. | 128.9 | 464.2 | 326.7 | 0 | 3587.4 | 4443.8 | 0 | 
+Members Banking Group Limited | 118.2 | 0 | 271.4 | 0 | 2482.4 | 3420.1 | 512.1 | 
+Mizuho Bank, Ltd. | 1549.6 | 0 | 1884.9 | 0 | 24934.2 | 28777.9 | 0 | 
+MOVEBANK LTD | 55.2 | 0 | 192.2 | 0 | 867 | 1243.8 | 120.9 | 
+MUFG Bank, Ltd. | 160.4 | 0 | 2214.4 | 139.7 | 30187.7 | 34310.7 | 0 | 
+MyState Bank Limited | 276 | 0 | 1414.5 | 0 | 11877.6 | 15596.6 | 2316.7 | 
+National Australia Bank Limited | 28189.4 | 41013.6 | 42604.6 | 0 | 695381.3 | 991930 | 139414.7 | 
+Newcastle Greater Mutual Group Ltd | 539 | 0 | 3836.9 | 0 | 20401.4 | 27924.5 | 3111.3 | 
+Nonghyup Bank | 33.6 | 0 | 66.5 | 0 | 451.1 | 535.6 | 0 | 
+Norfina Limited | 966.7 | 1520.6 | 7755 | 0 | 70884.3 | 91404.2 | 8710.1 | 
+Northern Inland Credit Union Limited | 19.1 | 0 | 71.3 | 0 | 389.7 | 487.6 | 0 | 
+Orange Credit Union Limited | 54.1 | 0 | 64.1 | 0 | 230.6 | 354.2 | 0 | 
+Oversea-Chinese Banking Corporation Limited | 4.3 | 0 | 4670 | 0 | 18585.8 | 23399.3 | 0 | 
+PayPal Australia Pty Limited | 1490.2 | 0 | 0 | 0 | 0 | 2025.6 | 0 | 
+Police & Nurses Limited | 135 | 0 | 1380.1 | 0 | 8432 | 12001.8 | 2233.9 | 
+Police Bank Ltd | 155.9 | 0 | 458.1 | 0 | 2722.9 | 3846.6 | 482.1 | 
+Police Credit Union Limited | 55 | 0 | 264.2 | 0 | 1363.1 | 1697.5 | 0 | 
+Police Financial Services Limited | 122.7 | 0 | 560.3 | 0 | 3220.2 | 4562.9 | 644.9 | 
+QPCU Limited | 58.4 | 0 | 144.2 | 0 | 958.7 | 1461.8 | 259.5 | 
+Queensland Country Bank Limited | 151.7 | 0 | 621.3 | 0 | 3613.1 | 4836.4 | 432.9 | 
+Rabobank Australia Limited | 2267.3 | 0 | 3790.3 | 0 | 23677.7 | 29756.2 | 2682.2 | 
+Regional Australia Bank Ltd | 240.1 | 0 | 774.8 | 0 | 4553.4 | 6351.5 | 636.8 | 
+Revolut Payments Australia Pty Ltd | 123.8 | 0 | 580.6 | 0 | 94.2 | 929.5 | 49.2 | 
+Royal Bank of Canada | 839.2 | 1768.1 | 3759.8 | 0 | 9756.3 | 21377.9 | 0 | 
+Shinhan Bank Co., Ltd | 125.3 | 0 | 43.6 | 0 | 841.3 | 1043.4 | 0 | 
+Societe Generale | 2.6 | 0 | 654.6 | 0 | 6472.9 | 6961.9 | 0 | 
+South West Slopes Credit Union Ltd | 68.5 | 0 | 58.7 | 0 | 201.7 | 332.5 | 0 | 
+Southern Cross Credit Union Ltd | 42.6 | 0 | 181.5 | 0 | 960.7 | 1192 | 0 | 
+Standard Chartered Bank | 980.2 | 0 | 2275.4 | 0 | 3054.4 | 6328.3 | 0 | 
+State Bank of India | 53.1 | 0 | 82.7 | 0 | 1934 | 2020.7 | 0 | 
+State Street Bank and Trust Company | 3105.2 | 0 | 3873.7 | 0 | 18.6 | 7159.2 | 0 | 
+Sumitomo Mitsui Banking Corporation | 828.1 | 0 | 8866.5 | 0 | 28748.8 | 39245.3 | 0 | 
+Taipei Fubon Commercial Bank Co., Ltd. | 34.4 | 0 | 0 | 0 | 359.3 | 399.2 | 0 | 
+Taishin International Bank Co., Ltd | 22.3 | 0 | 551.1 | 0 | 1761 | 2039.7 | 0 | 
+Taiwan Business Bank, Ltd | 107.3 | 0 | 169 | 0 | 2142.5 | 2427.2 | 0 | 
+Taiwan Cooperative Bank, Ltd | 9.4 | 0 | 237.7 | 0 | 1560.3 | 1786.9 | 0 | 
+Teachers Mutual Bank Limited | 324.6 | 0 | 2273.1 | 0 | 11804.6 | 16667.6 | 2044.6 | 
+The Bank of New York Mellon | 29.3 | 0 | 0 | 0 | 0 | 38.2 | 0 | 
+The Capricornian Ltd | 17 | 0 | 60.5 | 0 | 427.2 | 512.9 | 0 | 
+The Hongkong and Shanghai Banking Corporation Limited | 1685.7 | 0 | 7991.2 | 0.4 | 19590.2 | 44930 | 0 | 
+The Northern Trust Company | 1920.5 | 0 | 4805.3 | 0 | 482 | 3766.8 | 0 | 
+Tyro Payments Limited | 116.9 | 0 | 103.1 | 0 | 70.6 | 524.7 | 0 | 
+UBS AG | 2810.3 | 3712.6 | 0 | 0 | 7397.1 | 20635.4 | 0 | 
+Union Bank of India | 89.2 | 0 | 114.1 | 0 | 299.3 | 511.8 | 0 | 
+United Overseas Bank Limited | 77.1 | 0 | 10688.6 | 0 | 12879.9 | 23946.5 | 0 | 
+Unity Bank Limited | 316.8 | 0 | 635.4 | 0 | 3262.5 | 5043.2 | 779 | 
+Victoria Teachers Limited | 65 | 0 | 673.1 | 0 | 3467.5 | 4996 | 697.3 | 
+Warwick Credit Union Ltd | 126.9 | 0 | 0 | 0 | 511.5 | 645.5 | 0 | 
+WAW Credit Union Co-Operative Limited | 32.1 | 0 | 149.8 | 0 | 572.4 | 770.4 | 0 | 
+Westpac Banking Corporation | 26375.4 | 14162.7 | 108156.7 | 0 | 788941.6 | 1152789 | 160556.2 | 
+Wise Australia Pty Ltd | 1958.4 | 0 | 1058.6 | 0 | 0 | 3221.8 | 0 | 
+Woori Bank | 30.1 | 0 | 79.5 | 0 | 448.5 | 567.2 | 0 | 
+Total | 208789.3 | 143995.8 | 585239.9 | 313.8 | 4176349.4 | 6110959.8 | 728702.2 | 
+--- SHEET: Table 2  ---
+Table 2   Loans and finance leases on Australian books of selected individual ADIs  ($ million) |  |  |  |  |  |  |  |  |  |  | 
+October 2026 |  |  |  | Households |  |  |  | Community service organisations | Total residents loans and finance leases | Intra-group loans and finance leases | 
+ | Non-financial businesses | Financial institutions | General government | Housing: Owner-occupied | Housing: Investment | Credit cards | Other |  |  |  | 
+Agricultural Bank of China Limited | 2939.7 | 861.9 | 0 | 0 | 0 | 0 | 0 | 0 | 3801.7 | 0 | 
+Alex Bank Pty Ltd | 0 | 0 | 0 | 0 | 0 | 0 | 114.2 | 0 | 114.2 | 1.7 | 
+AMP Bank Limited | 671.7 | 498 | 0 | 13280.3 | 8315.2 | 0 | 406.8 | 0 | 23171.9 | 0 | 
+Arab Bank Australia Limited | 365.8 | 0 | 0 | 299 | 223.1 | 0 | 56.5 | 1.3 | 945.7 | 0 | 
+Australia and New Zealand Banking Group Limited | 165184.5 | 22340.5 | 565.5 | 220940.7 | 114447 | 4238.9 | 13027.4 | 315.4 | 541059.8 | 16575.8 | 
+Australian Military Bank Ltd | 0 | 0 | 0 | 1821.3 | 226.9 | 7.1 | 37.7 | 0 | 2093 | 0 | 
+Australian Settlements Limited | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 
+Avenue Bank Ltd | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+B & E Ltd | 32.6 | 0 | 0 | 1601.3 | 230.1 | 3.6 | 15.3 | 0.4 | 1883.4 | 355.8 | 
+Bank Australia Limited | 277.7 | 39.1 | 0 | 13835.1 | 3311.1 | 51.8 | 199.2 | 122.9 | 17836.8 | 0 | 
+Bank of America, National Association | 4237.1 | 31663.9 | 0 | 0 | 0 | 0 | 0 | 0 | 35901 | 0 | 
+Bank of Baroda | 1159 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1159 | 0 | 
+Bank of China (Australia) Limited | 2 | 320 | 0 | 7103.8 | 2499.4 | 1.6 | 0 | 0 | 9926.7 | 25.3 | 
+Bank of China Limited | 23758.4 | 2285.8 | 211.8 | 0 | 0 | 0 | 0 | 0 | 26256 | 2217.2 | 
+Bank of Communications Co., Ltd. | 5150 | 756.9 | 0 | 0 | 0 | 0 | 0 | 0 | 5906.9 | 0 | 
+Bank of Queensland Limited | 15840.1 | 1540.2 | 0 | 35318.8 | 15700.6 | 65.2 | 222.7 | 74.9 | 68762.6 | 8460.3 | 
+Bank of Sydney Ltd | 896 | 10.2 | 0 | 1457.8 | 538.4 | 0 | 56.2 | 45.3 | 3003.8 | 0 | 
+Bank of Taiwan | 648.1 | 104.8 | 0 | 0 | 0 | 0 | 0 | 0 | 752.9 | 0 | 
+Barclays Bank PLC | 1066.1 | 33.1 | 0 | 0 | 0 | 0 | 0 | 0 | 1099.2 | 0 | 
+Bendigo and Adelaide Bank Limited | 15922.8 | 2929.9 | 78.9 | 49314 | 14868.3 | 288.2 | 2184.1 | 10 | 85596.2 | 234.8 | 
+Beyond Bank Australia Limited | 447.4 | 13 | 0 | 7638 | 2147.1 | 22 | 379.4 | 6 | 10652.9 | 0 | 
+BNK Banking Corporation Limited | 218.2 | 79.4 | 0 | 436.8 | 218.7 | 0 | 0.1 | 0 | 953.3 |  | 
+BNP Paribas | 7483 | 1300.8 | 0 | 0 | 0 | 0 | 0 | 0 | 8783.8 | 5.1 | 
+Canadian Imperial Bank of Commerce | 2970.2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2970.2 | 0 | 
+Central West Credit Union Limited | 8.7 | 0 | 0 | 114.5 | 35.3 | 0 | 8 | 0 | 166.6 |  | 
+China Construction Bank Corporation | 7557.5 | 721.9 | 0 | 0 | 0 | 0 | 0 | 0 | 8279.3 | 0 | 
+China Everbright Bank Co., Ltd | 3184.1 | 319.6 | 0 | 0 | 0 | 0 | 0 | 0 | 3503.7 | 0 | 
+China Merchants Bank Co., Ltd | 1455.6 | 271.1 | 0 | 0 | 0 | 0 | 0 | 0 | 1726.7 | 30 | 
+Citibank, N.A. | 4019.4 | 3221.2 | 167.4 | 0 | 0 | 0 | 0 | 0 | 7408 | 1.3 | 
+Coastline Credit Union Limited | 104.2 | 0.6 | 0 | 534.3 | 135.8 | 2.1 | 20.1 | 0 | 797.1 |  | 
+Commonwealth Bank of Australia | 255170.4 | 28658.8 | 2469.4 | 421668.6 | 223594.8 | 8008.5 | 16380.5 | 1419.9 | 957370.8 | 54320.9 | 
+Community First Credit Union Limited | 24.3 | 0 | 0 | 1400.2 | 561 | 27 | 118.2 | 0 | 2130.6 |  | 
+Cooperatieve Rabobank U.A. | 9739.9 | 0 | 0 | 0 | 0 | 0 | 0 | 142.8 | 9882.7 | 0 | 
+Credit Agricole Corporate and Investment Bank | 8620 | 423 | 0 | 0 | 0 | 0 | 0 | 0 | 9043.1 | 0 | 
+Credit Union Australia Ltd | 226.6 | 0 | 0 | 16085.5 | 3229.1 | 36.2 | 420.7 | 0 | 19998.1 |  | 
+Credit Union SA Ltd | 131.9 | 0.1 | 0 | 1439.2 | 357.6 | 7.4 | 15.5 | 0 | 1951.8 |  | 
+Cuscal Limited | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 
+DBS Bank Ltd | 11830.6 | 2974.1 | 0 | 0 | 0 | 0 | 0 | 0 | 14804.7 | 0 | 
+Defence Bank Limited | 0.1 | 0 | 0 | 3454.8 | 557.7 | 12.1 | 208.6 | 0.1 | 4233.4 | 0 | 
+Deutsche Bank Aktiengesellschaft | 4516.5 | 1860.2 | 0 | 0 | 0 | 0 | 0 | 0 | 6376.7 | 10070 | 
+Dnister Ukrainian Credit Co-operative Limited | 20 | 0 | 0 | 158.8 | 62.4 | 0 | 2.3 | 0 | 243.5 |  | 
+E.SUN Commercial Bank, Ltd. | 3943 | 71.1 | 0 | 0 | 0 | 0 | 0 | 0 | 4014 | 0 | 
+First Commercial Bank | 2716.2 | 216 | 0 | 0 | 0 | 0 | 0 | 0 | 2932.2 | 0 | 
+First Option Bank Ltd | 0.6 | 0 | 0 | 194.5 | 62.9 | 1.4 | 7.7 | 0 | 267.1 |  | 
+Gateway Bank Ltd | 13.3 | 26.3 | 0 | 1025.5 | 167.4 | 0 | 401.6 | 0 | 1634.2 | 0 | 
+Goulburn Murray Credit Union Co-operative Limited | 34.3 | 0.2 | 0 | 359.2 | 75.1 | 0 | 5.5 | 0 | 474.4 |  | 
+Heartland Bank Australia Limited | 234.9 | 0 | 0 | 289.5 | 12.3 | 0 | 2227.5 | 0 | 2764.1 |  | 
+Heritage and People's Choice Limited | 182.3 | 26.5 | 0 | 18642.3 | 3940.3 | 80.3 | 352.5 | 0.1 | 23224.3 | 0 | 
+Horizon Credit Union Ltd | 32.2 | 0 | 0 | 448.4 | 120.2 | 1.8 | 13.4 | 0.2 | 616.2 |  | 
+HSBC Bank Australia Limited | 3391.4 | 24.7 | 0 | 21938.5 | 9327.6 | 383.2 | 680.8 | 0 | 35746.3 | 0 | 
+Hua Nan Commercial Bank, Ltd. | 1304.4 | 64.1 | 0 | 0 | 0 | 0 | 0 | 0 | 1368.5 | 0 | 
+Hume Bank Limited | 115.2 | 7.6 | 0 | 1439.6 | 358.8 | 6.1 | 13.8 | 0 | 1941.2 | 0 | 
+IMB Ltd | 452.2 | 19.4 | 0 | 5293.8 | 1543.9 | 0 | 389.7 | 0.3 | 7699.3 | 1.5 | 
+Indue Ltd | 1 | 0.1 | 0.8 | 0 | 0 | 0 | 0 | 0.5 | 2.4 |  | 
+Industrial and Commercial Bank of China Limited | 12300.9 | 1060.1 | 0 | 0 | 0 | 0 | 0 | 0 | 13361 | 0 | 
+ING Bank (Australia) Limited | 12582 | 1936.3 | 0 | 56103.3 | 19269.2 | 179.9 | 470.2 | 0 | 90541 | 7528.8 | 
+ING Bank N.V. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 24017.1 | 
+Intesa Sanpaolo SPA | 2741.3 | 332.4 | 0 | 0 | 0 | 0 | 0 | 0 | 3073.7 | 0.8 | 
+JPMorgan Chase Bank, National Association | 1871.8 | 6941.1 | 0 | 0 | 0 | 0 | 0 | 0 | 8812.9 | 51 | 
+Judo Bank Pty Ltd | 13288.5 | 526.7 | 0 | 901 | 341.2 | 0 | 0 | 0 | 15057.4 | 0 | 
+KEB HANA Bank | 831.4 | 0 | 0 | 3.4 | 1.4 | 0 | 0.4 | 0 | 836.5 | 0 | 
+Laboratories Credit Union Limited | 1 | 0 | 0 | 209.4 | 56.5 | 0 | 1.7 | 0 | 268.6 |  | 
+Land Bank of Taiwan Co., Ltd. | 472.1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 472.1 | 0 | 
+Macarthur Credit Union Ltd | 23.7 | 0 | 0 | 219.4 | 54.4 | 0 | 7.6 | 0 | 305.2 |  | 
+Macquarie Bank Limited | 23302.4 | 1779.6 | 0 | 118959 | 73833 | 313.9 | 4243.7 | 25.7 | 222457.3 | 5452.2 | 
+Maitland Mutual Limited | 138.6 | 0 | 0 | 699.1 | 221.1 | 1.5 | 7.3 | 1.4 | 1069 | 0 | 
+Mega International Commercial Bank Co., Ltd. | 3373.7 | 205.3 | 0 | 3.5 | 4.8 | 0 | 0.2 | 0 | 3587.4 | 0 | 
+Members Banking Group Limited | 0.9 | 0 | 0 | 1865.3 | 517.6 | 0 | 98.6 | 0 | 2482.4 | 0 | 
+Mizuho Bank, Ltd. | 18456.3 | 6477.9 | 0 | 0 | 0 | 0 | 0 | 0 | 24934.2 | 0 | 
+MOVEBANK LTD | 0.6 | 0 | 0 | 654 | 192.7 | 0.9 | 18.7 | 0 | 867 |  | 
+MUFG Bank, Ltd. | 21173.9 | 8978.8 | 35 | 0 | 0 | 0 | 0 | 0 | 30187.7 | 0.2 | 
+MyState Bank Limited | 533.2 | 6.4 | 0 | 9154.2 | 2104.2 | 2.2 | 76.7 | 0.6 | 11877.6 | 0 | 
+National Australia Bank Limited | 281948.7 | 39499.4 | 1120.2 | 236022.1 | 115317.2 | 7398.7 | 12040.3 | 2034.8 | 695381.3 | 37492.7 | 
+Newcastle Greater Mutual Group Ltd | 131.2 | 0 | 0 | 15420.7 | 4499.4 | 46.9 | 302.4 | 0.7 | 20401.4 | 0 | 
+Nonghyup Bank | 357.1 | 94 | 0 | 0 | 0 | 0 | 0 | 0 | 451.1 | 0 | 
+Norfina Limited | 12770.6 | 126 | 0 | 38734.4 | 16711.2 | 0 | 2541 | 1.1 | 70884.3 | 135.7 | 
+Northern Inland Credit Union Limited | 8.4 | 0 | 0 | 280.1 | 85 | 1.2 | 14.9 | 0 | 389.7 |  | 
+Orange Credit Union Limited | 3.7 | 0 | 0 | 148.6 | 71 | 0 | 6.7 | 0.6 | 230.6 |  | 
+Oversea-Chinese Banking Corporation Limited | 18585.8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 18585.8 | 0 | 
+PayPal Australia Pty Limited | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |  | 
+Police & Nurses Limited | 441.6 | 29.8 | 0 | 6440.2 | 1444.4 | 30.4 | 44.7 | 0.8 | 8432 | 20.4 | 
+Police Bank Ltd | 1.3 | 0 | 0 | 2089.3 | 541.2 | 12.6 | 78.6 | 0 | 2722.9 | 0 | 
+Police Credit Union Limited | 198.4 | 0 | 0 | 699 | 348.6 | 3.7 | 113.3 | 0 | 1363.1 |  | 
+Police Financial Services Limited | 0 | 0.8 | 0 | 2713.7 | 479.1 | 14.9 | 11.8 | 0 | 3220.2 | 0 | 
+QPCU Limited | 1.7 | 0 | 0 | 731.2 | 187.8 | 6.7 | 31.3 | 0 | 958.7 | 0 | 
+Queensland Country Bank Limited | 187.5 | 0.2 | 0 | 2457.1 | 831.5 | 11.6 | 125 | 0.2 | 3613.1 | 0 | 
+Rabobank Australia Limited | 23451 | 19.8 | 0.2 | 48.1 | 155.4 | 0 | 3.1 | 0.1 | 23677.7 | 0 | 
+Regional Australia Bank Ltd | 388 | 55.3 | 0 | 3156.5 | 847.3 | 11.6 | 94.7 | 0 | 4553.4 | 0 | 
+Revolut Payments Australia Pty Ltd | 0.1 | 0 | 0 | 0 | 0 | 11.4 | 82.7 | 0 | 94.2 | 0 | 
+Royal Bank of Canada | 2168.9 | 7587.4 | 0 | 0 | 0 | 0 | 0 | 0 | 9756.3 | 6 | 
+Shinhan Bank Co., Ltd | 503.7 | 337.6 | 0 | 0 | 0 | 0 | 0 | 0 | 841.3 | 0 | 
+Societe Generale | 6116.2 | 296.7 | 60 | 0 | 0 | 0 | 0 | 0 | 6472.9 | 0 | 
+South West Slopes Credit Union Ltd | 4.1 | 0 | 0 | 139.4 | 25.5 | 0.7 | 32.1 | 0 | 201.7 |  | 
+Southern Cross Credit Union Ltd | 51.7 | 0 | 0 | 635.6 | 238.4 | 0 | 35 | 0 | 960.7 |  | 
+Standard Chartered Bank | 1813.6 | 1240.9 | 0 | 0 | 0 | 0 | 0 | 0 | 3054.4 | 0 | 
+State Bank of India | 1608.9 | 325 | 0 | 0 | 0 | 0 | 0.1 | 0 | 1934 | 0 | 
+State Street Bank and Trust Company | 0 | 18.6 | 0 | 0 | 0 | 0 | 0 | 0 | 18.6 | 0 | 
+Sumitomo Mitsui Banking Corporation | 20725.7 | 8023.1 | 0 | 0 | 0 | 0 | 0 | 0 | 28748.8 | 123.8 | 
+Taipei Fubon Commercial Bank Co., Ltd. | 236.8 | 122.5 | 0 | 0 | 0 | 0 | 0 | 0 | 359.3 | 0 | 
+Taishin International Bank Co., Ltd | 1524.3 | 236.7 | 0 | 0 | 0 | 0 | 0 | 0 | 1761 | 0 | 
+Taiwan Business Bank, Ltd | 1965.9 | 140.1 | 0 | 0 | 13.1 | 0 | 23.4 | 0 | 2142.5 | 0 | 
+Taiwan Cooperative Bank, Ltd | 1434 | 126.2 | 0 | 0 | 0 | 0 | 0 | 0 | 1560.3 | 0 | 
+Teachers Mutual Bank Limited | 34.3 | 0 | 0 | 9814.3 | 1702.1 | 58.7 | 195.1 | 0 | 11804.6 | 0 | 
+The Bank of New York Mellon | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+The Capricornian Ltd | 18.3 | 0 | 0 | 340.1 | 63.8 | 0 | 5.1 | 0 | 427.2 |  | 
+The Hongkong and Shanghai Banking Corporation Limited | 17908.2 | 1479.4 | 200.2 | 0 | 0 | 0 | 0 | 2.4 | 19590.2 | 10179.3 | 
+The Northern Trust Company | 0 | 8.8 | 473.2 | 0 | 0 | 0 | 0 | 0 | 482 | 0 | 
+Tyro Payments Limited | 70.6 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 70.6 | 0 | 
+UBS AG | 2250 | 4483.7 | 0 | 39.5 | 131.2 | 0 | 492.7 | 0 | 7397.1 | 200 | 
+Union Bank of India | 290.2 | 0 | 0 | 0 | 0 | 0 | 9.1 | 0 | 299.3 | 0 | 
+United Overseas Bank Limited | 12078.5 | 801.5 | 0 | 0 | 0 | 0 | 0 | 0 | 12879.9 | 159.2 | 
+Unity Bank Limited | 585.1 | 4.9 | 0 | 2258.5 | 353.7 | 11 | 49 | 0.3 | 3262.5 | 0 | 
+Victoria Teachers Limited | 0.7 | 0.8 | 0 | 2918 | 511.5 | 15 | 21.5 | 0.1 | 3467.5 | 7.5 | 
+Warwick Credit Union Ltd | 88.5 | 0.2 | 0 | 306.8 | 82.7 | 0 | 33.2 | 0.2 | 511.5 |  | 
+WAW Credit Union Co-Operative Limited | 73.1 | 2.3 | 0.8 | 395.1 | 98 | 0 | 3.1 | 0 | 572.4 |  | 
+Westpac Banking Corporation | 221734.4 | 40804.2 | 722 | 336809.7 | 170959.4 | 5771.2 | 11710.6 | 429.9 | 788941.6 | 46380.4 | 
+Wise Australia Pty Ltd | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 
+Woori Bank | 448.5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 448.5 | 0 | 
+Total | 1311603.1 | 237794.7 | 6105.4 | 1698903.8 | 819162.7 | 27149.3 | 70991.4 | 4639 | 4176349.4 | 224054.9 | 
+--- SHEET: Table 3 ---
+Table 3    Selected liabilities on Australian books of selected individual ADIs  ($ million) |  |  |  |  |  |  |  | 
+October 2026 | Acceptances | Total residents deposits | Intra-group deposits | Negotiable Certificates of Deposit | Total short-term borrowings | Total long-term borrowings |  | 
+Agricultural Bank of China Limited | 0 | 0.1 | 0 | 2996 | 5903.2 | 2930 |  | 
+Alex Bank Pty Ltd | 0 | 112.6 | 0 | 0 | 0 | 0 |  | 
+AMP Bank Limited | 0 | 9954.8 | 7375.9 | 434.1 | 410 | 1047.6 |  | 
+Arab Bank Australia Limited | 0 | 1080.8 | 0 | 0 | 0 | 0 |  | 
+Australia and New Zealand Banking Group Limited | 159 | 442797 | 790.6 | 29390.6 | 74513.5 | 116234.7 |  | 
+Australian Military Bank Ltd | 0 | 1963.8 | 0 | 217.4 | 216.2 | 270 |  | 
+Australian Settlements Limited | 0 | 588.1 |  |  | 0 | 0 |  | 
+Avenue Bank Ltd | 0 | 85.8 | 0 | 0 | 0 | 0 |  | 
+B & E Ltd | 0 | 1824.6 | 0 | 252.4 | 252.4 | 10 |  | 
+Bank Australia Limited | 0 | 17067 | 0 | 897.3 | 889.6 | 1299.7 |  | 
+Bank of America, National Association | 0 | 6216.3 | 1368 | 0 | 3.7 | 998.1 |  | 
+Bank of Baroda | 0 | 59.3 | 0 | 0 | 250 | 300 |  | 
+Bank of China (Australia) Limited | 0 | 6471.7 | 1.2 | 751 | 0 | 749.6 |  | 
+Bank of China Limited | 0 | 14143.7 | 25.5 | 3429.2 | 10467.4 | 6710.2 |  | 
+Bank of Communications Co., Ltd. | 0 | 291 | 0 | 0 | 11743.4 | 5106.9 |  | 
+Bank of Queensland Limited | 0 | 67106.3 | 238 | 4257.3 | 4582.5 | 8663.8 |  | 
+Bank of Sydney Ltd | 0 | 3164 | 0 | 0 | 0 | 0 |  | 
+Bank of Taiwan | 0 | 22.2 | 0 | 39 | 396.3 | 0 |  | 
+Barclays Bank PLC | 0 | 100 | 0 | 0 | 0 | 0 |  | 
+Bendigo and Adelaide Bank Limited | 0 | 77287.5 | 245.1 | 8006.7 | 8466.7 | 7676.6 |  | 
+Beyond Bank Australia Limited | 0 | 9274.6 | 0 | 321.8 | 993.2 | 1525.3 |  | 
+BNK Banking Corporation Limited | 0 | 1017.7 |  |  | 49.1 | 15.3 |  | 
+BNP Paribas | 0 | 23999.1 | 32.4 | 1724.3 | 2009.1 | 0 |  | 
+Canadian Imperial Bank of Commerce | 0 | 58.9 | 0 | 2561 | 2561 | 6500 |  | 
+Central West Credit Union Limited | 0 | 283.7 |  |  | 0.1 | 0 |  | 
+China Construction Bank Corporation | 0 | 1952.8 | 0 | 0 | 13794.3 | 2895.7 |  | 
+China Everbright Bank Co., Ltd | 0 | 170.7 | 0 | 407.4 | 4967.8 | 1823.7 |  | 
+China Merchants Bank Co., Ltd | 0 | 476.6 | 0 | 0 | 1724.4 | 982.7 |  | 
+Citibank, N.A. | 0.1 | 18224.5 | 2324.5 | 0 | 0.1 | 0 |  | 
+Coastline Credit Union Limited | 0 | 876.8 |  |  | 0 | 0 |  | 
+Commonwealth Bank of Australia | 0 | 860051.8 | 2740.7 | 21393.1 | 60656.2 | 142715.4 |  | 
+Community First Credit Union Limited | 0 | 2306.2 |  |  | 100.8 | 50.2 |  | 
+Cooperatieve Rabobank U.A. | 0 | 825.8 | 218.5 | 5568.3 | 10877.8 | 13327.6 |  | 
+Credit Agricole Corporate and Investment Bank | 0 | 63.7 | 0 | 2768.6 | 2768.6 | 0 |  | 
+Credit Union Australia Ltd | 0 | 17541.5 |  |  | 622.4 | 1550 |  | 
+Credit Union SA Ltd | 0 | 1986.2 |  |  | 128.7 | 17.5 |  | 
+Cuscal Limited | 0 | 4057 |  |  | 0 | 0 |  | 
+DBS Bank Ltd | 0 | 1471 | 0 | 2962.5 | 3555.1 | 8870.4 |  | 
+Defence Bank Limited | 0 | 3781.2 | 0 | 233 | 233 | 50 |  | 
+Deutsche Bank Aktiengesellschaft | 0 | 561.7 | 946.7 | 0 | 0 | 0 |  | 
+Dnister Ukrainian Credit Co-operative Limited | 0 | 280.9 |  |  | 0 | 0 |  | 
+E.SUN Commercial Bank, Ltd. | 0 | 172.3 | 0 | 137 | 1288 | 28.2 |  | 
+First Commercial Bank | 0 | 393.6 | 0 | 622.7 | 1975.2 | 0 |  | 
+First Option Bank Ltd | 0 | 301.6 |  |  | 9.5 | 0 |  | 
+Gateway Bank Ltd | 0 | 1389.8 | 0 | 209.5 | 207.6 | 0 |  | 
+Goulburn Murray Credit Union Co-operative Limited | 0 | 613.3 |  |  | 0 | 0 |  | 
+Heartland Bank Australia Limited | 0 | 2374.8 |  |  | 86.9 | 50 |  | 
+Heritage and People's Choice Limited | 0 | 22039.2 | 0.8 | 538.1 | 533.4 | 1298.5 |  | 
+Horizon Credit Union Ltd | 0 | 768.9 |  |  | 0 | 0 |  | 
+HSBC Bank Australia Limited | 12.5 | 33073.6 | 314.5 | 0 | 0 | 0 |  | 
+Hua Nan Commercial Bank, Ltd. | 0 | 2.7 | 0 | 83.4 | 190.6 | 0 |  | 
+Hume Bank Limited | 0 | 2354.9 | 0 | 37.9 | 37.9 | 15 |  | 
+IMB Ltd | 0 | 7445.3 | 6.7 | 126 | 124 | 100 |  | 
+Indue Ltd | 0 | 697.4 |  |  | 0 | 0 |  | 
+Industrial and Commercial Bank of China Limited | 0 | 4119.2 | 0 | 1122.1 | 9974 | 3704.4 |  | 
+ING Bank (Australia) Limited | 0 | 63821.5 | 24650.5 | 218.2 | 218.2 | 11119.4 |  | 
+ING Bank N.V. | 0 | 0 | 716.8 | 1342.1 | 1342.2 | 0 |  | 
+Intesa Sanpaolo SPA | 0 | 0 | 0 | 317.2 | 317.2 | 0 |  | 
+JPMorgan Chase Bank, National Association | 2.4 | 17570.6 | 1588.7 | 0 | 0 | 0 |  | 
+Judo Bank Pty Ltd | 0 | 12641.4 | 0 | 437.2 | 437.2 | 2142.4 |  | 
+KEB HANA Bank | 0 | 94.6 | 0 | 801 | 486 | 423.1 |  | 
+Laboratories Credit Union Limited | 0 | 308.3 |  |  | 0 | 0 |  | 
+Land Bank of Taiwan Co., Ltd. | 0 | 3.8 | 0 | 0 | 393 | 0 |  | 
+Macarthur Credit Union Ltd | 0 | 389.2 |  |  | 0 | 0.1 |  | 
+Macquarie Bank Limited | 0 | 245583.5 | 5931.8 | 3457 | 40750.5 | 49242.6 |  | 
+Maitland Mutual Limited | 0 | 1091.9 | 0 | 71.3 | 70.8 | 67 |  | 
+Mega International Commercial Bank Co., Ltd. | 0 | 340.1 | 0 | 347.4 | 2370.3 | 0 |  | 
+Members Banking Group Limited | 0 | 2236.8 | 0 | 259.7 | 259.3 | 150 |  | 
+Mizuho Bank, Ltd. | 0 | 7931.4 | 0 | 9303.7 | 10300.4 | 4800 |  | 
+MOVEBANK LTD | 0 | 1028.9 |  |  | 0.1 | 0 |  | 
+MUFG Bank, Ltd. | 139.7 | 15905.4 | 50 | 9028.1 | 10050.5 | 4699.7 |  | 
+MyState Bank Limited | 0 | 10668.2 | 0 | 899.6 | 934.7 | 633.8 |  | 
+National Australia Bank Limited | 0 | 603718.1 | 6794.6 | 27067.6 | 54090.2 | 145754.6 |  | 
+Newcastle Greater Mutual Group Ltd | 0 | 20150.6 | 2.7 | 479.6 | 473.6 | 1706.8 |  | 
+Nonghyup Bank | 0 | 72 | 0 | 209.1 | 140.4 | 170 |  | 
+Norfina Limited | 0 | 53321.5 | 13.6 | 5792.5 | 7060.2 | 13465.5 |  | 
+Northern Inland Credit Union Limited | 0 | 435.1 |  |  | 0.1 | 0 |  | 
+Orange Credit Union Limited | 0 | 318.3 |  |  | 0 | 0.1 |  | 
+Oversea-Chinese Banking Corporation Limited | 0 | 1162.1 | 0 | 5833.4 | 7923.6 | 5997.7 |  | 
+PayPal Australia Pty Limited | 0 | 767.1 |  |  | 0 | 0 |  | 
+Police & Nurses Limited | 0 | 8195.6 | 0 | 343.6 | 338.7 | 301.3 |  | 
+Police Bank Ltd | 0 | 2549.8 | 0 | 169.8 | 168.1 | 365 |  | 
+Police Credit Union Limited | 0 | 1530.4 |  |  | 0.4 | 0 |  | 
+Police Financial Services Limited | 0 | 3391 | 0 | 0 | 0 | 185.4 |  | 
+QPCU Limited | 0 | 898.9 | 0 | 76.4 | 76.4 | 103.5 |  | 
+Queensland Country Bank Limited | 0 | 3982 | 0 | 83.5 | 83.5 | 0 |  | 
+Rabobank Australia Limited | 0 | 19553.3 | 6027.7 | 506.5 | 506.3 | 0 |  | 
+Regional Australia Bank Ltd | 0 | 5099 | 0 | 120.7 | 120.7 | 0 |  | 
+Revolut Payments Australia Pty Ltd | 0 | 707.6 | 0 | 0 | 0 | 0 |  | 
+Royal Bank of Canada | 0 | 3917.1 | 0 | 3478.8 | 3391.1 | 7023 |  | 
+Shinhan Bank Co., Ltd | 0 | 21 | 0 | 552.4 | 147.2 | 425 |  | 
+Societe Generale | 0 | 0 | 0 | 0 | 0 | 450 |  | 
+South West Slopes Credit Union Ltd | 0 | 293.7 |  |  | 0 | 0.1 |  | 
+Southern Cross Credit Union Ltd | 0 | 1097.6 |  |  | 0 | 0 |  | 
+Standard Chartered Bank | 0 | 1308.9 | 0 | 2665.4 | 3976.2 | 900 |  | 
+State Bank of India | 0 | 463.2 | 0 | 22.9 | 599.7 | 400 |  | 
+State Street Bank and Trust Company | 0 | 9203.3 | 489.6 | 0 | 17.8 | 0 |  | 
+Sumitomo Mitsui Banking Corporation | 0 | 14160 | 61 | 3555.5 | 6056.5 | 6241.7 |  | 
+Taipei Fubon Commercial Bank Co., Ltd. | 0 | 0 | 0 | 0 | 0 | 0 |  | 
+Taishin International Bank Co., Ltd | 0 | 228.1 | 0 | 29.5 | 292.6 | 0 |  | 
+Taiwan Business Bank, Ltd | 0 | 42.2 | 0 | 201.7 | 201.7 | 0 |  | 
+Taiwan Cooperative Bank, Ltd | 0 | 227.6 | 0 | 326.6 | 573.2 | 0 |  | 
+Teachers Mutual Bank Limited | 0 | 11728.2 | 0 | 599.1 | 592.9 | 974.5 |  | 
+The Bank of New York Mellon | 0 | 0.4 | 1.4 | 0 | 0 | 0 |  | 
+The Capricornian Ltd | 0 | 473.8 |  |  | 0.1 | 0 |  | 
+The Hongkong and Shanghai Banking Corporation Limited | 0.4 | 34.6 | 0 | 1136.5 | 1136.5 | 3148.9 |  | 
+The Northern Trust Company | 0 | 13270.5 | 0 | 0 | 0 | 0 |  | 
+Tyro Payments Limited | 0 | 146.1 | 0 | 0 | 0 | 0 |  | 
+UBS AG | 0 | 5617.9 | 5039.8 | 0 | 2220.2 | 5561.7 |  | 
+Union Bank of India | 0 | 40.1 | 0 | 0 | 115.2 | 125 |  | 
+United Overseas Bank Limited | 0 | 2691.4 | 0.9 | 8497 | 9634.7 | 7221.7 |  | 
+Unity Bank Limited | 0 | 3461.5 | 140.6 | 214.7 | 214.7 | 100 |  | 
+Victoria Teachers Limited | 0 | 3684.1 | 0 | 247.7 | 247.7 | 0 |  | 
+Warwick Credit Union Ltd | 0 | 593.8 |  |  | 0 | 0.1 |  | 
+WAW Credit Union Co-Operative Limited | 0 | 710.2 |  |  | 0 | 0 |  | 
+Westpac Banking Corporation | 0 | 671378.4 | 4569.6 | 31644.2 | 71881.8 | 138053.9 |  | 
+Wise Australia Pty Ltd | 0 | 2733.3 | 0 | 0 | 0 | 0 |  | 
+Woori Bank | 0 | 10.6 | 0 | 350 | 0 | 580.5 |  | 
+Total | 314 | 3528351 | 72708.6 | 212174.5 | 477775.7 | 750051.3 |  | 
+--- SHEET: Table 4 ---
+Table 4   Deposits on Australian books of selected individual ADIs ($ million) |  |  |  |  |  | 
+October 2026 | Non-financial businesses | Financial institutions | General government | Households | Community service organisations | Total residents deposits
+Agricultural Bank of China Limited | 0.1 | 0 | 0 | 0 | 0 | 0.1
+Alex Bank Pty Ltd | 0 | 17.1 | 5 | 90.4 | 0 | 112.6
+AMP Bank Limited | 814.3 | 659.7 | 246.8 | 7953.5 | 280.5 | 9954.8
+Arab Bank Australia Limited | 303.5 | 270.9 | 12.5 | 487.1 | 6.8 | 1080.8
+Australia and New Zealand Banking Group Limited | 142266.7 | 85374.4 | 7328.8 | 203070.3 | 4756.8 | 442797
+Australian Military Bank Ltd | 79.8 | 332.5 | 161.7 | 1266.8 | 123 | 1963.8
+Australian Settlements Limited | 223 | 365.1 | 0 | 0 | 0 | 588.1
+Avenue Bank Ltd | 85.8 | 0 | 0 | 0 | 0 | 85.8
+B & E Ltd | 151.7 | 127.9 | 125 | 1382.1 | 37.9 | 1824.6
+Bank Australia Limited | 1250.5 | 675.5 | 341.3 | 14548.2 | 251.4 | 17067
+Bank of America, National Association | 5146.9 | 1068.3 | 0 | 0 | 1.1 | 6216.3
+Bank of Baroda | 3.6 | 53.6 | 0 | 2.1 | 0 | 59.3
+Bank of China (Australia) Limited | 15 | 24.7 | 0 | 6432 | 0 | 6471.7
+Bank of China Limited | 12427.1 | 1079.7 | 631.9 | 0 | 5 | 14143.7
+Bank of Communications Co., Ltd. | 290.8 | 0.2 | 0 | 0 | 0 | 291
+Bank of Queensland Limited | 9885.6 | 21443.9 | 2830.5 | 31960.6 | 985.5 | 67106.3
+Bank of Sydney Ltd | 779.5 | 515.9 | 35.2 | 1671.3 | 162 | 3164
+Bank of Taiwan | 22.2 | 0 | 0 | 0 | 0 | 22.2
+Barclays Bank PLC | 100 | 0 | 0 | 0 | 0 | 100
+Bendigo and Adelaide Bank Limited | 16607.8 | 6481.3 | 1998.7 | 51817.1 | 382.6 | 77287.5
+Beyond Bank Australia Limited | 968 | 201.6 | 151 | 7458.5 | 495.5 | 9274.6
+BNK Banking Corporation Limited | 467.2 | 13.5 | 0 | 536.2 | 0.7 | 1017.7
+BNP Paribas | 6497.7 | 17298.8 | 156.4 | 0 | 46.1 | 23999.1
+Canadian Imperial Bank of Commerce | 0 | 35.5 | 23.4 | 0 | 0 | 58.9
+Central West Credit Union Limited | 26.9 | 0 | 0 | 245.3 | 11.5 | 283.7
+China Construction Bank Corporation | 1923.6 | 3.6 | 22.8 | 2.7 | 0 | 1952.8
+China Everbright Bank Co., Ltd | 170.7 | 0 | 0 | 0 | 0 | 170.7
+China Merchants Bank Co., Ltd | 450.6 | 0 | 0 | 26 | 0 | 476.6
+Citibank, N.A. | 7693.8 | 10500.8 | 23.8 | 0 | 6.1 | 18224.5
+Coastline Credit Union Limited | 2.5 | 95 | 30.8 | 727.2 | 21.2 | 876.8
+Commonwealth Bank of Australia | 202014.4 | 139918.3 | 31248.5 | 478824.1 | 8046.5 | 860051.8
+Community First Credit Union Limited | 165.7 | 118.6 | 3 | 2004.1 | 14.9 | 2306.2
+Cooperatieve Rabobank U.A. | 15.3 | 810.4 | 0 | 0 | 0 | 825.8
+Credit Agricole Corporate and Investment Bank | 63.7 | 0 | 0 | 0 | 0 | 63.7
+Credit Union Australia Ltd | 766.8 | 1759.8 | 721.1 | 14262 | 31.8 | 17541.5
+Credit Union SA Ltd | 151.3 | 70.6 | 0 | 1735.9 | 28.3 | 1986.2
+Cuscal Limited | 0 | 4057 | 0 | 0 | 0 | 4057
+DBS Bank Ltd | 497.7 | 973.3 | 0 | 0 | 0 | 1471
+Defence Bank Limited | 111.8 | 138.9 | 353.4 | 3085.7 | 91.4 | 3781.2
+Deutsche Bank Aktiengesellschaft | 104 | 457.7 | 0 | 0 | 0 | 561.7
+Dnister Ukrainian Credit Co-operative Limited | 0 | 20.3 | 2 | 258.7 | 0 | 280.9
+E.SUN Commercial Bank, Ltd. | 127.1 | 0 | 0 | 45.2 | 0 | 172.3
+First Commercial Bank | 386.7 | 0 | 0 | 6.9 | 0 | 393.6
+First Option Bank Ltd | 26.1 | 11.8 | 0 | 262.9 | 0.8 | 301.6
+Gateway Bank Ltd | 34.4 | 274.3 | 0 | 1077.2 | 3.8 | 1389.8
+Goulburn Murray Credit Union Co-operative Limited | 63.8 | 21 | 7 | 500.8 | 20.7 | 613.3
+Heartland Bank Australia Limited | 376.8 | 551.9 | 239.3 | 1188.4 | 18.5 | 2374.8
+Heritage and People's Choice Limited | 2105 | 1097.6 | 415.7 | 18316.9 | 104 | 22039.2
+Horizon Credit Union Ltd | 55.8 | 0 | 0 | 695.8 | 17.2 | 768.9
+HSBC Bank Australia Limited | 15911.9 | 4547.4 | 65.9 | 12484 | 64.3 | 33073.6
+Hua Nan Commercial Bank, Ltd. | 2.7 | 0 | 0 | 0 | 0 | 2.7
+Hume Bank Limited | 346.9 | 122.6 | 79.5 | 1744.8 | 61.1 | 2354.9
+IMB Ltd | 657 | 415 | 96.9 | 6018.2 | 258.2 | 7445.3
+Indue Ltd | 178.8 | 490.1 | 4.6 | 0 | 23.8 | 697.4
+Industrial and Commercial Bank of China Limited | 2615.5 | 1203.2 | 255.3 | 45.1 | 0 | 4119.2
+ING Bank (Australia) Limited | 869.6 | 151.8 | 2808.5 | 59989.5 | 2.1 | 63821.5
+ING Bank N.V. | 0 | 0 | 0 | 0 | 0 | 0
+Intesa Sanpaolo SPA | 0 | 0 | 0 | 0 | 0 | 0
+JPMorgan Chase Bank, National Association | 4980.3 | 12589.4 | 0 | 0 | 1 | 17570.6
+Judo Bank Pty Ltd | 1448.5 | 2570.6 | 868.2 | 7398.9 | 355.2 | 12641.4
+KEB HANA Bank | 58 | 35.7 | 0 | 0.6 | 0.3 | 94.6
+Laboratories Credit Union Limited | 30.6 | 23.8 | 0 | 254 | 0 | 308.3
+Land Bank of Taiwan Co., Ltd. | 3.8 | 0 | 0 | 0 | 0 | 3.8
+Macarthur Credit Union Ltd | 40.4 | 15 | 0 | 329.3 | 4.5 | 389.2
+Macquarie Bank Limited | 64927.8 | 55702.6 | 102.8 | 123021.1 | 1829.1 | 245583.5
+Maitland Mutual Limited | 230.2 | 106.7 | 51 | 674.6 | 29.4 | 1091.9
+Mega International Commercial Bank Co., Ltd. | 321.1 | 0.1 | 0 | 17.6 | 1.2 | 340.1
+Members Banking Group Limited | 41.2 | 152.4 | 0 | 2038.9 | 4.3 | 2236.8
+Mizuho Bank, Ltd. | 6647.5 | 1283.9 | 0 | 0 | 0 | 7931.4
+MOVEBANK LTD | 97.6 | 91.2 | 33 | 794.2 | 12.9 | 1028.9
+MUFG Bank, Ltd. | 9163.4 | 6174.8 | 567.3 | 0 | 0 | 15905.4
+MyState Bank Limited | 1717.6 | 716.5 | 3.1 | 8214.7 | 16.4 | 10668.2
+National Australia Bank Limited | 184351.7 | 126455.4 | 24696 | 249421.2 | 18793.8 | 603718.1
+Newcastle Greater Mutual Group Ltd | 1483.2 | 718.1 | 0.1 | 17727 | 222.3 | 20150.6
+Nonghyup Bank | 72 | 0 | 0 | 0 | 0 | 72
+Norfina Limited | 7772.2 | 4264.8 | 2553.6 | 38484.6 | 246.5 | 53321.5
+Northern Inland Credit Union Limited | 61.3 | 0 | 0 | 371.4 | 2.4 | 435.1
+Orange Credit Union Limited | 13.3 | 6.8 | 0 | 292.9 | 5.4 | 318.3
+Oversea-Chinese Banking Corporation Limited | 217 | 945 | 0 | 0.1 | 0 | 1162.1
+PayPal Australia Pty Limited | 541.2 | 27.7 | 1.8 | 164.9 | 31.7 | 767.1
+Police & Nurses Limited | 684 | 456.9 | 218.2 | 6742 | 94.4 | 8195.6
+Police Bank Ltd | 99.4 | 79.6 | 216.8 | 2109.9 | 44.1 | 2549.8
+Police Credit Union Limited | 127.9 | 2.3 | 40 | 1309.3 | 51 | 1530.4
+Police Financial Services Limited | 98.5 | 192.6 | 220 | 2828.1 | 51.8 | 3391
+QPCU Limited | 89.4 | 19.9 | 39 | 750.5 | 0 | 898.9
+Queensland Country Bank Limited | 562.8 | 158.4 | 61.6 | 3105.7 | 93.5 | 3982
+Rabobank Australia Limited | 3863 | 3955.8 | 2933.8 | 8649.4 | 151.3 | 19553.3
+Regional Australia Bank Ltd | 1093.9 | 69.6 | 72.5 | 3815.7 | 47.3 | 5099
+Revolut Payments Australia Pty Ltd | 108.1 | 0 | 0 | 599.5 | 0 | 707.6
+Royal Bank of Canada | 213.1 | 3704.1 | 0 | 0 | 0 | 3917.1
+Shinhan Bank Co., Ltd | 21 | 0 | 0 | 0 | 0 | 21
+Societe Generale | 0 | 0 | 0 | 0 | 0 | 0
+South West Slopes Credit Union Ltd | 24.3 | 0 | 0 | 254.8 | 14.6 | 293.7
+Southern Cross Credit Union Ltd | 218.5 | 76.5 | 0 | 777.2 | 25.3 | 1097.6
+Standard Chartered Bank | 701.3 | 607.6 | 0 | 0 | 0 | 1308.9
+State Bank of India | 452 | 8.3 | 0 | 2.9 | 0 | 463.2
+State Street Bank and Trust Company | 0 | 9203.3 | 0 | 0 | 0 | 9203.3
+Sumitomo Mitsui Banking Corporation | 10187.4 | 3972.6 | 0 | 0 | 0 | 14160
+Taipei Fubon Commercial Bank Co., Ltd. | 0 | 0 | 0 | 0 | 0 | 0
+Taishin International Bank Co., Ltd | 228.1 | 0 | 0 | 0 | 0 | 228.1
+Taiwan Business Bank, Ltd | 36.4 | 0 | 0 | 5.8 | 0 | 42.2
+Taiwan Cooperative Bank, Ltd | 174.4 | 0 | 0 | 53 | 0.2 | 227.6
+Teachers Mutual Bank Limited | 224.2 | 582.3 | 61 | 10777.9 | 82.7 | 11728.2
+The Bank of New York Mellon | 0.4 | 0 | 0 | 0 | 0 | 0.4
+The Capricornian Ltd | 42.5 | 11.5 | 3.5 | 409.4 | 6.9 | 473.8
+The Hongkong and Shanghai Banking Corporation Limited | 10.4 | 24.2 | 0 | 0 | 0 | 34.6
+The Northern Trust Company | 0 | 8655.5 | 4473.7 | 0 | 141.3 | 13270.5
+Tyro Payments Limited | 145.4 | 0.1 | 0 | 0 | 0.6 | 146.1
+UBS AG | 3378.9 | 1962.2 | 19.4 | 257.4 | 0 | 5617.9
+Union Bank of India | 0 | 40 | 0 | 0.1 | 0 | 40.1
+United Overseas Bank Limited | 876.9 | 1814.4 | 0 | 0 | 0 | 2691.4
+Unity Bank Limited | 445.9 | 146.3 | 352.2 | 2370.2 | 146.8 | 3461.5
+Victoria Teachers Limited | 117.6 | 118.7 | 81.9 | 3305.9 | 59.8 | 3684.1
+Warwick Credit Union Ltd | 100.8 | 8.3 | 2 | 436.2 | 46.6 | 593.8
+WAW Credit Union Co-Operative Limited | 61.8 | 33.4 | 11.9 | 580.2 | 23 | 710.2
+Westpac Banking Corporation | 172692.9 | 76900.1 | 41510.9 | 372427.8 | 7846.7 | 671378.4
+Wise Australia Pty Ltd | 431.9 | 0 | 0 | 2295 | 6.5 | 2733.3
+Woori Bank | 10.6 | 0 | 0 | 0 | 0 | 10.6
+Total | 918047.3 | 628536.5 | 129621.5 | 1805293.8 | 46851.8 | 3528351
+--- SHEET: Explanatory notes  ---
+Explanatory notes | 
+Introduction | 
+Unless otherwise stated, the statistics within this publication relate to the operations/transactions conducted with residents and non-residents that are recorded on the domestic books of licensed authorised deposit-taking institutions (ADIs) that submit returns sourced from the Economic and Financial Statistics (EFS) data collection. They are intended to provide information on the assets and liabilities of selected individual ADIs within the domestic market. Credit unions and building societies with total assets below $200 million are not included in this publication. | 
+Monthly ADI Statistics replaced Monthly Banking Statistics from the July 2019 reference period. In most cases, published data items in Monthly ADI Statistics will be conceptually similar to those that were published in Monthly Banking Statistics. However, there will be some differences between the publications, related to the new scope and improved definitions in the EFS data collection. | 
+Note that the EFS data collection does not use the securitisation deconsolidation principle present in the Monthly Banking Statistics. | 
+In the EFS data collection, the domestic books of an ADI means an unconsolidated report of positions, transactions and other information recorded on the Australian books of the body corporate authorised by APRA to carry on banking business as per the Banking Act 1959. It includes transactions and positions with both residents and non-residents that are recorded on the Australian books of these entities. | 
+It does not consolidate positions, transactions and other information recorded on the books of: | 
+·       Extended Licensed Entities (ELEs); | 
+·       any other entity not consolidated at Level 1 (for example, related parties such as subsidiaries, special purpose vehicles or parent entities); and | 
+·       overseas-based entities (for example, overseas-based branches and offshore banking units). | 
+A resident means any institutional unit whose centre of predominant economic interest (principal place of residence or principal place of production) is within Australia’s economic territory. | 
+It includes: | 
+·       households whose principal place of residence is in Australia; and | 
+·       Australian branches and Australian subsidiaries of foreign enterprises. | 
+It excludes: | 
+·       foreign branches and foreign subsidiaries of Australian enterprises. | 
+A non-resident means any institutional unit whose centre of predominant economic interest (principal place of residence or principal place of production) is outside Australia’s economic territory. | 
+It includes: | 
+·       households whose principal place of residence is overseas; and | 
+·       foreign branches and foreign subsidiaries of Australian enterprises. | 
+It excludes: | 
+·       Australian branches and Australian subsidiaries of foreign enterprises. | 
+Because of this restricted scope, the statistics may not reconcile with the published accounts of licensed ADIs or consolidated groups. | 
+Note that parallel run data (which cover the March to June 2019 reference periods) may not be subject to audit. | 
+Source of statistics | 
+The data in this publication are sourced from the following EFS returns submitted to APRA under the Financial Sector (Collection of Data) Act 2001 by ADIs: | 
+·       ARF 720.0 ABS/RBA Statement of Financial Position (Standard)/(Reduced) | 
+·       ARF 720.1 ABS/RBA Loans and Finance Leases (Standard)/(Reduced) | 
+·       ARF 720.2 ABS/RBA Deposits (Standard)/(Reduced) | 
+·       ARF 720.3 ABS/RBA Intra-group Assets and Liabilities (submitted by Standard reporting population only) | 
+·       ARF 720.6 ABS/RBA Securities on Issue (submitted by Standard reporting population only) | 
+Blank copies of returns and associated instructions are available from the APRA website. | 
+Source of definitions and guidance | 
+For more detailed information on definitions and guidance refer to the ADI reporting standards and guidance page on APRA’s website. These detail requirements for ADIs reporting data to APRA. | 
+The Monthly Authorised Deposit-taking Institution Statistics Explanatory Notes and Glossary use: | 
+·       Reporting Standard ARS 701.0 ABS/RBA Definitions for the EFS Collection; | 
+·       Reporting Practice Guide RPG 701.0 ABS/RBA Reporting Concepts for the EFS Collection; and | 
+·    FAQs on APRA’s Modernised economics and financial statistics page. |

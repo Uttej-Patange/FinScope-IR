@@ -1,0 +1,512 @@
+--- SHEET: Summary ---
+ |  |  |  |  | Test Secondary College |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Summary Report |  |  |  |  |  | 
+ |  |  |  |  | 2014 |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  | 
+ | Totals |  | 0 |  | 0 |  | 0 |  | 0 |  | 
+ |  |  |  |  | Test Secondary College |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Summary Report |  |  |  |  |  | 
+ |  |  |  |  | 2014 |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  | 
+ | Totals |  | 0 |  | 0 |  | 0 |  | 0 |  | 
+ | Signed: |  |  |  |  |  | Date: |  | 2014-09-29 00:00:00 |  | 
+--- SHEET: SP1 ---
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  |  |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  |  |  | Starting Month |  |  |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  |  |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | January | 
+ |  |  |  |  |  |  |  |  |  |  |  | February | 
+ |  |  |  |  |  |  |  |  |  |  |  | March | 
+ |  |  |  |  |  |  |  |  |  |  |  | April | 
+ |  |  |  |  |  |  |  |  |  |  |  | May | 
+ |  |  |  |  |  |  |  |  |  |  |  | June | 
+ |  |  |  |  |  |  |  |  |  |  |  | July | 
+ |  |  |  |  |  |  |  |  |  |  |  | August | 
+ |  |  |  |  |  |  |  |  |  |  |  | September | 
+ |  |  |  |  |  |  |  |  |  |  |  | October | 
+ |  |  | Printed Report |  |  |  |  |  |  |  |  | November | 
+ |  |  |  |  |  |  |  |  |  |  |  | December | 
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  | 0 |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  | 0 |  | Starting Month |  | 0 |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  |  |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ | Signed: |  |  |  |  |  | Date: |  | 2014-09-29 00:00:00 |  |  |  | 
+--- SHEET: SP2 ---
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  |  |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  |  |  | Starting Month |  |  |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  |  |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | January | 
+ |  |  |  |  |  |  |  |  |  |  |  | February | 
+ |  |  |  |  |  |  |  |  |  |  |  | March | 
+ |  |  |  |  |  |  |  |  |  |  |  | April | 
+ |  |  |  |  |  |  |  |  |  |  |  | May | 
+ |  |  |  |  |  |  |  |  |  |  |  | June | 
+ |  |  |  |  |  |  |  |  |  |  |  | July | 
+ |  |  |  |  |  |  |  |  |  |  |  | August | 
+ |  |  |  |  |  |  |  |  |  |  |  | September | 
+ |  |  |  |  |  |  |  |  |  |  |  | October | 
+ |  |  | Printed Report |  |  |  |  |  |  |  |  | November | 
+ |  |  |  |  |  |  |  |  |  |  |  | December | 
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  | 0 |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  | 0 |  | Starting Month |  | 0 |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  |  |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ | Signed: |  |  |  |  |  | Date: |  | 2014-09-29 00:00:00 |  |  |  | 
+--- SHEET: SP3 ---
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  |  |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  |  |  | Starting Month |  |  |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  |  |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | January | 
+ |  |  |  |  |  |  |  |  |  |  |  | February | 
+ |  |  |  |  |  |  |  |  |  |  |  | March | 
+ |  |  |  |  |  |  |  |  |  |  |  | April | 
+ |  |  |  |  |  |  |  |  |  |  |  | May | 
+ |  |  |  |  |  |  |  |  |  |  |  | June | 
+ |  |  |  |  |  |  |  |  |  |  |  | July | 
+ |  |  |  |  |  |  |  |  |  |  |  | August | 
+ |  |  |  |  |  |  |  |  |  |  |  | September | 
+ |  |  |  |  |  |  |  |  |  |  |  | October | 
+ |  |  | Printed Report |  |  |  |  |  |  |  |  | November | 
+ |  |  |  |  |  |  |  |  |  |  |  | December | 
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  | 0 |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  | 0 |  | Starting Month |  | 0 |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  |  |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ | Signed: |  |  |  |  |  | Date: |  | 2014-09-29 00:00:00 |  |  |  | 
+--- SHEET: SP4 ---
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  |  |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  |  |  | Starting Month |  |  |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  |  |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | January | 
+ |  |  |  |  |  |  |  |  |  |  |  | February | 
+ |  |  |  |  |  |  |  |  |  |  |  | March | 
+ |  |  |  |  |  |  |  |  |  |  |  | April | 
+ |  |  |  |  |  |  |  |  |  |  |  | May | 
+ |  |  |  |  |  |  |  |  |  |  |  | June | 
+ |  |  |  |  |  |  |  |  |  |  |  | July | 
+ |  |  |  |  |  |  |  |  |  |  |  | August | 
+ |  |  |  |  |  |  |  |  |  |  |  | September | 
+ |  |  |  |  |  |  |  |  |  |  |  | October | 
+ |  |  | Printed Report |  |  |  |  |  |  |  |  | November | 
+ |  |  |  |  |  |  |  |  |  |  |  | December | 
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  | 0 |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  | 0 |  | Starting Month |  | 0 |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  |  |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ | Signed: |  |  |  |  |  | Date: |  | 2014-09-29 00:00:00 |  |  |  | 
+--- SHEET: SP5 ---
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  |  |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  |  |  | Starting Month |  |  |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  |  |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | January | 
+ |  |  |  |  |  |  |  |  |  |  |  | February | 
+ |  |  |  |  |  |  |  |  |  |  |  | March | 
+ |  |  |  |  |  |  |  |  |  |  |  | April | 
+ |  |  |  |  |  |  |  |  |  |  |  | May | 
+ |  |  |  |  |  |  |  |  |  |  |  | June | 
+ |  |  |  |  |  |  |  |  |  |  |  | July | 
+ |  |  |  |  |  |  |  |  |  |  |  | August | 
+ |  |  |  |  |  |  |  |  |  |  |  | September | 
+ |  |  |  |  |  |  |  |  |  |  |  | October | 
+ |  |  | Printed Report |  |  |  |  |  |  |  |  | November | 
+ |  |  |  |  |  |  |  |  |  |  |  | December | 
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  | 0 |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  | 0 |  | Starting Month |  | 0 |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  |  |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ | Signed: |  |  |  |  |  | Date: |  | 2014-09-29 00:00:00 |  |  |  | 
+--- SHEET: SP6 ---
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  |  |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  |  |  | Starting Month |  |  |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  |  |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | January | 
+ |  |  |  |  |  |  |  |  |  |  |  | February | 
+ |  |  |  |  |  |  |  |  |  |  |  | March | 
+ |  |  |  |  |  |  |  |  |  |  |  | April | 
+ |  |  |  |  |  |  |  |  |  |  |  | May | 
+ |  |  |  |  |  |  |  |  |  |  |  | June | 
+ |  |  |  |  |  |  |  |  |  |  |  | July | 
+ |  |  |  |  |  |  |  |  |  |  |  | August | 
+ |  |  |  |  |  |  |  |  |  |  |  | September | 
+ |  |  |  |  |  |  |  |  |  |  |  | October | 
+ |  |  | Printed Report |  |  |  |  |  |  |  |  | November | 
+ |  |  |  |  |  |  |  |  |  |  |  | December | 
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  | 0 |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  | 0 |  | Starting Month |  | 0 |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  |  |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ | Signed: |  |  |  |  |  | Date: |  | 2014-09-29 00:00:00 |  |  |  | 
+--- SHEET: SP7 ---
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  |  |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  |  |  | Starting Month |  | January |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  | 0 |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | January | 
+ |  |  |  |  |  |  |  |  |  |  |  | February | 
+ |  |  |  |  |  |  |  |  |  |  |  | March | 
+ |  |  |  |  |  |  |  |  |  |  |  | April | 
+ |  |  |  |  |  |  |  |  |  |  |  | May | 
+ |  |  |  |  |  |  |  |  |  |  |  | June | 
+ |  |  |  |  |  |  |  |  |  |  |  | July | 
+ |  |  |  |  |  |  |  |  |  |  |  | August | 
+ |  |  |  |  |  |  |  |  |  |  |  | September | 
+ |  |  |  |  |  |  |  |  |  |  |  | October | 
+ |  |  | Printed Report |  |  |  |  |  |  |  |  | November | 
+ |  |  |  |  |  |  |  |  |  |  |  | December | 
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  | 0 |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  | 0 |  | Starting Month |  | January |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  | 0 |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ | Signed: |  |  |  |  |  | Date: |  | 2014-09-29 00:00:00 |  |  |  | 
+--- SHEET: SP8 ---
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  |  |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  | 0 |  | Starting Month |  | January |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  | 0 |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | January | 
+ |  |  |  |  |  |  |  |  |  |  |  | February | 
+ |  |  |  |  |  |  |  |  |  |  |  | March | 
+ |  |  |  |  |  |  |  |  |  |  |  | April | 
+ |  |  |  |  |  |  |  |  |  |  |  | May | 
+ |  |  |  |  |  |  |  |  |  |  |  | June | 
+ |  |  |  |  |  |  |  |  |  |  |  | July | 
+ |  |  |  |  |  |  |  |  |  |  |  | August | 
+ |  |  |  |  |  |  |  |  |  |  |  | September | 
+ |  |  |  |  |  |  |  |  |  |  |  | October | 
+ |  |  | Printed Report |  |  |  |  |  |  |  |  | November | 
+ |  |  |  |  |  |  |  |  |  |  |  | December | 
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  | 0 |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  | 0 |  | Starting Month |  | January |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  | 0 |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ | Signed: |  |  |  |  |  | Date: |  | 2014-09-29 00:00:00 |  |  |  | 
+--- SHEET: SP9 ---
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  |  |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  |  |  | Starting Month |  | January |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  | 0 |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | January | 
+ |  |  |  |  |  |  |  |  |  |  |  | February | 
+ |  |  |  |  |  |  |  |  |  |  |  | March | 
+ |  |  |  |  |  |  |  |  |  |  |  | April | 
+ |  |  |  |  |  |  |  |  |  |  |  | May | 
+ |  |  |  |  |  |  |  |  |  |  |  | June | 
+ |  |  |  |  |  |  |  |  |  |  |  | July | 
+ |  |  |  |  |  |  |  |  |  |  |  | August | 
+ |  |  |  |  |  |  |  |  |  |  |  | September | 
+ |  |  |  |  |  |  |  |  |  |  |  | October | 
+ |  |  | Printed Report |  |  |  |  |  |  |  |  | November | 
+ |  |  |  |  |  |  |  |  |  |  |  | December | 
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  | 0 |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  | 0 |  | Starting Month |  | January |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  | 0 |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ | Signed: |  |  |  |  |  | Date: |  | 2014-09-29 00:00:00 |  |  |  | 
+--- SHEET: SP10 ---
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  |  |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  |  |  | Starting Month |  | January |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  | 0 |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ |  |  |  |  |  |  |  |  |  |  |  | January | 
+ |  |  |  |  |  |  |  |  |  |  |  | February | 
+ |  |  |  |  |  |  |  |  |  |  |  | March | 
+ |  |  |  |  |  |  |  |  |  |  |  | April | 
+ |  |  |  |  |  |  |  |  |  |  |  | May | 
+ |  |  |  |  |  |  |  |  |  |  |  | June | 
+ |  |  |  |  |  |  |  |  |  |  |  | July | 
+ |  |  |  |  |  |  |  |  |  |  |  | August | 
+ |  |  |  |  |  |  |  |  |  |  |  | September | 
+ |  |  |  |  |  |  |  |  |  |  |  | October | 
+ |  |  | Printed Report |  |  |  |  |  |  |  |  | November | 
+ |  |  |  |  |  |  |  |  |  |  |  | December | 
+ |  |  |  |  | Test Secondary College |  |  |  |  |  |  |  | 
+ |  |  |  |  | Tracked Balances Report |  |  |  |  |  |  |  | 
+ | Subprogram |  | 0 |  |  |  | Year |  | 2014 |  |  |  | 
+ | Opening Bal |  | 0 |  | Starting Month |  | January |  |  |  |  |  | 
+ |  |  | Opening Balance |  | Revenue |  | Expenditure |  | Balance |  |  |  | 
+ | January |  | 0 |  |  |  |  |  |  |  |  |  | 
+ | February |  |  |  |  |  |  |  |  |  |  |  | 
+ | March |  |  |  |  |  |  |  |  |  |  |  | 
+ | April |  |  |  |  |  |  |  |  |  |  |  | 
+ | May |  |  |  |  |  |  |  |  |  |  |  | 
+ | June |  |  |  |  |  |  |  |  |  |  |  | 
+ | July |  |  |  |  |  |  |  |  |  |  |  | 
+ | August |  |  |  |  |  |  |  |  |  |  |  | 
+ | September |  |  |  |  |  |  |  |  |  |  |  | 
+ | October |  |  |  |  |  |  |  |  |  |  |  | 
+ | November |  |  |  |  |  |  |  |  |  |  |  | 
+ | December |  |  |  |  |  |  |  |  |  |  |  | 
+ | Year to Date |  | 0 |  | 0 |  | 0 |  | 0 |  |  |  | 
+ | Signed: |  |  |  |  |  | Date: |  | 2014-09-29 00:00:00 |  |  |  |

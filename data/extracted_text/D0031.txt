@@ -1,0 +1,655 @@
+A Guide to the Cash Budget Spreadsheet
+User Guide v6
+Contents
+Preparation	5
+Introduction	6
+Module 1 – Budget Preparation	6
+Module 2 – Existing Financial Commitments	6
+Module 3 – Revenue	6
+Module 4 – Expenditure	6
+Module 5 – Final Budget	6
+Module 1 – BUDGET PREPARATION	7
+Timeline – Planning	7
+Budget Submission Proforma’s	7
+Cash Budget Spreadsheet	7
+Creating a Folder	7
+Saving and Naming Spreadsheets	7
+Setting up the Cash Budget Spreadsheet	7
+Operating the Cash Budget Spreadsheet	8
+Cash Budget Spreadsheet TABS	8
+Naming the Tabs on the Spreadsheet	8
+Notes/Comments	9
+Inserting and Deleting Columns	10
+Areas of DE Cash Budget Spreadsheet	11
+Review of Sub Program Alignment with Chart of Accounts	11
+Estimation of Funds Brought Forward	12
+Total of all Bank Accounts	12
+End of Year Bank Balance Projection	12
+Family Receipts for Next Year’s Charges	12
+Unallocated CSEF and Families in Credit	13
+Accounts Payable Control	13
+Prepaid Expenses	13
+Checklist – Module 1	14
+Module 2 – FINANCIAL COMMITMENTS	15
+Examples of Committed Funds to Carry Forward	16
+Tools that may be utilised to determine financial commitments:	17
+Entering Amounts on the Cash Budget Spreadsheet	17
+Checklist – Module 2	19
+Module 3 - REVENUE	20
+General	20
+Entering SRP Funding	20
+Indicative SRP Budget	20
+Planner Reports	21
+Long Term Leave Premium	21
+Credit to Cash	21
+Cash to Credit	21
+Managed Deficits	21
+SRP Funding Lines	22
+Government Funding	22
+Family Receipts	23
+Other Locally Raised Funds – this list is not exhaustive	24
+Checklist – Module 3	24
+Module 4 - EXPENDITURE	25
+SRP Funded Expenditure	26
+Recurrent Expenditure	26
+Capital Expenditure	27
+Trading Operations	27
+Identifying Expenditure	27
+Funds Held for Future Years	28
+Other Funds for Future Years – Row 170	28
+Cash Funding Credit Staffing (Managed Deficit) – Row 171	28
+Cash Funding spent on Credit Staffing (not required to be held for Managed Deficit) – row 174	28
+SRP Deficit Repayment Treatment	29
+Surpluses & Managed Deficits	30
+Checklist – Module 4	31
+Module 5 – FINALISING THE CASH BUDGET	32
+Cash flow	32
+Initiatives Tracking	32
+Schools Operating Reserve	33
+Review Budget prior to Presentation to School Council	33
+Enter Indicative Budget on CASES21	34
+Balance day adjustments – Part 1	34
+End of Year – Review and Confirm Final Figures	35
+End of year procedures	35
+Financial Commitments CASES21	35
+Balance day adjustments – Part 2	36
+Start of Year Processes – Chart of Accounts Maintenance for New Year	36
+Checklist – Module 5	36
+Checklist – Ongoing	37
+APPENDIX 1 - Useful Links, References & Reports:	38
+APPENDIX 2 – Cash Budget entry C21	39
+Reconciling entry of the cash budget spreadsheet against the CASES21 Operating Statement	39
+Revenue	40
+Expenditure	40
+Capital	41
+Budget Reports Accuracy – Not matching?	41
+Preparation
+Action: 	Before commencement of building the cash budget, download the ‘Annual master budget summary and monthly cashflow template’ from the Finance Manual - Resources TAB under the heading of CASES21 and transfer your school’s sub program data.
+Instructions can be found on the Annual Master Budget Summary with Monthly Cashflow Template – Transfer Subprogram Data Tab.
+Log into CASES21 and go to KGLSUB21001 Sub Program Report.
+Right click on the format and select 'Print to Excel'.
+Save this file and note the directory that you have used.
+Open the Cash Budget Master Spreadsheet, + add (tab) to add an extra worksheet tab on the spreadsheet.
+Open the folder where you have saved the KGLSUB21001 as an excel document.
+Open this file and capture the currently active subprograms, copy the subprogram and description columns.
+Paste the copied subprograms and descriptions into the Cash Budget Master Spreadsheet, new sheet (tab) that you have just added.
+On the Master tab ensure there are enough columns in the MASTER (tab) of the spreadsheet available to cater for all subprograms (copy and insert columns if requiring more - captures existing formulas).
+On the new sheet (tab) where you have just copied all the subprogram and description info from KGLSUB21001, delete 0000 and 9499 (not required to be added).
+Copy the two columns (subprogram and description) and then go to the Master tab and at D4 select horizontal paste.
+To neaten the spreadsheet, highlight the two rows (4&5) and centre, bold and wrap text to make the headings align.
+The extra tab that was added as a transit tab to copy and paste the subprograms can then be deleted.
+Introduction
+This resource is broken down into 5 modules.  These modules will take you through each of the areas of the spreadsheet, step by step, that are essential when preparing the school’s budget.
+Schools indicative cash budget spreadsheet must be completed prior to the year to which it relates, recommendation is for it to be prepared before the November school council meeting for endorsement. 
+The budget figures (both revenue and expenditure) must be entered into CASES21 in readiness for the first school council meeting in February (once endorsed by school council).
+Module 1 – Budget Preparation
+Covers the preparation required to enable understanding how to use the Annual Master Cash Budget Spreadsheet.
+Review of Budget Program and Sub Programs and alignment with DE Chart of Accounts, subprogram maintenance/review.
+Estimation of funds brought forward, amounts held in the school’s bank accounts and any adjustments to be considered against those funds for funds actually available to be used in the following year for budget planning.
+Module 2 – Existing Financial Commitments
+Introduction of the Financial Commitments within the cash budget worksheet and for the Financial Commitment Summary report [GLBANK11003]. The module also includes how to find existing information to record details in the spreadsheet.
+Module 3 – Revenue
+All the types of revenue schools receive and the recording of this revenue in the cash budget spreadsheet. 
+Module 4 – Expenditure
+This module will assist you with identifying expenditure and how to record this information including capital assets in the cash budget spreadsheet. 
+SRP, managed deficits and treatment within the cash budget spreadsheet.
+Module 5 – Final Budget
+Cashflow, initiative tracking and the school operating reserve.
+Reviewing of the cash budget spreadsheet prior to presentation to school council and presenting the cash budget to school council
+CASES21 entry of the cash budget, balance day adjustments and processes for end and start of year, reviewed financial commitments at 31 December and requirements to update your cash budget spreadsheet across the new year.
+Module 1 – BUDGET PREPARATION
+Timeline – Planning
+Using the ’guide to budget management in Victorian government schools’ ref pg. 9 (on PAL Finance Manual - Resources TAB under heading CASES21) identify the timeline that your school will require for the Annual Budget process to enable the school to successfully meet its strategic plan objectives.
+Budget Submission Proforma’s
+A budget submission proforma form is the recommended document to request program areas to submit their budget requests for the following year.  The requests from Key Learning Areas (KLA’s) will need to be considered in line with equity funding, Annual Implementation Plan (AIP) and focussed towards improving student outcomes.
+‘Budget submission proforma’ is available on Finance Manual - Resources TAB under heading CASES21
+Cash Budget Spreadsheet
+The spreadsheet can be found on the DE website:
+Finance Manual - Resources TAB under the heading of CASES21 ‘Annual master budget summary and monthly cashflow template’
+ Creating a Folder 
+Create a folder on the school’s U drive to store the Master Cash Budget Spreadsheet, sub program submission proforma’s, financial commitment reports and other supporting documentation that you require.  
+These documents can be saved to your U:\\drive so that they are readily accessible when needed.  
+Create a folder called – Budgets and then a sub-folder for the coming year.
+Saving and Naming Spreadsheets
+It is important that you save your cash budget spreadsheet prior to entering figures.  This can then be referred to as your Master Copy.  You can select File - Save As and rename.
+As you make changes to your cash budget spreadsheet throughout the year, remember to “save as” and in the naming convention of your file, include a version number e.g., V1.0, V2.0, dates 100620XX or Indicative/Confirmed/Revised as options.  This way you will have a complete record of all the changes you have made during the year and any specific point to be retained if required i.e. when presented to school council for endorsement.
+Setting up the Cash Budget Spreadsheet
+Download ‘Annual master budget summary and monthly cashflow template’ from the Finance Manual - Resources TAB under the heading of CASES21
+Populate it with sub programs if you haven’t already done this as recommended in preparation. 
+OR
+Your cash budget spreadsheet may have been previously created and your sub programs from your existing CASES21 data imported ready for you to commence.
+If you wish to experiment with the spreadsheet, please initially download a blank copy from the website or copy the one you may already have and use that as your ‘sandpit’.
+Operating the Cash Budget Spreadsheet
+When the cash budget spreadsheet is first opened, the Enable Content tile should be clicked on to ensure adjustments may be made within the spreadsheet.
+Hide Rows with Zero Value – this button will hide any GL codes that do not contain data. Never delete GL rows as it will distort the spreadsheet and data flowing through to the ‘Cashflow’ Tab.
+Show All Rows - this button will show all the GL codes including those that do not contain data.
+Lock/ Protect Cells – clicking on this button will ensure that formulas in cells are locked and data is not entered over the formulas.
+Edit Locked Cells – clicking on this button will unlock the cells to allow you to change sub program data, insert a column etc.
+Cash Budget Spreadsheet TABS
+At the bottom of the screen there are 5 tabs:         
+Instructions – Quick reference of how to use the document
+Master – Master Budget Spreadsheet by Subprogram and General Ledger coding
+Cashflow – Reflects the projection of cashflow across the year/months by GL
+EOY Bank Balance Projection – Tool for Estimation of EOY Bank Balance
+Transfer Subprogram Data – Guidance to transfer your sub program data from CASES21
+Naming the Tabs on the Spreadsheet
+Additional tabs may be used for recording additional information that will support your master budget. It is important to label each worksheet tab for ease of finding information.
+Double Click on the Worksheet tab to be named 
+Type in the name for the Worksheet 
+Click OK 
+Notes/Comments
+The red triangles on the spreadsheet show notes and information that relates to the data that should be entered in each of the areas and suggestions of what reports to use to find the information.
+Comments may be added and are a useful way for you to provide a narrative on the data that you enter to substantiate figures and information for reference/evidence.
+Where cells have a comment purple triangles appear.
+To add a comment, click on cell, right click on mouse then select ‘New comment’.
+To edit a comment, click on cell, right click on mouse then select ‘Edit comment 
+Inserting and Deleting Columns
+To Insert a Column
+Highlight a column already existing.
+Right click the mouse, select ‘Copy’ (essential to copy an existing cell as the columns contain formula’s and it is important that your new column has the formulas in the same format).
+Highlight the column after where you want to insert the new column
+Right click the mouse again, select ‘Insert Copied Cells’
+A new column will be inserted – change the data of the inserted column with details required.
+To Delete a Column
+Highlight the column requiring deletion.
+Right click the mouse, select ‘Delete’
+NOTE: Do not hide columns as often data remains hidden and may feed through into calculations.
+Areas of DE Cash Budget Spreadsheet
+Financial Commitments
+Estimation of Brought Forwards
+SRP Revenue
+New Revenue
+New Expenditure
+Funds for Future Years
+Summary
+Cash Flow
+EOY Bank Balance Projection
+Review of Sub Program Alignment with Chart of Accounts
+Subprograms need to be maintained to reflect the schools’ requirements. This may result in sub programs being deleted or added.
+Schools should develop a consistent approach to the use of school defined sub programs in line with their specific needs regarding reporting, monitoring, and reconciling activities. They also need to be aligned to the departments Chart of Accounts (Finance Manual - Resources TAB under the General heading)
+Each sub program should have an approved expenditure and if applicable a revenue budget. 
+The CASES21 sub programs should always reflect the approved school budget. 
+Do not create a sub program that is already defined under a General Ledger expenditure code, for example electricity. 
+Keep school defined sub program codes to a minimum. 
+When creating a school defined sub program, ensure that it is coded under the relevant program area.  
+Estimation of Funds Brought Forward
+This is an outline of funds that are held in the bank accounts and the recognition of amounts that have a specific purpose.  The estimated brought forward is the true value that the school may utilise in planning coming into the new year. 
+Total of all Bank Accounts
+Obtain this figure from your Balance Sheet i.e., Total of all bank accounts.
+Then estimate anticipated revenue and expenditure to the End of Year (EOY) to come up with a projected EOY bank balance.  
+The projected EOY bank balances used in the Cash Budget are to be reviewed for accuracy after EOY. This is an audit requirement.
+End of Year Bank Balance Projection
+A projection of the end of year bank balance at time of preparation of the cash budget for the following year is not fully known until 31st December of that year.  
+Bank balances can be estimated by determining expected receipts and payments for the remainder of the year utilising the ‘EOY Bank Balance Projections’ tab.
+Family Receipts for Next Year’s Charges
+Funds received in advance for activities that are occurring in the following year i.e. Extra-Curricular Camp.
+Use DF21114 - Fee Code Receipt Summary selecting 20XX Fee codes, (note the importance of a fee code naming convention) use the column labelled 'Receipted amount (cash/cheque, eft, credit card) for actual money received from families.
+NOTE: 	This is not the Balance Day Adjustment amount – the BDA amount is the full value invoiced to families- At the end of the year, revenue that is reported may include some items that should be attributed to the next year.  A BDA is a process run through CASES21 to apply the value to the following year
+Unallocated CSEF and Families in Credit
+The Family trial balance (DF21102) will show a total of unallocated receipts; this will be a mix of CSEF and sometimes centre pay amounts that have accumulated. Adjust to consider activities being charged to families prior to EOY, reducing this balance to the expected position as a projected balance as at EOY.
+Alternately the Family Receipts or Credit Notes Unallocated Report (DF21107) is a more detailed report that will show the description and details and is a useful report to use for cleaning up unallocated funds and CSEF for left students (ensure this report is run including prior years). 
+The final family trial balance of the year will provide the final figure when working on the confirmed cash budget of the following year.
+NOTE: 	Unallocated CSEF & Families in credit – values sit against the family accounts 
+(not school funds until point of allocation).
+Accounts Payable Control
+Use Creditor trial balance at EOY [CR21101] or [GLBANK11003] Financial commitment summary as at EOY – appears as ‘Other Recurrent Expenditure’
+Check for errors and ensure all outstanding invoices are valid. 
+Majority of schools will have all accounts paid before processing EOY, if this is the situation, this field may be left blank. 
+If at the EOY there are any unpaid creditor invoices in the system they will appear on the balance sheet, and it is that figure that will be used when working on the confirmed cash budget.
+Prepaid Expenses
+Expenses paid for future year e.g. camp deposits.
+Amount will be on the balance sheet if the BDA has been processed.
+Action:	Check off items from Checklist – Module 1 as completed. 
+Before the next module complete review of Sub-programs and Estimation of Carry Forward funds section of the spreadsheet.
+Checklist – Module 1
+	Attended budget refresher training
+	Identify timeline for the annual budget process
+	Created folder for saving the Cash budget Spreadsheet i.e. 20## Cash budget
+	Downloaded the current version of the DE Cash budget spreadsheet
+	Determine naming convention for cash budget i.e. v2.0 or dates
+	Populated Cash budget spreadsheet with the school's subprograms
+	Reviewed the sub-programs in line with the DE chart of accounts
+	 Using DE defined sub-programs
+	 Sub-programs aligning with program areas
+	 Using school defined sub-programs where specific tracking is required (and not available with DE subprograms)
+	Budget submission proformas distributed to request program areas to submit their budgets
+	Estimate of Funds Brought Forward
+	Total of all Bank Accounts (using OEY Bank Balance Projection)
+	Family Receipts for Next Years Charges
+	Unallocated CSEF and Families in Credit
+	 Accounts Payable Control
+	 Prepaid Expenses
+Module 2 – FINANCIAL COMMITMENTS
+The financial commitment line (row 6) on the cash budget spreadsheet is to recognise unspent funds that the school holds for a specific purpose at the end of the year. It is utilised to report to school council to assist with recognising that these committed funds are either expended in the cash budget or carried forward to future years. 
+All schools are required to complete the Financial Commitment Summary annually as part of the CASES21 Finance End of Year procedures. 
+When preparing the Indicative budget, financial commitments and funds brought forward will be projected/estimated amounts for the end of year position.
+The Master Cash Budget Financial commitments should be reviewed as a part of the end of year process to be entered on to CASES21. 
+The Financial Commitment Summary data needs to be accurate as at 31/12/XXXX and will be sent electronically to the Department as part of the CASES21 Finance End of Year Procedure.
+Schools are discouraged from carrying forward funds for curriculum related sub programs unless there is a valid commitment reason i.e. Specific Grant received and not yet spent.
+Work through your subprograms and identify which ones may have carry forward balances that will need to be included as expenditure next year (remember this will be an estimate at this time and will need to be confirmed once the end of year is finalised).  
+Make sure you include your Building and Library fund bank accounts if you have them.
+Make a comment to substantiate values (reference if there are source documents i.e. tracked balances tools, file reference) and why are you carrying these subprogram funds forward.  (See sample notation)
+Examples of Committed Funds to Carry Forward 
+Committed fund figures are to be the projected amount as of 31st December.
+Fundraising, Parents & Friends 
+Staff Association
+Shared Arrangements e.g. network clusters
+Specific Targeted fundraising
+SRC - Student Representative Council
+JSC – Junior School Council
+SRP Funding Lines – received via CASH: Should be expended during the year, however, should there be a balance remaining ensure this is committed.
+Grants – unspent balances i.e. Sporting Schools
+CSEF balances from LEFT students (not unallocated CSEF)
+Bank Accounts Funds:
+8001 Building 
+8101 Library Fund
+Beneficiary bank accounts
+Estimate projected balance using the current balance sheet figure as a starting point.
+Scholarship balances – tracked balance tool may be used.
+NOTE:  	scholarships are normally processed to students at the EOY, so take those into account when projecting an EOY balance 
+School Council decision projects, or funds held for asset replacement.
+Long Service Leave Provision (GL 38004) – Amount journaled to the provision account on the balance sheet for school level payroll employees. Should be regularly monitored (at least annually).
+Deposits held (GL 38003), if any should be reflected on the balance sheet, may be bonds held for hire of facilities. 
+Tools that may be utilised to determine financial commitments:
+Finance Manual - Resources TAB under the heading of CASES21
+Tracked Balances Tool – monthly version
+Tracking Subprogram balances
+Finance Manual - Resources TAB under the heading of General
+Trading profit and loss (examples proforma)
+Entering Amounts on the Cash Budget Spreadsheet 
+When a sub program has been identified as needing a financial commitment, the amount should be entered on row 6 – Estimated Financial Commitments of the cash budget spreadsheet under that sub program column. 
+Once entered, if the financial commitment value (plus any new revenue) hasn’t been applied as a minimum expenditure value, the column will remain red/pink as a warning to review (can be distributed into the section of funds held for future years also).
+Ensure to make a comment to substantiate values (reference if there are source documents i.e. tracked balances tools, file reference) and why are you carrying these subprogram funds forward. (See sample notation)
+Additional Notes:
+The prior year Financial Commitment Summary required during End of Year roll over process – GLBANK11003, may assist in highlighting funds that need to be recognised during the budget process. 
+Once expenditure for the budget year has been entered, a check should be completed to make sure that identified financial commitments have been incorporated into the expenditure budgets for next year and/or beyond.  
+Financial commitments should be reviewed as a part of the end of year process and entered onto CASES21.  The master budget spreadsheet should also be updated/reviewed as soon as possible in the new year with the reviewed commitment values and adjustments to expenditure.  With changes this may be submitted to school council again for endorsement (if not significant some schools wait and resubmit to school council with further adjustments along with the T2 SRP Confirmed changes).
+Action:	Check off items from Checklist – Module 2 as completed. 
+Before the next module complete Financial Commitments section of the spreadsheet.
+Checklist – Module 2
+	Is your school using the ‘tracked balances’ tool?
+	Checked current year and any new or previous funds requiring tracking.
+	Identified current and expected expenditure prior to EOY of tracked funds.
+	Determined balances of financial commitments expected at EOY and entered for relevant sub programs (note: to be reviewed at 31/12 - EOY).
+	Added comments to detail evidence of financial commitment information.
+Module 3 - REVENUE
+General
+Utilise sub program 9499 for most of the revenue (i.e., not usual have revenue going into KLA areas).
+Utilise fee codes if required i.e., 9499-74408 Voluntary Contributions or 8401-74301 Camps/Excursions.
+Only use other sub programs where tracking is required.
+Budget lines required for all anticipated revenue, even if in and out (e.g., Camps/Excursions, Charities & Collections).
+Include any revenue to be used for future years spending e.g. school council decision projects, asset replacements, fundraising and shared arrangements.  
+Use prior historical data, also considering validity/suitability of data i.e., Prior year impacts causing reduction in revenue activity or new programming leading into the future year.
+Conservative approach in estimating revenue amounts.
+Entering SRP Funding 
+Entered in sub program column 9499. 
+Overview of SRP funding (Credit/ Cash, ensure you understand your various funding lines - refer Cash Report or SRP Budget) SRP Overview
+Indicative SRP Budget
+The Indicative SRP Budget is issued in September or October of the preceding year using census data and enrolment projections advised by schools.  
+This budget provides the basis for planning.
+May be utilised until Confirmed SRP Budget is received.
+Planner Reports
+SRP Help – Guide to SRP Budget and Workforce Planner
+Adjustments may be made with consultation with Principal for more accurate projections if change of students/staffing are known utilising the Indicative SRP Cash as the base.
+The Planner may continue to be used through term 1 of the following year for a more accurate school profile.
+Utilise the Budget Management Report or the Cash Report for clarity of Cash funding figures.
+Confirm with your Principal which planner is being used for the future year (note the title and date of this planner).
+Long Term Leave Premium
+Rates and application are not shown on Indicative SRP.
+Refer to SRP Budget Management Report page 3 to obtain this figure.
+NOTE: Does not show on the Indicative Budget Details Report.  Find details on the Planner BMR.
+Credit to Cash
+Need to be in surplus (following reconciliation).
+Application and approval required.  
+Distribution of funds is paid via the quarterly cash grant and apportioned equally over the remaining terms.
+Student Resource Package – Managing the Budget: Cash | education.vic.gov.au
+Cash to Credit
+Occurs in scenarios where staff are employed centrally but funds come via cash i.e. OSHC.
+A managed deficit is a preferred option rather than cash to credit for schools.
+Take into consideration the credit carry over policy and if transferring Cash to Credit will impact the school with loss of funds.
+Managed Deficits
+A prior year deficit will not show on the planner reports.
+Identify the amount of deficit recovery occurring by referring to the Budget Management Report of the year the deficit is being incurred.  
+This will impact on the following year’s (from when the deficit is incurred) on the quarterly cash grant being reduced. 
+NOTE: These values may be adjusted up until the SRP Reconciliation is finalised in term 1.
+Cash funding lines may support a managed deficit in the SRP of Credit expenditure e.g. Equity, Student Excellence Program, MYLNS.
+Overseas student money (not part of SRP) – comes in cash, can also be another example of funds that would support a managed deficit.
+SRP Funding Lines
+Identify the various funding lines that are funded through the SRP (notation may be made against the relevant sub-program column as reference of funds to be committed) i.e.
+Government Funding
+Other government funding that schools may receive examples:
+71080 Commonwealth Government Grants – Sporting Schools Grant
+72080 State Government Grants – Advance Funding
+74401 Outside School Hours Care – Sustainability Grant & CCS (Child Care subsidy)
+Family Receipts
+Consider charges for upcoming year. 
+Parent Payment Arrangements & SC Motion ref Parent Payments Policy
+If invoices are entered onto CASES21 before EOY a Balance Day Adjustment for revenue would be required (so revenue of the current year would not be inflated).
+Voluntary Contributions (74408) will be recognised on a cash basis in the year they are received (not to be entered on CASES21 in advance).  No BDA is required for these receipts.
+Budget expected amounts to be received.
+Camps and Excursions – Costings, utilise fee codes, see example below.  Profit and Loss required for all camps and excursions to be reported to School Council, including recognition of School Council student subsidies.  Budget expected amounts to be received.
+NOTE: 	Budgeting for CSEF revenue is not required.  When receipted sits in system program area 0000 against family accounts.  
+Recognised when invoices are raised and allocated through families, which then applies it to the applicable general ledger code.
+Other Locally Raised Funds – this list is not exhaustive
+Hire of Facilities (School Council to approve, refer to prior year data)
+Trading Operations – Profit & Loss is required to be presented to School Council.  Is any of this Cash supporting Credit staffing?  If yes identify in ‘funds held for future years’ (managed deficit scenario).
+Fundraising – Motion to School Council for approval also identifying intention of funds raised.  
+Interest Received
+Advertising by local business via newsletters and billboards
+Sponsorships
+Action:	Check off items from Checklist – Module 4 as completed.
+Before the next module complete the revenue section of the spreadsheet, including:
+SRP Funding and all expected/known new revenue.
+Add notes including historical data to substantiate values, include information for the coming year of plans surrounding fundraising and extra-curricular camps & excursions.
+Checklist – Module 3
+	SRP Funding
+	Add notation to specific sub-program areas requiring tracking of SRP targeted funding 
+	Government Funding
+	Family charges (to be in alignment with parent payment policy)
+	Consider Fee codes that may be required for receipting
+	Camps & Excursions
+	Use 9499 sub-program for most revenue (revenue not requiring specific tracking)
+	Interest
+	Advertising
+	Sponsorships
+	Hire of Facilities
+	Trading Operations
+	Fundraising
+	Camps & Excursions
+	Correct GL coding of expenditure
+Module 4 - EXPENDITURE
+How are funds allocated to be spent within the school?  
+Ideally expenditure will be linked to the School Strategic Plan and Annual Implementation Plan (AIP) and the priorities in the plans.  
+Best practice is to ask for submissions from budget leaders.
+Some expenditure will relate to funding received from the SRP for maintenance, utilities, equity, school specific and targeted initiatives.  The funds received need to be allocated correctly.
+Other expenditure can relate to locally raised funds i.e. trading operations.  
+When reviewing expenditure within the school, take the following into consideration:
+Evaluate program spending and how it relates to achieving student outcomes.  This should be linked to priorities for the teaching and learning programs with the school.
+Value for Money (VFM) - in basic terms VFM means “getting a good deal from school expenditure”.  It is based not only on the minimum purchase price (economy) but also on the maximum, efficiency, and effectiveness of a purchase.  This means finding solutions which achieve the best mix of quality and effectiveness for the least outlay. This may not always mean choosing the cheapest option since, for instance, it may be more cost effective to buy a more reliable service or a better-quality asset with lower maintenance costs and a longer operating life.
+Review current and prior year expenditure (don’t always allocate based on prior history or what a budget submission may list).
+Develop a whole school procurement strategy, rationalise costs where possible across the school, example: freight – do you know how much it costs for individual deliveries when a whole school approach could be more efficient.
+Review contracts on a regular basis.
+Repair, recycle, re-use, reduce and share.
+Combine with other schools to increase purchasing power.
+SRP Funded Expenditure
+SRP Funding including school infrastructure, school specific and targeted initiatives
+Do you understand what these are funded for and how they must be spent?
+Do you know how the Equity funding is to be spent/allocated?  
+Do you know if any of the cash funding received is to be spent on the credit side of the SRP (Staffing)?
+Will school specific programs and targeted initiatives be the same next year?
+Ensure commitment of expenditure is made against lines that are funded through the SRP (notation may be made in the relevant sub program column as reference of funds to be committed).  
+NOTE: All SRP funding is to be entered on the cash budget/receipted in CASES21 against 9499.
+Recurrent Expenditure 
+Expenditure associated with the day to day running of the school.  
+Expenditure is allocated to codes starting with ‘8’ in the chart of accounts.  Examples are:
+Consumables - classroom materials and supplies
+Administrative expenses - photocopying, telephone, postage, communication expenses, third party providers and operating leases
+Utilities 
+Property expenses - sanitation and garbage removal
+Equipment replacement – short and long term
+Leases
+Building and grounds maintenance, works and upkeep – short and long term
+Inspections on essential services around the school and grounds
+SLP Salary Expenditure
+Staffing replacement
+Professional development
+Camps, excursions and other extracurricular school activities
+Trading operations
+Have the expenditure submissions been received from the budget leaders?
+Capital Expenditure 
+Assets with a value equal to or greater than $5,000 (ex GST) that provide benefit to the school beyond the current year.  Capital expenditure is allocated to codes starting with ‘2’ in the chart of accounts.  Capital assets can be an individual item or works for example, a new playground.
+Refer to CASES21 Finance Business Process Guides – CASES21 Finance Section 04 Assets 
+Trading Operations
+Will these be operating the same next year?
+Do you know if any of the cash funding received is to be spent in the credit side of the SRP? 
+Do you have salaries paid on SLP?
+Have you completed a profit and loss?  If running at a loss has school council approved this?
+Anything else you can think your school may have i.e. new programs?
+Identifying Expenditure
+Work through the reports below from CASES21 and identify the expected expenditure for the following year.  Remember this is an indicative budget.  You may like to reference any submissions you have received.
+View the Operating Statement– Detailed report (GL21150). This will assist in identifying what expenditure the school will have at a general ledger level. 
+View Annual Sub Program Budget Variance (KGLSUB21003) and/OR
+Annual Sub Program Budget Report (GL21157) to identify expenditure at sub program level.  
+Expenditure should be broken down into the subprogram, and the general ledger (GL) codes the actual spending is to occur against.  
+For subprograms with expenditure against different areas, entry IS NOT to be lumped together against one general ledger code but must be reflective of all the GL codes that each sub program transacts against.  
+Once the entry of expenditure budget has been completed, check the cash flow tab.  Make any adjustments to the phasing as required to reflect the period the expenditure will occur in.
+Funds Held for Future Years
+If the school has funds put aside for future years, this should be included in the budget.
+A school’s master budget worksheet must account for all funds held by the school, which includes money set aside for future spending or to support a managed deficit.
+These funds should be shown on the Annual Master Cash Budget in the section Funds Held for Future Years, as funds that are not to be expended in the current year cash. 
+It is important where funds are allocated to future spending, it is clearly identified what the expenditure is intended to be spent on and approximate time frame.   
+There are two main categories of funds to be held:
+Other Funds for Future Years – Row 170
+This is where funds are required to be tracked or acquitted and have been received and expended in cash from the school’s bank account i.e. SRP Cash funding, fundraising, staff association, Building and Library funds and other grants.
+The amount used in Row 170 will represent the balance of any unspent funds of these areas.
+It should be noted that the amounts used in Row 170 Other Funds Held for Future Years become part of the Financial Commitment Summary completed as part of the end of year process in CASES21.
+Cash Funding Credit Staffing (Managed Deficit) – Row 171
+This is where funds have been received into the school’s bank account i.e. SRP Cash funding, OSHC and Canteen
+Staff to support running the related program are hired via eduPay on central payroll.
+By inserting the staffing component in Row 171 the school is recognising the Credit expenditure as a cost against the delivery of a cash funded program.
+Cash Funding spent on Credit Staffing (not required to be held for Managed Deficit) – row 174
+On the Cash budget spreadsheet there is an additional row to detail Cash funded programs where staff are paid through the SRP Credit (central payroll).
+These funds don’t need to be retained where there is no managed SRP Credit deficit (if there is a managed deficit, recognise against row 174 Cash Funding spent on Credit staffing (Managed Deficit).
+Detailing the amount spent on Credit staffing in this manner supports recognition of expenditure for tracking purposes and cost against financial commitments (funding).
+NOTE: 	When cash budgets are entered onto CASES21 there is no entry for any financial commitments, only for both revenue and expenditure.
+SRP Deficit Repayment Treatment
+Funds held for SRP deficit being recovered in term 3 and possibly term 4 (this would be for a prior year’s SRP deficit). 
+This will be reflected as a reduction in the SRP Cash Funding in the Revenue section of the Cash Budget Spreadsheet. 
+Should the deficit being recovered be greater than the value of the term 3 and term 4 cash funding, further recovery of the balance would be shown and reflected as an expenditure line usually against SP7001 Administration & GL89361 School to DE transfer. 
+The ‘School to DE transfer’ repayment will be reflected in the Financial Commitment Summary as part of EOY. 
+Surpluses & Managed Deficits
+The current year’s Budget Management Report will reflect any projected Deficit your school may be expecting:
+Action: 	Check off items from Checklist – Module 3 as completed. 
+Before the next module complete the expenditure section of the spreadsheet including the funds held for future years section.
+NOTE: Any lines with Financial Commitments:
+Financial Commitments + New Revenue (inclusive of any specific SRP funding) = Expenditure + Funds held for future years
+Checklist – Module 4
+	SRP funding –required expenditure relating to the schools SRP funding
+	Recurrent expenditure – include historical notes to support amounts budgeted
+	Capital Expenditure requirements
+	Trading Operations
+	Camps & Excursions
+	Correct GL coding of expenditure
+	SRP Deficit Repayment Treatment (prior year)
+	Funds Held for Future Years Section
+	Managed Deficit requirements identified (future years)
+Module 5 – FINALISING THE CASH BUDGET
+Cash flow
+School Councils are required to develop a cash flow budget as a means of estimating and monitoring the cash available to the school throughout the year.
+The preparation of this type of budget, which compliments the normal revenue and expenditure budgets, provides the school council with a valuable tool in the financial control of the school’s operations.  
+Schools must plan to have enough cash available to cover payments (Refer to Cash Flow Tab).
+Notes from the ‘Master’ tab may have been utilised to provide detail to define phasing/periodisation of transactions.  Use this data to support adjustments.
+Figures from your master cash budget will flow through to the cashflow spreadsheet.
+Select the appropriate phasing for the budgeted revenue and expenditure against each code by using the drop-down selection in the phasing column. 
+The spreadsheet will automatically calculate the annual, quarterly or monthly phasing for each item. For the quarterly option, the annual amount will be split into Jan, April, July & Oct. 
+If you select "Other" as your phasing option, the row will be highlighted red and you will need to manually enter the phasing for that revenue or expenditure item.
+If the total for that row does not match the total phased across the year the row will remain highlighted and should be reviewed.
+Building an accurate cashflow will provide school council with a clear picture of your school’s position and support quality decision making.
+Initiatives Tracking
+Initiatives are predetermined by the Department for accountability purposes. They can be selected against one or more Sub Programs for ease of reporting on revenue and expenditure. Reports can be printed which capture transactions entered across one or more Sub Programs. They provide the ability for multi-campus schools to report on an individual campus basis.
+Schools Operating Reserve
+The Benchmark for the Schools Cash Reserve (School Operating Reserve) provides for a safety net of available funds that schools are required to keep uncommitted. 
+The school must include an operating reserve in the budget.  Schools should use the amount calculated in CASES21 Financial Commitment Summary [GLBANK11003].
+Operating Reserve is required and based on:
+This amount is calculated automatically by obtaining the average of two months school calendar year recurrent expenditure.
+The system calculated operating reserve cannot be reduced. The school must be confident that there will be sufficient funds, to meet their short-term financial commitments. 
+In preparation of the indictive Cash Budget – schools should use the Prior Year value showing in CASES21 against the Financial Commitment Summary [GLBANK11003].
+This amount may be increased on the spreadsheet if the amount from last year appears to be insufficient for the current year situation.
+In the actual year, use the value at 31/12 of the Prior Year Financial Commitment Summary [GLBANK11003].
+The operating reserve amount should be reviewed with EOY roll on CASES21 to reflect the actual recommended operation reserve from the year just completed.
+Review Budget prior to Presentation to School Council
+Continue to review & revise the budget:
+Financial Commitments
+Monitor addition of new revenue and expenditure or changed circumstances
+Funds held for future years
+Cash flow – adjust and monitor
+Schools Operating Reserve
+Have you budgeted for all areas of revenue and expenditure?
+Is this budget viable? 
+The balance of the Cash Budget should be in a positive position showing full or near commitment of all resources available to the school.  It is not required to balance to $0.
+School Council – Presentation of the Budget
+The indicative cash budget must be presented to school council before the end of the current year; this is usually the November school council meeting.
+A motion to approve the budget must be documented in the minutes.
+Enter Indicative Budget on CASES21
+Enter the cash budget onto CASES21 and reconcile the Operating Statement with the Master Cash Budget approved at school council.
+Both revenue and expenditure budgets must be entered into CASES21. This must include all estimated revenue and all estimated expenditure. 
+Budget entered on CASES21 must be the version approved at School Council.
+Check the Operating Statement annual budget column to confirm the CASES21 entry matches with column C totals of the cash budget spreadsheet. 
+Best practise is to enter on CASES21 prior to EOY roll over.
+Must be entered before the first School Council meeting in February (before January EOM is completed to show on the January reports).
+Balance day adjustments – Part 1
+The recording of transactions under an accrual system may result in revenue and expense items being recognised in a particular period when they relate to a future period.
+Balance Day Adjustments are only required for Camps and Excursion and any other Extra Curricular Items and Activities for the next school year, where invoices are raised to families in the current year.  NOTE: for revenue use the amount invoiced from families not the receipted amount for the BDA.
+Balance Day Adjustments are also required for prepaid expenses e.g. Camp deposits for following year.
+School must carefully read CASES21 Finance Business Process Guides – CASES21 Finance Section 10 Balance Day adjustments to determine if they need to make any of these types of adjustments.
+Schools must make journal entries to adjust the accounting records to recognise the revenue or expenses in the correct period.
+End of Year – Review and Confirm Final Figures
+Once the end of year has passed, with CASES21 EOY processing and finalisation of transaction entries, the cash budget should be updated with the final figures of the prior year.  
+Financial Commitments as of 31st December
+Bank Account Balances as of 31st December
+Family receipts for Next Year’s Charges as of 31st December
+Unallocated CSEF receipts and families in credit as of 31st December
+Accounts Payable Control as of 31st December
+This figure is auto populated in the financial commitment summary and will be on the Balance Sheet as of 31st December.
+Use Creditor Trial Balance [CR21101] check for errors and ensure all outstanding invoices are still valid.
+All unpaid creditor invoices as at of 31st December must be entered into the month of December in CASES21 (Refer to CASES21 Finance Business Process Guides – CASES21 Finance Section 03 Creditors).
+This does not mean that the payment needs to be made from the bank, only that the invoices received are entered into CASES21. Payments against the bank are still made within the terms of the purchase. This is the figure from the Balance Sheet or the Creditor Trial Balance (CR21101) that will be the figure used in the Accounts Payable Control row on the Master Budget Spreadsheet.
+School Operating Reserve as of 31st December.
+With the above adjustments to the cash budget, including any other changes, the cash budget can be presented to School Council again at your first meeting (usually February) for approval.
+End of year procedures
+Section 17 of the Finance Manual sets out all mandatory and prohibited policy for schools and school councils when completing financial processes at the end of each calendar year.
+Refer to CASES21 Finance Business Process Guides – CASES21 Finance Section 11 End of Year
+Financial Commitments CASES21
+Department policy requires schools to identify the intended use and allocation of funds held by the school that are more than the school’s Cash Reserve Benchmark.
+Refer to Finance Manual - Resources TAB under the heading of CASES21 – ‘Financial commitment summary guidelines’ for further detail and category codes relating to entry of financial commitments: 
+Use the figures of the reviewed financial commitments as at 31/12 EOY.
+The School Operating Reserve is system calculated and cannot be altered. 
+Schools need to add Fund IDs in line with the identified commitments. 
+Schools by default will have Fund IDs 101 – Other Recurrent Expenditure and 102 Provision Accounts. 
+Other than Fund IDs 101 and 102, multiple records can now be entered for each Fund ID along with subprograms to record each commitment allowing multiple records to be entered against individual subprograms. 
+Repayable to the Department – Funds that are required to be repaid to the Department by invoice – use fund ID 108 (Not the following years reduction of SRP Cash Funding T3 & T4 if applicable).
+Additional fields have been added for recording of long-term Capital commitments. 
+A comments field has been added as the requirement to balance back to “0” no longer applies. 
+Schools can accurately show a surplus in their held funds or report that they are overcommitted by reporting a deficit. 
+The comments field is available to explain any details within the data and/or briefly give a reason for the surplus or deficit.
+Balance day adjustments – Part 2
+Once the end of year procedures is completed and the accounting records have been rolled into the next year, any balance day adjustments should be reversed. 
+Reversing entries should be made as early as possible in the period in which the revenue should be recognised.
+School must carefully read CASES21 Finance Business Process Guides – CASES21 Finance Section 10 Balance Day Adjustments, to determine if they need to make any of these types of adjustments.
+Schools must make journal entries to adjust the accounting records to recognise the revenue or expenses in the correct period.
+Start of Year Processes – Chart of Accounts Maintenance for New Year
+Review all Subprograms to align with you Master Cash Budget and de-activate any inactive sub programs.
+To activate or deactivate sub programs use Sub Program Details [KGLSUB11001] format.  
+You will need to make sure the Program [KGLPROG11001] is active first.
+Action:	Check off items from Checklist – Module 5 as completed.
+	1.	Enter Operating Reserve and complete adjustment of Cashflow.
+2.	Review and finalise any adjustments required before presentation to School Council.
+3.	Once approved at School Council enter on CASES21.
+4.	Process Balance Day Adjustments – part 1
+5.	After 31st December complete review of Financial Commitments.
+6.	Complete End of year procedures including entry of Financial Commitments
+7.	Process Balance Day Adjustments – part 2
+8.	Maintain sub programs on CASES21 to align with your Master Cash Budget for the new year.
+9.	Continue to review across the year (refer to Checklist – ongoing)
+Checklist – Module 5
+	Cashflow
+	Initiatives i.e. 315 Equity
+	School Operating Reserve
+	Check no formulas have been overwritten and the spreadsheet is working correctly
+	Review all areas prior to presentation to School Council (Module 1-4)
+	Save version of cash budget to be presented to School Council
+	Present cash budget to school council to be endorsed
+	Once endorsed by school council enter cash budget on CASES21 (see Appendix 2)
+	With end of year procedures, review and update the financial commitments on the master template
+	Process any Balance Day Adjustments Pt2 if required
+	Start of year process – Chart of Account Maintenance for the new year
+Checklist – Ongoing
+	Regularly check transactions entered in CASES21 are aligned with the Cash Budget spreadsheet sub-program structure and the chart of accounts (minimum monthly with EOP processing).  Rectify any errors to provide accurate reporting for school council.
+	 Review cash budget across the year when significant changes may be occurring i.e. T2 Confirmed SRP (note: review will involve repeating process of Modules 1-4)
+	 At any time when the cash budget is reviewed and presented to school council, once endorsed update on Cases 21 – (see Appendix 2)
+Further support is available by contacting:
+School Finance Liaison Officers
+Email: school.finance.liaison.officer@education.vic.gov.au
+APPENDIX 1 - Useful Links, References & Reports: 
+Finance Manual - Guidance:
+Section 6 Budget Management
+Section 9 Funding Sources
+Section 11 Expenditure Management
+Finance Manual – Resources: 
+CASES21
+A guide to budget management in Victorian government schools
+Annual master budget summary with monthly cashflow template
+Budget submission proforma
+Financial commitment summary guidelines
+Tracked balance tool – monthly version
+Tracking subprogram balance – guidance
+General
+Chart of accounts for Victorian government schools
+Guide to school council and finance motions
+Trading profit and loss (examples and proforma)
+CASES21 Finance Business Process Guides:
+CASES21 Finance Section 03 Creditors
+CASES21 Finance Section 04 Assets
+CASES21 Finance Section 06 Budgets
+CASES21 Finance Section 10 Balance Day Adjustments
+CASES21 Finance Section 11 End of Year
+CASES21 Reports
+CASES21 Operating Statement [GL21150]
+CASES21 Annual Budget Subprogram Report [GL21157]
+CASES21 Annual Subprogram Variance Report [KGLSUB21003]
+Fee Code Receipt Summary Report [DF21114] for following year 20XX charges
+Family Receipts or Credit Notes Unallocated [DF21107]
+Unallocated CSEF Receipts [DF 21313]
+Family Trial Balance [DF21102]
+Student Resources Package - Guidance:
+Funding Allocation and Annual Budget Cycle
+SRP Help – SRP Planner Guide
+SRP Reports
+SRP Indicative Budget
+SRP Planner
+SRP Budget Management Report
+SRP Cash Report
+Camps, Sports and Excursions Fund (CSEF)
+Parent Payments Policy 
+APPENDIX 2 – Cash Budget entry C21
+It is essential and a requirement that the cash budget approved by school council is entered correctly in CASES21, including BOTH revenue and expenditure for ALL GL lines used by the school.
+CASES21 and the last approved budget spreadsheet should always match.  
+This allows for the correct oversight and governance by School Council.
+Reconciling entry of the cash budget spreadsheet against the CASES21 Operating Statement
+Once the confirmed budget is approved by School Council:
+Update with entry onto CASES21 (Refer to CASES21 Finance Business Process Guides – CASES21 Finance Section 06 Budgets Guide).
+Check the following reports to ensure the cash budget has been entered onto CASES21 correctly:
+Operating Statement [GL21150]
+Annual Sub Program Budget Report [GL21157] 
+(Check the parameters – include inactive subprograms)
+Revenue
+The ‘Total Operating Revenue’ in the Annual Budget Column on the Operating statement are to match the ‘Total Estimated Revenue (NEW)’ on the cash budget spreadsheet approved by school council:
+Expenditure
+The ‘Total Operating Expenditure’ in the Annual Budget Column on the Operating statement are to match the ‘Sub-total Recurrent Expenditure’ on the cash budget spreadsheet approved by school council:
+Capital
+The ‘Total Capital Expenditure’ in the Annual Budget Column on the Operating statement is to match the ‘Sub-total Capital Expenditure’ on the cash budget spreadsheet approved by school council:
+Budget Reports Accuracy – Not matching?
+If they do not match, check each GL line to identify where the difference maybe.  
+First checking against Column C of the cash budget spreadsheet and then by each sub program.  [KGLSUB210003] Sub Program Budget Variance Report is helpful to identify which sub program may have an incorrect entry.
+Apply any changes to the appropriate Sub-program of the GL to the correct value in CASES21.
+If the issue is with the spreadsheet (i.e. formula’s), amend, present to school council again for approval, documenting in the school council minutes.
