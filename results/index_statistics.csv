@@ -1,0 +1,6 @@
+Stage,Tokens,Unique terms,Time (s)
+Tokenization,4213322,145303,4.66
+Lowercasing,4213322,133195,0.303
+Stopword removal,2831764,133035,0.786
+Hyphen handling,2908769,125253,0.996
+Stemming / lemmatization,2908769,122492,0.525

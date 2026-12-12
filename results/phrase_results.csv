@@ -1,0 +1,13 @@
+Phrase,Processed terms,Length,Biword candidates,Positional verified,False positives,Biword median (ms),Positional median (ms)
+reserve bank of india,reserve bank india,3,35,35,0,0.0036995,4.2106415
+non performing assets,non performing asset,3,16,16,0,0.002818,1.438802
+gross non performing assets,gross non performing asset,4,15,15,0,0.0035725,1.4612
+capital adequacy ratio,capital adequacy ratio,3,16,16,0,0.0029925,0.5489765
+repo rate,repo rate,2,18,18,0,0.0022985,0.373124
+credit to deposit ratio,credit deposit ratio,3,11,9,2,0.0025795,1.367725
+know your customer,know customer,2,15,15,0,0.001943,0.442443
+financial literacy,financial literacy,2,23,23,0,0.0023465,0.9617835
+anti money laundering,anti money laundering,3,19,19,0,0.0031995,0.0758045
+priority sector lending,priority sector lending,3,16,16,0,0.002818,0.461421
+net interest margin,net interest margin,3,17,17,0,0.002958,0.9706775
+banking sector,banking sector,2,18,18,0,0.00226,0.7229205

@@ -1,0 +1,4 @@
+Method,Imperfect queries,Correct,Incorrect,Uncorrected,Correction success rate,Retrieval success after correction,Avg correction time (ms)
+"Edit distance (k-gram candidates, Levenshtein verification)",23,22,1,0,0.9565217391304348,0.9565217391304348,3.4922266052529705
+K-gram overlap (Jaccard coefficient),23,17,6,0,0.7391304347826086,0.7391304347826086,3.4916299577478482
+Phonetic (American Soundex),23,20,3,0,0.8695652173913043,0.8695652173913043,1.0313709549929786
